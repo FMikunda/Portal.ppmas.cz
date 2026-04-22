@@ -1,0 +1,135 @@
+2024-11-03 17:35:02	 Emails found: 20
+2024-11-03 17:35:02	 Processing email from: rada@ppmas.cz
+2024-11-03 17:35:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 17:35:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 17:35:02	   Number of Attachments: 2
+2024-11-03 17:35:02	  SaveEmail Result: b:1;
+2024-11-03 17:35:02	 Processing email from: m.simecek@ppmas.cz
+2024-11-03 17:35:02	   Subject: FW: Faktura č. 2524-027 SPOLEČENSTVÍ VLASTNÍKŮ, PROSÍM PŘEPOSLAT
+2024-11-03 17:35:02	   Delivered: 2024-11-03 14:33:17
+2024-11-03 17:35:02	   Number of Attachments: 2
+2024-11-03 17:35:02	  SaveEmail Result: b:1;
+2024-11-03 17:35:02	 Processing email from: NinaVrabie@seznam.cz
+2024-11-03 17:35:02	   Subject: faktura
+2024-11-03 17:35:02	   Delivered: 2024-11-03 14:10:33
+2024-11-03 17:35:02	   Number of Attachments: 1
+2024-11-03 17:35:02	  SaveEmail Result: b:1;
+2024-11-03 17:35:02	 Processing email from: vybor@svmedunova.eu
+2024-11-03 17:35:02	   Subject: Fw: Dotaz k odeslání pozvánky 
+2024-11-03 17:35:02	   Delivered: 2024-11-03 10:11:58
+2024-11-03 17:35:03	   Number of Attachments: 1
+2024-11-03 17:35:03	  SaveEmail Result: b:1;
+2024-11-03 17:35:03	 Processing email from: s.patrus@seznam.cz
+2024-11-03 17:35:03	   Subject: Faktura 33/24
+2024-11-03 17:35:03	   Delivered: 2024-11-02 21:55:26
+2024-11-03 17:35:03	   Number of Attachments: 1
+2024-11-03 17:35:03	  SaveEmail Result: b:1;
+2024-11-03 17:35:03	 Processing email from: martin_baksa@centrum.cz
+2024-11-03 17:35:03	   Subject: Fakturace 10/24 Rezidence Neklanka 1
+2024-11-03 17:35:03	   Delivered: 2024-11-02 15:13:20
+2024-11-03 17:35:03	   Number of Attachments: 2
+2024-11-03 17:35:03	  SaveEmail Result: b:1;
+2024-11-03 17:35:03	 Processing email from: davidova@ppmaccount.cz
+2024-11-03 17:35:03	   Subject: 14-ŠM 10-2024
+2024-11-03 17:35:03	   Delivered: 2024-11-02 11:53:11
+2024-11-03 17:35:03	   Number of Attachments: 3
+2024-11-03 17:35:03	  SaveEmail Result: b:1;
+2024-11-03 17:35:03	 Processing email from: m.sirin@seznam.cz
+2024-11-03 17:35:03	   Subject: faktura
+2024-11-03 17:35:03	   Delivered: 2024-11-02 10:23:20
+2024-11-03 17:35:03	   Number of Attachments: 2
+2024-11-03 17:35:03	  SaveEmail Result: b:1;
+2024-11-03 17:35:03	 Processing email from: davidova@ppmaccount.cz
+2024-11-03 17:35:03	   Subject: 2496-Nad Bání
+2024-11-03 17:35:03	   Delivered: 2024-11-02 09:17:43
+2024-11-03 17:35:03	   Number of Attachments: 3
+2024-11-03 17:35:03	  SaveEmail Result: b:1;
+2024-11-03 17:35:03	 Processing email from: davidova@ppmaccount.cz
+2024-11-03 17:35:03	   Subject: 3337-Mozartova 10-2024
+2024-11-03 17:35:03	   Delivered: 2024-11-02 08:43:34
+2024-11-03 17:35:04	   Number of Attachments: 3
+2024-11-03 17:35:04	  SaveEmail Result: b:1;
+2024-11-03 17:35:04	 Processing email from: davidova@ppmaccount.cz
+2024-11-03 17:35:04	   Subject: 1092-Maniny 10-2024
+2024-11-03 17:35:04	   Delivered: 2024-11-02 08:04:29
+2024-11-03 17:35:04	   Number of Attachments: 3
+2024-11-03 17:35:04	  SaveEmail Result: b:1;
+2024-11-03 17:35:04	 Processing email from: davidova@ppmaccount.cz
+2024-11-03 17:35:04	   Subject: 1145-KB III 10-2024
+2024-11-03 17:35:04	   Delivered: 2024-11-02 07:37:26
+2024-11-03 17:35:04	   Number of Attachments: 3
+2024-11-03 17:35:04	  SaveEmail Result: b:1;
+2024-11-03 17:35:04	 Processing email from: davidova@ppmaccount.cz
+2024-11-03 17:35:04	   Subject: 1583-HZC 10-2024
+2024-11-03 17:35:04	   Delivered: 2024-11-02 07:21:46
+2024-11-03 17:35:04	   Number of Attachments: 3
+2024-11-03 17:35:04	  SaveEmail Result: b:1;
+2024-11-03 17:35:04	 Processing email from: davidova@ppmaccount.cz
+2024-11-03 17:35:04	   Subject: 1585-HZA 10-2024
+2024-11-03 17:35:04	   Delivered: 2024-11-02 07:06:07
+2024-11-03 17:35:04	   Number of Attachments: 3
+2024-11-03 17:35:04	  SaveEmail Result: b:1;
+2024-11-03 17:35:04	 Processing email from: davidova@ppmaccount.cz
+2024-11-03 17:35:04	   Subject: 1648-HS 10-2024
+2024-11-03 17:35:04	   Delivered: 2024-11-02 06:48:07
+2024-11-03 17:35:04	   Number of Attachments: 3
+2024-11-03 17:35:04	  SaveEmail Result: b:1;
+2024-11-03 17:35:04	 Processing email from: havetom@gmail.com
+2024-11-03 17:35:04	   Subject: Zahradnické práce - 10/2024 - Holýšovská 2923
+2024-11-03 17:35:04	   Delivered: 2024-11-02 05:44:27
+2024-11-03 17:35:05	   Number of Attachments: 2
+2024-11-03 17:35:05	  SaveEmail Result: b:1;
+2024-11-03 17:35:05	 Processing email from: jan@predsednicka.cz
+2024-11-03 17:35:05	   Subject: FW: Jiviš výzva k úhradě SOP
+2024-11-03 17:35:05	   Delivered: 2024-11-01 20:48:55
+2024-11-03 17:35:05	   Number of Attachments: 1
+2024-11-03 17:35:05	  SaveEmail Result: b:1;
+2024-11-03 17:35:05	 Processing email from: info@realitystehlik.cz
+2024-11-03 17:35:05	   Subject: Faktura elektro
+2024-11-03 17:35:05	   Delivered: 2024-11-01 19:07:00
+2024-11-03 17:35:05	   Number of Attachments: 1
+2024-11-03 17:35:05	  SaveEmail Result: b:1;
+2024-11-03 17:35:05	 Processing email from: mlynarka@email.cz
+2024-11-03 17:35:05	   Subject: Fwd: Upozornění na neuhrazené Vyúčtování služeb
+2024-11-03 17:35:05	   Delivered: 2024-11-01 18:45:08
+2024-11-03 17:35:05	   Number of Attachments: 1
+2024-11-03 17:35:05	  SaveEmail Result: b:1;
+2024-11-03 17:35:05	 Processing email from: davidova@ppmaccount.cz
+2024-11-03 17:35:05	   Subject: FW: 2379-BC 10-2024
+2024-11-03 17:35:05	   Delivered: 2024-11-01 18:38:18
+2024-11-03 17:35:05	   Number of Attachments: 3
+2024-11-03 17:35:05	  SaveEmail Result: b:1;
+2024-11-03 17:40:02	 Emails found: 20
+2024-11-03 17:40:02	 Processing email from: rada@ppmas.cz
+2024-11-03 17:40:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 17:40:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 17:40:02	   Number of Attachments: 2
+2024-11-03 17:40:02	  SaveEmail Result: b:1;
+2024-11-03 17:40:02	 Processing email from: m.simecek@ppmas.cz
+2024-11-03 17:40:02	   Subject: FW: Faktura č. 2524-027 SPOLEČENSTVÍ VLASTNÍKŮ, PROSÍM PŘEPOSLAT
+2024-11-03 17:40:02	   Delivered: 2024-11-03 14:33:17
+2024-11-03 17:40:02	   Number of Attachments: 2
+2024-11-03 17:40:02	  SaveEmail Result: b:1;
+2024-11-03 17:45:02	 Emails found: 20
+2024-11-03 17:45:02	 Processing email from: rada@ppmas.cz
+2024-11-03 17:45:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 17:45:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 17:45:02	   Number of Attachments: 2
+2024-11-03 17:45:02	  SaveEmail Result: b:1;
+2024-11-03 17:45:02	 Processing email from: m.simecek@ppmas.cz
+2024-11-03 17:45:02	   Subject: FW: Faktura č. 2524-027 SPOLEČENSTVÍ VLASTNÍKŮ, PROSÍM PŘEPOSLAT
+2024-11-03 17:45:02	   Delivered: 2024-11-03 14:33:17
+2024-11-03 17:45:02	   Number of Attachments: 2
+2024-11-03 17:45:02	  SaveEmail Result: b:1;
+2024-11-03 17:50:02	 Emails found: 20
+2024-11-03 17:50:02	 Processing email from: rada@ppmas.cz
+2024-11-03 17:50:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 17:50:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 17:50:02	   Number of Attachments: 2
+2024-11-03 17:50:02	  SaveEmail Result: b:1;
+2024-11-03 17:55:02	 Emails found: 20
+2024-11-03 17:55:02	 Processing email from: rada@ppmas.cz
+2024-11-03 17:55:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 17:55:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 17:55:02	   Number of Attachments: 2
+2024-11-03 17:55:02	  SaveEmail Result: b:1;

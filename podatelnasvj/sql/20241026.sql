@@ -1,0 +1,4 @@
+INSERT INTO `podatelna_svj_invoice_stav` (`id`, `stavName`, `stavIcon`, `stavColor`, `isDraft`, `allowApprovalReset`, `waitingForApprover`, `showDashboard`) VALUES ('36', 'Žádost o storno faktury', 'event-busy', 'red', '0', '0', '0', '1'); 
+ALTER TABLE `podatelna_svj_invoice` ADD `stornoReason` TEXT NULL AFTER `approverConfirmation`; 
+UPDATE `podatelna_svj_invoice_stav` SET `stavColor` = 'cyan' WHERE `podatelna_svj_invoice_stav`.`id` = 20; 
+INSERT INTO `podatelna_svj_email_attachment_type` (`id`, `name`, `icon`, `color`, `colortext`, `processAtt`, `autoProcess`, `manualProcess`) VALUES ('91', 'Potvrzení faktury', 'clipboard', 'info', 'cyan', '0', '0', '0'); 

@@ -1,0 +1,21 @@
+{
+    "workbench.colorCustomizations": {
+        "titleBar.activeBackground": "#8b0f0f",
+        "titleBar.inactiveBackground": "#770000",
+        "statusBar.background": "#3686ff",
+        "statusBar.debuggingBackground": "#3e50f7",
+        "statusBar.noFolderBackground": "#3a5beb",
+        "statussBar.prominentBackground": "#7C21D7",
+        "statusBar.foreground": "#ebe8e8",
+        "activityBar.background": "#411F4F"
+    },
+    "chat.tools.terminal.autoApprove": {
+        "/^php -l view/person_detail\\.php$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "gh": true,
+        "winget": true,
+        "git init": true
+    }
+}

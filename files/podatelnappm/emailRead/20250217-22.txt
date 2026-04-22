@@ -1,0 +1,10 @@
+2025-02-17 22:39:27	 Emails found: 1
+2025-02-17 22:39:27	 Processing email from: podatelna@ppmas.cz
+2025-02-17 22:39:27	   Subject: Fw: faktura 240200188 ke schválení
+2025-02-17 22:39:27	   Delivered: 2025-02-17 14:38:34
+2025-02-17 22:45:29	 Emails found: 1
+2025-02-17 22:45:29	 Processing email from: podatelna@ppmas.cz
+2025-02-17 22:45:29	   Subject: Fw: faktura 240200188 ke schválení
+2025-02-17 22:45:29	   Delivered: 2025-02-17 14:38:34
+2025-02-17 22:45:31	   Number of Attachments: 9
+2025-02-17 22:45:31	  SaveEmail Result: b:1;

@@ -1,0 +1,300 @@
+		Vaši zprávu se nepovedlo doručit příjemci
+Viktor.Haspl@danfoss.com.
+
+		Příjemce Viktor.Haspl se v doméně danfoss.com nenašel.
+
+		helpdesk 
+		Office 365 
+		Viktor.Haspl 
+
+		VYŽADUJE SE AKCE. 
+
+		Příjemce 
+
+		Neznámá adresa Komu 
+
+		Jak to opravit
+
+		Adresa možná není napsaná správně nebo neexistuje. Zkuste
+některou z těchto možností:
+
+	* ZNOVU ZADEJTE ADRESU PŘÍJEMCE A PAK ZPRÁVU ZNOVU ODEŠLETE –
+Pokud používáte Outlook, otevřete toto oznámení o nedoručení a
+v nabídce nebo na pásu karet klikněte na ODESLAT ZNOVU. V Outlooku
+na webu vyberte tuto zprávu a potom klikněte na POKUD CHCETE TUTO
+ZPRÁVU ZNOVU ODESLAT, KLIKNĚTE SEM nad oknem s náhledem zprávy. V
+řádku Komu nebo Kopie odstraňte a znovu zadejte celou adresu
+příjemce (návrhy adres ignorujte). Po zadání úplné adresy
+kliknutím na ODESLAT zprávu znovu odešlete. Pokud používáte
+jiný e-mailový program než Outlook nebo Outlook na webu, postupujte
+podle standardních kroků pro opětovné odeslání zprávy v daném
+programu. Před opětovným odesláním zprávy ale nezapomeňte
+odstranit a znovu zadat celou e-mailovou adresu příjemce.
+	* ODEBERTE PŘÍJEMCE ZE SEZNAMU AUTOMATICKÉHO DOKONČOVÁNÍ
+PŘÍJEMCŮ A PAK ZPRÁVU POŠLETE ZNOVU. Pokud používáte Outlook
+nebo Outlook na webu, postupujte podle pokynů k odebrání příjemce
+ze seznamu automatického dokončování příjemců v tomto článku
+[https://go.microsoft.com/fwlink/?LinkId=532972]. Pak zprávu pošlete
+znovu, ale než kliknete na POSLAT, odstraňte v ní a pak znovu
+napište celou adresu příjemce.
+	* KONTAKTUJTE PŘÍJEMCE JINÝM ZPŮSOBEM (například telefonicky) a
+ověřte si, jestli používáte správnou adresu. Zjistěte, jestli
+si příjemce nenastavil pravidlo přeposílání e-mailů, které by
+mohlo vaši zprávu přeposílat na nesprávnou adresu.
+
+		Pokud s tím budou dál problémy, požádejte příjemce, aby o
+problému informoval správce e-mailů, a předejte mu chybovou
+zprávu zobrazenou níže (a název serveru, který chybu nahlásil).
+Tento problém bude moct nejspíš vyřešit jedině správce e-mailů
+příjemce.
+
+_Byly tyto informace užitečné? Pošlete Microsoftu svůj názor
+[https://go.microsoft.com/fwlink/p/?LinkID=717197]._ 
+
+-------------------------
+
+Další informace pro správce e-mailů
+
+		_Stavový kód: 550 5.4.1_ 
+
+K této chybě došlo proto, že zpráva byla odeslána na e-mailovou
+adresu hostovanou v Office 365, ale adresa v adresáři Office 365
+přijímající organizace neexistuje. Pro doménu danfoss.com je
+povolené blokování DBEB (Directory Based Edge Blocking). To
+odmítá zprávy adresované příjemcům, kteří v adresáři Office
+365 přijímající organizace neexistují. Tuto chybu hlásí
+e-mailový server domény příjemce, nejčastěji ji ale může
+opravit člověk, který zprávu odeslal. Pokud se problém
+nevyřeší pomocí kroků v části JAK OPRAVIT PROBLÉM uvedené
+výše a správcem e-mailů příjemce jste vy, vyzkoušejte tyto
+postupy:
+
+ZKONTROLUJTE, JESTLI E-MAILOVÁ ADRESA EXISTUJE A JE SPRÁVNÁ –
+Ověřte, jestli adresa příjemce existuje v adresáři Office 365,
+jestli je správná a jestli přijímá zprávy.
+
+SYNCHRONIZACE ADRESÁŘŮ – Zkontrolujte, jestli synchronizace
+adresářů funguje správně a jestli e-mailová adresa příjemce
+existuje v adresáři Office 365 i ve vašem místním adresáři.
+
+ZKONTROLUJTE, JESTLI NEJSOU CHYBNÁ NĚKTERÁ PRAVIDLA PŘEPOSÍLÁNÍ
+– Zkontrolujte, jestli pro původního příjemce neexistují
+pravidla přeposílání, která by se mohla snažit přeposílat
+zprávu na neplatnou adresu. Správce může přeposílání nastavit
+prostřednictvím pravidel toku pošty nebo pomocí nastavení adresy
+pro přeposílání v poštovní schránce. Příjemce ho může
+nastavit prostřednictvím funkcí pravidel přeposílání nebo
+pravidel doručené pošty.
+
+ZKONTROLUJTE, JESTLI MÁ PŘÍJEMCE PLATNOU LICENCI: Zkontrolujte,
+jestli má příjemce přiřazenou licenci na Office 365. Správce
+e-mailů příjemce může k přiřazení licence použít Centrum pro
+správu Office 365 (Uživatelé > Aktivní uživatelé, vyberete
+příjemce, Přiřazená licence > Upravit).
+
+ZKONTROLUJTE SPRÁVNOST NASTAVENÍ TOKU POŠTY A MX ZÁZNAMŮ – Tuto
+chybu může způsobovat nesprávně nakonfigurované nastavení toku
+pošty nebo MX záznamů. V nastaveních toku pošty v Office 365
+zkontrolujte, jestli jsou konektory domén a toku pošty nastavené
+správně. Ve spolupráci s doménovým registrátorem také
+zkontrolujte, jestli máte správně nastavené MX záznamy.
+
+Další informace a tipy pro řešení tohoto problému najdete v
+tomto článku [https://go.microsoft.com/fwlink/?LinkId=532972].
+
+		Podrobnosti o původní zprávě
+
+		Datum vytvoření:
+		11.02.2026 13:20:08
+
+		Adresa odesílatele:
+		helpdesk@ppmas.cz
+
+		Adresa příjemce:
+		Viktor.Haspl@danfoss.com
+
+		Předmět:
+		Slovinská 623_Informace k rekonstrukci chodeb
+
+Podrobnosti o chybě
+
+		Chyba:
+		_550 5.4.1 Recipient address rejected: Access denied. For more
+information see https://aka.ms/EXOSmtpErrors
+[AMS0EPF000001A4.eurprd05.prod.outlook.com 2026-02-11T13:20:16.270Z
+08DE67FAD1594E49]_ 
+
+		Zprávu odmítl(a):
+		AMS0EPF000001A4.mail.protection.outlook.com
+
+Podrobnosti oznámení
+
+		Odesílatel:
+		_PA2P191MB2602.EURP191.PROD.OUTLOOK.COM_ 
+
+		Směrování zpráv
+
+		SMĚROVÁNÍ
+		ČAS (UTC)
+		OD
+		KOMU
+		SE SERVEREM
+		DOBA PŘENOSU
+
+		1
+		11.02.2026
+13:20:13
+		VI1P191MB0688.EURP191.PROD.OUTLOOK.COM
+		VI1P191MB0688.EURP191.PROD.OUTLOOK.COM
+		mapi
+		5 s
+
+		2
+		11.02.2026
+13:20:13
+		VI1P191MB0688.EURP191.PROD.OUTLOOK.COM
+		PA2P191MB2602.EURP191.PROD.OUTLOOK.COM
+		Microsoft SMTP Server (version=TLS1_2,
+cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384)
+		*
+
+Hlavičky původní zprávy
+
+ARC-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
+ b=O0UwLwGl+VFTjo34GOktyBYV9xnqpt0LIMccMFoZf0PYSqlJj6PUJQJlHPNm3WNpHvdrRLxcaU29po/OBoUnpA3/oybp57lEvbxMr1gp3Tph9UNOcarsz7ggykRSteo5PXZWoVrhUDAzVSZVd/4doMdgD5TIlQW4ln5jauQQ6+gnO5BUDO8X0StJLsAnn7AhbBXwg/oLbI9I4UKMmovOXbh11tzZXNOwoVM1Bp3VK2T5mhPO7W1a48k8r6YghSzzVFAYZIIdNc3cEnl8y3qdSk8aV6pdDE+w1JT4AVxlYoeI/6t+szAm0bUCGmycr9vbQeTeB2l8zSkVI9kZaaLmKA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=nAv1hp7BH/GMwUpuGJ+nIuMJ0t0G6VQBWIMehY82z58=;
+ b=EzQ/cdBNVoPjXP8Zn8Y6hMQJyH+Zn8P+fQBjJTYtjJXvRgomTKZZE/3qZwv8Ps0kgRoqLv1ioAiFhggTe0tph0+1omeCs4K2DpcjDJ3tOJP7xoRsExxfQ2ewMKSGwzvmOrjt9V+ouWDkEAn6bDnoputktCWT23SpLxeE2iJ4Z3F5rOQhjytgb6ivUm4a16iX63tLWkjlv7N+CI/XxMYTCuwlPkt+ARI6dqJ0Y0heZqxGnKdm0Qqa5dcr5YpNCqqCKrPw2hvsW9rnTELldtixc28tyiFTN+5X7WJaVwwBcpU0Bn2uF1ndTfTR6ddDyHs0LB/PZ5Jj4si3cJc+KN8B5g==
+ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=pass
+ smtp.mailfrom=ppmas.cz; dmarc=pass action=none header.from=ppmas.cz;
+ dkim=pass header.d=ppmas.cz; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=ppmas.cz; s=selector1;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-SenderADCheck;
+ bh=nAv1hp7BH/GMwUpuGJ+nIuMJ0t0G6VQBWIMehY82z58=;
+ b=X6Qkmkxli+oSqc+vDg9AaWDiASN0hTqJkBpSsVjdjWZB8wSy5JAG091qA3Ls5FapcCV9z+8Y/CQL9zIYCq66nupVC+E0PBpzN+c1Lbxoxk4dQ3wDZYam9cRPYiEYSvtx50PYFupcoujcd6fbV5jL8BdENJyKcMrYP5c5+FIgfmg=
+Received: from VI1P191MB0688.EURP191.PROD.OUTLOOK.COM (2603:10a6:800:138::10)
+ by PA2P191MB2602.EURP191.PROD.OUTLOOK.COM (2603:10a6:102:417::21) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9587.19; Wed, 11 Feb
+ 2026 13:20:13 +0000
+Received: from VI1P191MB0688.EURP191.PROD.OUTLOOK.COM
+ ([fe80::60b0:1890:d398:f6c9]) by VI1P191MB0688.EURP191.PROD.OUTLOOK.COM
+ ([fe80::60b0:1890:d398:f6c9%6]) with mapi id 15.20.9611.008; Wed, 11 Feb 2026
+ 13:20:13 +0000
+From: EDA <helpdesk@ppmas.cz>
+To: "Viktor.Haspl@seznam.cz" <Viktor.Haspl@seznam.cz>,
+    "Viktor.Haspl@danfoss.com" <Viktor.Haspl@danfoss.com>,
+    "hasplova.sarka@seznam.cz" <hasplova.sarka@seznam.cz>
+Subject: =?utf-8?B?U2xvdmluc2vDoSA2MjNfSW5mb3JtYWNlIGsgcmVrb25zdHJ1a2NpIGNob2Rl?=
+ =?utf-8?Q?b?=
+Thread-Topic: =?utf-8?B?U2xvdmluc2vDoSA2MjNfSW5mb3JtYWNlIGsgcmVrb25zdHJ1a2NpIGNob2Rl?=
+ =?utf-8?Q?b?=
+Thread-Index: AQHcm1kkuDMoRCnLNE+hp/XFSfRoCw==
+Date: Wed, 11 Feb 2026 13:20:08 +0000
+Message-ID: <VI1P191MB0688B4E0EDD7D46DB023A156BA63A@VI1P191MB0688.EURP191.PROD.OUTLOOK.COM>
+Accept-Language: cs-CZ, en-US
+Content-Language: en-US
+X-MS-Has-Attach: yes
+X-MS-TNEF-Correlator:
+authentication-results: dkim=none (message not signed)
+ header.d=none;dmarc=none action=none header.from=ppmas.cz;
+x-ms-publictraffictype: Email
+x-ms-traffictypediagnostic: VI1P191MB0688:EE_|PA2P191MB2602:EE_
+x-ms-office365-filtering-correlation-id: 3028b77b-2570-487a-9805-08de697049f8
+x-ms-exchange-senderadcheck: 1
+x-ms-exchange-antispam-relay: 0
+x-microsoft-antispam: BCL:0;ARA:13230040|376014|1800799024|6049299003|42112799006|19092799006|366016|38070700021|8096899003|4053099003;
+x-microsoft-antispam-message-info: =?utf-8?B?Tnk0TkdRc01ZZ2NTOGhoL002VDJwUFBzUForMy9WZ0swcmhvZW54SjBYRHYv?=
+ =?utf-8?B?QVdMaC8xb0FJWW40K1g2bWwyc1NXdDVBZ3hHczNQVFc0aUhxUGtVWDJIMGt4?=
+ =?utf-8?B?bWwzSU1CSXd5MThFR2JDcXdnZzRHTlV6S1F4amlIekpqUVdFNERzV09lRHNx?=
+ =?utf-8?B?L01XOUNTcnZJUDFzS2xpRmhkRnVrRGZMM3NNbVhOWjUvaTUrNFZPaDN4Q2R0?=
+ =?utf-8?B?dlUyM3pCMmtoUDFNQkRlNVNTVkV2MHh2b0dSRGRmN0FaUmtudVl5VGc2OWN2?=
+ =?utf-8?B?SUVoUVJqSUhQdTVtdmlTNzd3TGJxSHY4NE95bEFhNGxQVHV5YXJCTVBveUsx?=
+ =?utf-8?B?T21Wd1A5ZnU2dVB3ZkFzekx6dHJEL2ZnUy9xZ2F3b3ZRaVlTWmlQMXdvck1M?=
+ =?utf-8?B?cFloYlcwTnNNVGE2ZjJyQ3FTNlJ4ZzA1ZzZEZVNEWVJ6VWYyWXFDS1NRZHIr?=
+ =?utf-8?B?S0g4Yk15QWV3eHNyR2JVOEdrMzRFT1JzbmxjcnR5MkQ5ZmpRRDBhd0h2M2lM?=
+ =?utf-8?B?MGRhWWJVZW9IZkZuMlRZZnpzQkZiNDk3TUpObk5jdGJvSE9Lc1k1VGREUmlJ?=
+ =?utf-8?B?dDBJUzI3Yk5QaEs1emJWU2dUK0lOQ2xXYVdaVTV1MmVzcjQyNkZraE84T2Nn?=
+ =?utf-8?B?dGdqanlZcXFkRExJWkZMK0xRZU1zd3JvdDhxQTdTWlZ1UXlIOVhUUHV0MjZW?=
+ =?utf-8?B?S0s1V1ZiWWlROFBwbUZNSDd4SmpLNFFzZ09VbW9LdDh4OE02UERVeEdKZ3Nw?=
+ =?utf-8?B?RGc3dFZhc1NpeW5jclNsZlIyZ0JZU2dNek1uUHJCRTN0cEdYeUoyR3VuNkJK?=
+ =?utf-8?B?aHJXSXZIei9nRmFtbklMZHBmOGlLaGk5NHZnWm5LMWU0aFVLU0Iwa1FteGJi?=
+ =?utf-8?B?Wkw3bjdiZFJSc0srTnEvRWllVXNzamFBOGlVNjBIalVCZjF4SVl2dE44b3pi?=
+ =?utf-8?B?ekdMTGNJblQwVDBjUmRRYkhBSkhLTjUwZ2NBZFZRVU9WZTBSQmprbFRtMk10?=
+ =?utf-8?B?ZjFuQ2xQSkZWa1BPK3NKOVlUcW96UEVaT2p0dWFhSHRqaFJHRjdhZDhVM21P?=
+ =?utf-8?B?TmJYTTRVS2RkN1lxSU81ZEJZNDNtaGtrQUhyak1xUTB3eUZPNzFnZm04N0hN?=
+ =?utf-8?B?M0dKazM4WVRYWGZFRVl0KzJpLzVDeGZuT0hiVEFvdVpIR1diNWNGbDZMd1Fw?=
+ =?utf-8?B?bTZGUGptYXdIbTBEVkNFRE51MHhoRGFZd2RFU3psWVVjcnlTQjZoZDNDbEJC?=
+ =?utf-8?B?dHlMdWdSUVphbjVMcDAyRXlyVExqamRMM1YrQjlXOFJiME9WeGQwb1RacURp?=
+ =?utf-8?B?UFl4YmhMVHFEc3IraG5NNTVvTmtkNDR3U29xSHlUUHFOUkRQZUpCby84eFBE?=
+ =?utf-8?B?YS9rdU1CN3EyUzNTQXNwQ1hFdlUwU2s4ZGpMZkRybDNvWE1OeEV6RExMcmw4?=
+ =?utf-8?B?bytzVTI3SndXRjFCVGdlS2VJcmdZQ01pMTRicVdTK2VzdEJtZThZa1crcmtZ?=
+ =?utf-8?B?c1QwOHpKUEhnRWxzYko0ZkJjeFZVV3l0ei92cEQ5YXRqU1ZmN0RLZzFKNmt4?=
+ =?utf-8?B?cU5tc1ZEbyszWms1YTkrcktzbDVkUnJKR3V5SXppamtsYnhHZVVPWnNmTHEx?=
+ =?utf-8?B?S1l0cEhkUTJpd2ptbklhL3I2d1p1Z1Z3UnMrSHMwaHJuMXBwSGhDemhyY0dn?=
+ =?utf-8?B?VmVxQjgwZjdSdk1uL1p0Z3hPS1RIUGxWWURGWlJBa2ZwTUFnSHBHVkRNZXUy?=
+ =?utf-8?B?Ymd0Ynk1Rmsza2E2NzNUbXMzRzZWUnJHbjVMT3pXa1VQZ24vS2EyWFpQYUlP?=
+ =?utf-8?B?YjFCQjQ3NzE4bnJhWFlqUFYrclJ5THIwYitWZXhrK0hkYVZ3b3FXdWJWbTda?=
+ =?utf-8?B?eEdRalJmN3ZadTBwbXRmMkFBWEJCaDgvbGlJcWtVbUt1MHZNM3kyOFFQRjg5?=
+ =?utf-8?B?T2FOUzVqejMwOWIyUi9hNnpNWjBONjNDVmxaK2xPYlllSEpRR1YrVExDbGQ1?=
+ =?utf-8?B?SWxKdUhsVmFSbjZjM0NYM2sxQW9hVmU3bHRmTHlHUU9HdmoxSnh2U2pibGk5?=
+ =?utf-8?B?bTVCcVNrWFFWeGIyQzBJdHVNdi9hUktnRFdwcndaNUdWbFZxSk94Y1VYVDMy?=
+ =?utf-8?Q?xXNE=3D?=
+x-forefront-antispam-report: CIP:255.255.255.255;CTRY:;LANG:cs;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:VI1P191MB0688.EURP191.PROD.OUTLOOK.COM;PTR:;CAT:NONE;SFS:(13230040)(376014)(1800799024)(6049299003)(42112799006)(19092799006)(366016)(38070700021)(8096899003)(4053099003);DIR:OUT;SFP:1102;
+x-ms-exchange-antispam-messagedata-chunkcount: 1
+x-ms-exchange-antispam-messagedata-0: =?utf-8?B?UVhnMkRXQXMwVXVFdCtxZFFFcE1JRmRmTlBldmVOR0s0WTJNd04rTHU5cEZa?=
+ =?utf-8?B?ejhZUldaQTlwODcwVy9VR3RQeGZpTWh6R0Y4MjBsM2FWQjVuaGtTYzVORDhE?=
+ =?utf-8?B?Q3R2NWoyNkpwWHJkVXNVcTMxSjYycSszTXF2Y2tIeHhFOStwZGQrenNmMW12?=
+ =?utf-8?B?N1JpajZLZU1MdW1iSVVBM2FVU01OS2UrSmZNeHdmUzJsaDhjUkJsM3hvbFlB?=
+ =?utf-8?B?V2RwRk4vRzdpN2pscG1TbGxvWEdZQlY5R1orWi9TVTZ1UVBKVWw2MUpMMlNN?=
+ =?utf-8?B?QkRoc3RsNVcyRkVhNEdHTllDOEE0Y1lkak1vaHBlY0JrbURJQWxLdlA1L0Fv?=
+ =?utf-8?B?bkpzNEpwbWxzMmRRdncxV21YU0tUTjlTTEx2Y3d2eEh2b3dyeTgxdWU3TlN1?=
+ =?utf-8?B?aHhZK25EZkc4T09NOXhXQ0pNUnpCUGVLOFFDZUZnZW1qbnFMN1hRZmc3YXc0?=
+ =?utf-8?B?WHVLTEtpbXV6NDRQYVF1T1VXMWJLcFNtLzk1eHYxeVlHNU45dnMvMk1SQkdu?=
+ =?utf-8?B?M0tycE1MckY5TDVFdWNJcVBIRU1weXlIV3VaMlB6cGxEbUdYOTNoRnpRb3Q4?=
+ =?utf-8?B?dTJ0U0oyVHdpMmNjSTZ5aGZkVDk5dEhQN29vOVVHMVlqYkhLaURvV3E5QTk1?=
+ =?utf-8?B?K1FicHV5dHF0Zkp2eVpuRXFjckJKa0Y4NmtIQnRiaWdEL003WUVwYS9WamRZ?=
+ =?utf-8?B?dmo4ckhsYjUwckMrR3NmZlErTFg2UWJ2QitrcUlmb2FIU2V3b1MzTkQ2L21i?=
+ =?utf-8?B?M0VhWkxtekZMcFRpbFNRaG1jWDF6U0o5VUU0YUNKV09JM2VjbVdlV0FLeFBD?=
+ =?utf-8?B?Q09GVFFvTTVqbjVCZVpQaXN6bDBVemlMSEE5SzIzajdOcEVyc004ZWxudzEw?=
+ =?utf-8?B?MGdMbVFueVp3ZlNOTGRlN3pJUCtZcHJQL1lQSWlpZmZza3cxKzN6eEpFSjc4?=
+ =?utf-8?B?Q0JiN3ZaQmFVSjhjYVhhcVROLzQxOVVoelBJcVhWejVSOVBRREpQc0lNOGxB?=
+ =?utf-8?B?Z21NZHBneEFLbVpNMUZiV1pzdzk4R2lpMDBQeTFJUzZJc01rWUo3V2E2d0NM?=
+ =?utf-8?B?dk5YZWRjM0hQUytHcG1GcSs1d1ZQMElWcERJMTVxeUF4V3lSZTRvSE92MjVV?=
+ =?utf-8?B?V1FwYUtqYXU2MkFyMDVqRTFoaENqd3REUEpvTWpxTWJqSmdyaUpUVm1EemhB?=
+ =?utf-8?B?b2s1bjR5ZzFwdFFYUERUSnNSdGtvMGd2MldqQkJRQ3ovakhpZERiZ0haYzVt?=
+ =?utf-8?B?RE9TOTVpNXR4YUNXcFRrZTA1bkhiNnNaUUVzRlJtajNvcythS0xid2Fra3k5?=
+ =?utf-8?B?RWNaVzZmQnNpcFZ4Mjh6REZyT0Y5Sk1tb3dLNUsyWmUvTkpKdHZyQk9MNmdT?=
+ =?utf-8?B?dDdFZWJvbWN2L3VQUFM5VXpXWnI5cnFIaUVCWm1od1NzSWFzRmtJVHoxeVl3?=
+ =?utf-8?B?dk82endTVUp0cVdNbjBOZThCOG43SnROL1F0VlM2QW1aRERPdG1iOW9zbFpj?=
+ =?utf-8?B?c1pST2VTTHVoMC84dlYzcVRIdmlBVFhrWVVrWlh1MUN4RE1SYWxrSC9ma3VC?=
+ =?utf-8?B?cWFzTFg1VlBJYy9WSTYvSGNiOHhLYnZDWkxBR0FsVi80clFYWUxTZ3hvT3Bm?=
+ =?utf-8?B?SWhOQnUrZGcwT0NUZW1TT1dpT1pxaXZzOVljMGFRaEpibEVBWURJKytlNTRh?=
+ =?utf-8?B?a0duZ2RrcHhaSFRDKzFFQlRIbFRrUXR2ZlVsWjg4bm5JbVJpcmZtV0lmSGtx?=
+ =?utf-8?B?NTVFVVk5MWlNdURjVkpSWVJ4OG91ZVVwQVV2V0FjYVFQS0xMK2hoOXIrOXdt?=
+ =?utf-8?B?VW1zT2lSU0JYRFBNcmF3VnJDMzZPcnVPTzBDSTZnZURmdTQ2THlJeHdiK1d5?=
+ =?utf-8?B?aXBmdzdTNjdyQUF2N29TenREaHlTMlVsT2Q2Y2daSC9Obm9CMzkxOGRaV1Jy?=
+ =?utf-8?B?bC9rSFFtMXE2dTlvWTZOd1dUSDgwczVPZzM5STRaMkk5bUZnTFArWlhaNVc1?=
+ =?utf-8?B?TUw0UWt4MHJtQk5VaHhDZk0zbXEvTDd6ekJNMlZQMC9sQzhGT0FCNjNFMU1E?=
+ =?utf-8?B?VTdLb1dQQXM5TTdTNDFyK0FFZlowVmdpdnFqMzVHb2xOOFd1bzV1eVFxNE1P?=
+ =?utf-8?B?S3VQcnJsa2l3RCs1Yk5Xa0x3am9CZWdwZ2lvT2c0dVJWdUJxeTl6Zy9yWFdM?=
+ =?utf-8?B?Zmo2Yks0c2JOYnJuckFsWTJUeUFFcUpvdU1JOXN5aGxHT2VibWsxdDVEUjNa?=
+ =?utf-8?B?QzRzallMK3lGZFhSTHNQUU1BOVlEQm9ZUFFJZVRGcU5GbFRSc1VqK0dhRnMr?=
+ =?utf-8?B?YWFIU2lIZVhuQzJLNG40VTdBdmg0VmtWZkhEOHBock5qQ1Q4bmZBdz09?=
+Content-Type: multipart/mixed;
+    boundary="_004_VI1P191MB0688B4E0EDD7D46DB023A156BA63AVI1P191MB0688EURP_"
+MIME-Version: 1.0
+X-OriginatorOrg: ppmas.cz
+X-MS-Exchange-CrossTenant-AuthAs: Internal
+X-MS-Exchange-CrossTenant-AuthSource: VI1P191MB0688.EURP191.PROD.OUTLOOK.COM
+X-MS-Exchange-CrossTenant-Network-Message-Id: 3028b77b-2570-487a-9805-08de697049f8
+X-MS-Exchange-CrossTenant-originalarrivaltime: 11 Feb 2026 13:20:08.1324
+ (UTC)
+X-MS-Exchange-CrossTenant-fromentityheader: Hosted
+X-MS-Exchange-CrossTenant-id: 2c7f79cd-a4a1-4f8d-a29e-204affc0d03b
+X-MS-Exchange-CrossTenant-mailboxtype: HOSTED
+X-MS-Exchange-CrossTenant-userprincipalname: etqBfXQsfSzHbJODxRypmFaObM7IN3Qgx4fwmtNkI6hzgbgu9O8X9E+mi6jawGeccpbZN8dhLb0PFFf2BECqfg==
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: PA2P191MB2602
+

@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Invoice xmlns="http://isdoc.cz/namespace/2013" version="6.0.1">
+  <DocumentType>1</DocumentType>
+  <ID>25010653</ID>
+  <UUID>F7C9D234-FC66-4A9F-8D24-B93015505DB0</UUID>
+  <IssuingSystem>Ekonomický a informační systém POHODA</IssuingSystem>
+  <IssueDate>2025-03-01</IssueDate>
+  <TaxPointDate>2025-03-01</TaxPointDate>
+  <VATApplicable>true</VATApplicable>
+  <ElectronicPossibilityAgreementReference/>
+  <Note>Pronájem Domsys 03/2025</Note>
+  <LocalCurrencyCode>CZK</LocalCurrencyCode>
+  <CurrRate>1</CurrRate>
+  <RefCurrRate>1</RefCurrRate>
+  <AccountingSupplierParty>
+    <Party>
+      <PartyIdentification>
+        <ID>29145643</ID>
+      </PartyIdentification>
+      <PartyName>
+        <Name>Data Evolution s.r.o.</Name>
+      </PartyName>
+      <PostalAddress>
+        <StreetName>Kolbenova</StreetName>
+        <BuildingNumber>923/34a</BuildingNumber>
+        <CityName>Praha 9</CityName>
+        <PostalZone>190 00</PostalZone>
+        <Country>
+          <IdentificationCode/>
+          <Name/>
+        </Country>
+      </PostalAddress>
+      <PartyTaxScheme>
+        <CompanyID>CZ29145643</CompanyID>
+        <TaxScheme>VAT</TaxScheme>
+      </PartyTaxScheme>
+      <RegisterIdentification>
+        <Preformatted>Společnost je zapsána v obchodním rejstříku vedeném u Městského soudu v Praze, oddíl C , vložka 203918.</Preformatted>
+      </RegisterIdentification>
+      <Contact>
+        <Telephone>212 240 880</Telephone>
+        <ElectronicMail>obchod@domsys.cz</ElectronicMail>
+      </Contact>
+    </Party>
+  </AccountingSupplierParty>
+  <AccountingCustomerParty>
+    <Party>
+      <PartyIdentification>
+        <ID>27212149</ID>
+      </PartyIdentification>
+      <PartyName>
+        <Name>Prague Property Management, a.s.</Name>
+      </PartyName>
+      <PostalAddress>
+        <StreetName>Československého exilu 2288/38</StreetName>
+        <BuildingNumber/>
+        <CityName>Praha4-Modřany</CityName>
+        <PostalZone>14300</PostalZone>
+        <Country>
+          <IdentificationCode/>
+          <Name/>
+        </Country>
+      </PostalAddress>
+      <PartyTaxScheme>
+        <CompanyID>CZ27212149</CompanyID>
+        <TaxScheme>VAT</TaxScheme>
+      </PartyTaxScheme>
+      <Contact>
+        <ElectronicMail>ppmpodatelna@ppmas.cz</ElectronicMail>
+      </Contact>
+    </Party>
+  </AccountingCustomerParty>
+  <InvoiceLines>
+    <InvoiceLine>
+      <ID>F5FB6663-9F9A-46AE-9655-0ACD822A5120</ID>
+      <InvoicedQuantity>1</InvoicedQuantity>
+      <LineExtensionAmount>91826.7</LineExtensionAmount>
+      <LineExtensionAmountTaxInclusive>111110.31</LineExtensionAmountTaxInclusive>
+      <LineExtensionTaxAmount>19283.61</LineExtensionTaxAmount>
+      <UnitPrice>91826.7</UnitPrice>
+      <UnitPriceTaxInclusive>111110.31</UnitPriceTaxInclusive>
+      <ClassifiedTaxCategory>
+        <Percent>21</Percent>
+        <VATCalculationMethod>0</VATCalculationMethod>
+        <VATApplicable>true</VATApplicable>
+      </ClassifiedTaxCategory>
+      <Note>Skupina A: 14412, Skupina B: 8869</Note>
+      <Item>
+        <Description>Pronájem aplikace Domsys 03/2025</Description>
+      </Item>
+    </InvoiceLine>
+  </InvoiceLines>
+  <TaxTotal>
+    <TaxSubTotal>
+      <TaxableAmount>91826.7</TaxableAmount>
+      <TaxAmount>19283.61</TaxAmount>
+      <TaxInclusiveAmount>111110.31</TaxInclusiveAmount>
+      <AlreadyClaimedTaxableAmount>0</AlreadyClaimedTaxableAmount>
+      <AlreadyClaimedTaxAmount>0</AlreadyClaimedTaxAmount>
+      <AlreadyClaimedTaxInclusiveAmount>0</AlreadyClaimedTaxInclusiveAmount>
+      <DifferenceTaxableAmount>91826.7</DifferenceTaxableAmount>
+      <DifferenceTaxAmount>19283.61</DifferenceTaxAmount>
+      <DifferenceTaxInclusiveAmount>111110.31</DifferenceTaxInclusiveAmount>
+      <TaxCategory>
+        <Percent>21</Percent>
+        <VATApplicable>true</VATApplicable>
+        <LocalReverseChargeFlag>false</LocalReverseChargeFlag>
+      </TaxCategory>
+    </TaxSubTotal>
+    <TaxAmount>19283.61</TaxAmount>
+  </TaxTotal>
+  <LegalMonetaryTotal>
+    <TaxExclusiveAmount>91826.7</TaxExclusiveAmount>
+    <TaxInclusiveAmount>111110.31</TaxInclusiveAmount>
+    <AlreadyClaimedTaxExclusiveAmount>0</AlreadyClaimedTaxExclusiveAmount>
+    <AlreadyClaimedTaxInclusiveAmount>0</AlreadyClaimedTaxInclusiveAmount>
+    <DifferenceTaxExclusiveAmount>91826.7</DifferenceTaxExclusiveAmount>
+    <DifferenceTaxInclusiveAmount>111110.31</DifferenceTaxInclusiveAmount>
+    <PayableRoundingAmount>0.69</PayableRoundingAmount>
+    <PaidDepositsAmount>0</PaidDepositsAmount>
+    <PayableAmount>111111</PayableAmount>
+  </LegalMonetaryTotal>
+  <PaymentMeans>
+    <Payment>
+      <PaidAmount>111111</PaidAmount>
+      <PaymentMeansCode>42</PaymentMeansCode>
+      <Details>
+        <PaymentDueDate>2025-03-22</PaymentDueDate>
+        <ID>66554321</ID>
+        <BankCode>2010</BankCode>
+        <Name>Fio banka, a.s.</Name>
+        <IBAN>CZ2120100000000066554321</IBAN>
+        <BIC>FIOBCZPPXXX</BIC>
+        <VariableSymbol>25010653</VariableSymbol>
+        <ConstantSymbol>0308</ConstantSymbol>
+      </Details>
+    </Payment>
+  </PaymentMeans>
+</Invoice>

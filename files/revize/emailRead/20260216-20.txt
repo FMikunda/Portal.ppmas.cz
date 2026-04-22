@@ -1,0 +1,11 @@
+2026-02-16 20:16:49	 Emails found: 1
+2026-02-16 20:16:49	 Processing email from: fmikunda@pc365.cz
+2026-02-16 20:16:49	   Subject: TEST
+2026-02-16 20:16:49	   Delivered: 2026-02-16 19:11:16
+2026-02-16 20:16:50	  SaveEmail Result: b:1;
+2026-02-16 20:19:46	 Emails found: 1
+2026-02-16 20:19:46	 Processing email from: fmikunda@pc365.cz
+2026-02-16 20:19:46	   Subject: Test Prilohy
+2026-02-16 20:19:46	   Delivered: 2026-02-16 19:19:27
+2026-02-16 20:19:47	   Number of Attachments: 1
+2026-02-16 20:19:47	  SaveEmail Result: b:1;

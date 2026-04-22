@@ -1,0 +1,12 @@
+ALTER TABLE `podatelna_svj_invoice` ADD `internalNote` TEXT NULL AFTER `invoiceText`; 
+ALTER TABLE `podatelna_svj_invoice` DROP `zalohaPocet`;
+ALTER TABLE `podatelna_svj_invoice` DROP `zalohaInterval`;
+ALTER TABLE `podatelna_svj_invoice` ADD `invoiceConfirmation` TINYINT NOT NULL DEFAULT '0' COMMENT '0 - neni vyzadovano\r\n1 - Pisemny souhlas\r\n2-PDF' AFTER `invoiceTax`; 
+ALTER TABLE `podatelna_svj_invoice` ADD `invoiceInkaso` TINYINT NULL DEFAULT NULL AFTER `invoiceTax`, ADD `invoiceTP` TINYINT NULL DEFAULT NULL AFTER `invoiceInkaso`; 
+ALTER TABLE `podatelna_svj_invoice` CHANGE `invoicePaid` `invoicePaid` TINYINT NULL DEFAULT NULL, CHANGE `invoiceTax` `invoiceTax` TINYINT NULL DEFAULT NULL; 
+ALTER TABLE `podatelna_svj_invoice` ADD `approverConfirmation` TEXT NULL AFTER `internalNote`; 
+ALTER TABLE `podatelna_svj_invoice_attachment` ADD `isConfirmation` TINYINT NULL DEFAULT NULL AFTER `isPrimary`, ADD INDEX (`isConfirmation`); 
+ALTER TABLE `podatelna_svj_email_attachment` ADD `parentAttachement` INT NULL AFTER `invoiceId`; 
+INSERT INTO `podatelna_svj_email_attachment_state` (`id`, `name`, `icon`, `color`, `waitingSend`, `waitingResponse`, `allowManual`, `showDashboard`) VALUES ('97', 'Archiv rozbalen', 'file-zip', 'emerald', '0', '0', '0', '0'); 
+UPDATE `podatelna_svj_invoice_stav` SET `stavColor` = 'violet' WHERE `podatelna_svj_invoice_stav`.`id` = 15; 
+DROP TABLE `ppmas2`.`podatelna_svj_timeline_milestone`;

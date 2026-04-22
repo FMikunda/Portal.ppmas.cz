@@ -1,0 +1,6 @@
+2024-11-03 18:50:01	 New Items for processing: 1
+2024-11-03 18:50:01	 Automate request #1 for Item Att|Eml1|, type:parseInvoice, model:, fileName:Faktura_240100082.pdf - Hnězdenská 10-24.pdf
+2024-11-03 18:50:02	 Response OK
+2024-11-03 18:51:01	 New Items for processing: 1
+2024-11-03 18:51:01	 Automate request #2 for Item Att|Eml1|, type:extractInvoice, model:model_1, fileName:Faktura_240100082.pdf - Hnězdenská 10-24.pdf
+2024-11-03 18:51:01	 Response OK

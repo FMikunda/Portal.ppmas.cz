@@ -1,0 +1,147 @@
+DORUČENÍ TĚMTO PŘÍJEMCŮM NEBO SKUPINÁM SE NEPODAŘILO:
+
+jindra.kahounova@eso-system.cz (jindra.kahounova@eso-system.cz)
+Vaši zprávu nešlo doručit. Služba DNS (Domain Name System)
+ohlásila, že doména příjemce neexistuje.
+
+Kontaktujte příjemce jiným způsobem (například telefonicky) a
+požádejte ho, aby informoval svého správce e-mailu, že jejich
+doména asi není správně zaregistrovaná u jejich doménového
+registrátora. Předejte mu níže uvedené podrobnosti o chybě. Je
+pravděpodobné, že správce e-mailu u příjemce je jedinou osobou,
+která může tento problém vyřešit.
+
+Další informace a tipy pro řešení tohoto problému najdete v
+tomto článku: https://go.microsoft.com/fwlink/?LinkId=389361.
+
+DIAGNOSTICKÉ INFORMACE PRO SPRÁVCE:
+
+Server pro generování: PR3P191MB0891.EURP191.PROD.OUTLOOK.COM
+
+jindra.kahounova@eso-system.cz
+Remote server returned '550 5.4.310 DNS domain eso-system.cz does not
+exist [Message=InfoDomainNonexistent]
+[LastAttemptedServerName=eso-system.cz]
+[GVX0EPF00037DB1.eurprd05.prod.outlook.com 2025-12-23T16:10:03.380Z
+08DE4056AE6870BA]'
+
+Původní hlavičky zprávy:
+
+ARC-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
+ b=iu8jvdN1Lb1nUKy92iorhiFTPdxc0QU+HYNMyJNrJ4Bx1FYe8baGs31yFxuYrHPueNmGdyDBFAoMozCXiP2fHwWtnEYlLoy9vF2SS0wDnqnPrktEGKtv6GgoIrnF+XpkID0i0o/X7vhO3nxWPAvkf1A+Jfk0Go5MGBHCJ8HCtf5hQYtA039gV4BZSsj92OYHjLCQrELawppNtmTHph05DMuyIblRhnJDM1SpQ5rIdev/4Hw4zXo6M/Y//B0XsdX6DnTBctr1MclxKIvMKcQEE+aVXYYdcbBN/39h0tfJnlvePzdI+sjOFuRS4/AxoURyCeRV5Ej/qeyrxvQA3CezXA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=G0zHaIYWBFunDnHs0pz9/gahBijl3NUMeylbPYSLqnc=;
+ b=kRdAQSZwIMTk46BAD4yp0Ee06DNwibOpHHJNHr1HRpAk22o/UNzN/poNWE8SqqrsKzGlqN6Vqqx141yeBwu1530keOFpg/q4rDn/fd7X9c7XyMZtUqOXXrbX3YuJq+iK/JUAmO2pzecBPuQhtSq30t+UOfVYCixJinA6btVKzt8buwz5eHCcKP0adiPQXozRVdG0CkZWoxRqvRaOdTPWXk28TZyd4qLHMKGSUJEPMGiXvF/lSegmgRZdMJC7Pty0001wxS/Uc03KamQoLq70ahVTu/9zWene8ux8Iyqz13v2N8XTGRMH6bIsRBYUCLqbeyf5MTRmTCjaQsV0f2k/dA==
+ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=pass
+ smtp.mailfrom=ppmas.cz; dmarc=pass action=none header.from=ppmas.cz;
+ dkim=pass header.d=ppmas.cz; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=ppmas.cz; s=selector1;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-SenderADCheck;
+ bh=G0zHaIYWBFunDnHs0pz9/gahBijl3NUMeylbPYSLqnc=;
+ b=f+qRuYJWaqretbTXNLRebCFGp6EiIVca5SyIzdSte81prARukxeCHELX7/vr3cbkqfcAupxFfUOM6H3dkOwaCyQXWua9aOigh0I5hSdjwv4mag8B4EVWuDpKlmEexHXnY5gguBgURdY7Y16oAvQccMbvHNwQYVKZ3Ue76m/h7Ok=
+Received: from AM0P191MB0675.EURP191.PROD.OUTLOOK.COM (2603:10a6:20b:146::17)
+ by PR3P191MB0891.EURP191.PROD.OUTLOOK.COM (2603:10a6:102:2b::8) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9456.11; Tue, 23 Dec
+ 2025 16:10:02 +0000
+Received: from AM0P191MB0675.EURP191.PROD.OUTLOOK.COM
+ ([fe80::f8b:7e00:fccd:575d]) by AM0P191MB0675.EURP191.PROD.OUTLOOK.COM
+ ([fe80::f8b:7e00:fccd:575d%6]) with mapi id 15.20.9434.009; Tue, 23 Dec 2025
+ 16:10:02 +0000
+From: Helpdesk <helpdesk@ppmas.cz>
+To: "miroslav.kahoun@it8.cz" <miroslav.kahoun@it8.cz>,
+    "jindra.kahounova@eso-system.cz" <jindra.kahounova@eso-system.cz>
+Subject: =?iso-8859-2?B?VuFub+hu7SBw+OFu7SBQUE0=?=
+Thread-Topic: =?iso-8859-2?B?VuFub+hu7SBw+OFu7SBQUE0=?=
+Thread-Index: AQHcdCaY35CTNrjJn0uO9f4J4FN8Vw==
+Date: Tue, 23 Dec 2025 16:10:02 +0000
+Message-ID: <AM0P191MB0675F125B7FE81282DF07824BAB5A@AM0P191MB0675.EURP191.PROD.OUTLOOK.COM>
+Accept-Language: cs-CZ, en-US
+Content-Language: en-US
+X-MS-Has-Attach:
+X-MS-TNEF-Correlator:
+authentication-results: dkim=none (message not signed)
+ header.d=none;dmarc=none action=none header.from=ppmas.cz;
+x-ms-publictraffictype: Email
+x-ms-traffictypediagnostic: AM0P191MB0675:EE_|PR3P191MB0891:EE_
+x-ms-office365-filtering-correlation-id: e3c011b1-4249-4845-52b5-08de423dba9a
+x-ms-exchange-senderadcheck: 1
+x-ms-exchange-antispam-relay: 0
+x-microsoft-antispam: BCL:0;ARA:13230040|19092799006|1800799024|376014|366016|38070700021|8096899003;
+x-microsoft-antispam-message-info: =?iso-8859-2?Q?fv5QK/o2yFHnTqzEPwNpDZC1cLFdTtmmiOvYeFJQaJF2t+GSHz9GiPTLvB?=
+ =?iso-8859-2?Q?VuBQzjl+BZk3MUm2SSrPKiu7ZrQT1YCHr0BsOtVuPq2E5a0QCMaPnnR1X1?=
+ =?iso-8859-2?Q?xVl4jMbd/Ci7pc2aaMcXGXeOS24DkC0BddT0pbvBBareHaDCjP8JKpOnYr?=
+ =?iso-8859-2?Q?spjtWoZG9+SkY5CDO+L9oxhkUjn/aSobUX1kvn91LD7+5OQFoUiE6K+Lza?=
+ =?iso-8859-2?Q?Yr4Pv00P3J+Bk3SymVWmQNDVphLk0caXV3+895+QhHM8pQV+H2Py6+YJBi?=
+ =?iso-8859-2?Q?6DcENuO+6teTFey8y0VE/BAD1W8Kx/k/W73YzS4K+4/ZGaT5KcDMcAlwps?=
+ =?iso-8859-2?Q?zyhqkfTDBWtekXylMMR/H0Ge+550aoCAhf7lqxY3DHIxZkIgp/T7zW3jOA?=
+ =?iso-8859-2?Q?BVd6Uz1vHrtNuWJYLAZsNndOxX9ipUHp5rShlPWmaSt99QmEZIPeqyDiFu?=
+ =?iso-8859-2?Q?6aHzlRY0i0fjPIDHTX1ga6OyeVk23JWCId5xb/pUujZBwf03JjaipiBUZX?=
+ =?iso-8859-2?Q?Q/rT79JCOP0mfYCEmqb7+382yEVlo+bm44WAjnOUhxfVkFF/HTm5wuyXpJ?=
+ =?iso-8859-2?Q?CzeSVr6Vfc1JPdT16+k0eHGOGGqkYD0DymcVAztG8ZKhyWwUyZAMuZ3BXu?=
+ =?iso-8859-2?Q?99J+EvSKEQ+8tzUBtC5TvTeoQsqim5CabSKpZifATEXmv2hnMPg42gYUNt?=
+ =?iso-8859-2?Q?P16dm7nb54+XYsOskb91fcS2YrOF3xSRI40B4+OAFNyJWtmlEExeX3jJDS?=
+ =?iso-8859-2?Q?E06v0ekX06JdvZCIyxucH7Iw6RQPVgDLQXo0D+Zrd+MNZOlTTbTELVKvKZ?=
+ =?iso-8859-2?Q?sx0XGq4bOW0a1uMyIIYFxr2lgt+GOMd5QVQXcHbXt3pb9FE3zgDBykeoxz?=
+ =?iso-8859-2?Q?FOeEm6rEMHg9I/4cRUIKkFvMfvE1CT8h3uPbXgng5PPB/zJzJrH1odIr4q?=
+ =?iso-8859-2?Q?/LjsvZ3V9HooOMotCwk2ANficcrSlfqkXeMKPMz/EbnHuFmoUg8BAua+iG?=
+ =?iso-8859-2?Q?FoUm3xe4UfdGEUDAHg1AZM3ZWujaP73Cl09r7LmKBQMeiaZ/hQLZgot32C?=
+ =?iso-8859-2?Q?5+aio1/GkOFU+xxEjzbc/icKETLFx5MtesIRWMsYbC66eH18hQho6nfOwe?=
+ =?iso-8859-2?Q?wyCQv0nwpIWkt9wTttFeqG583GTfztK28RYIWgIafosJMysGWkou2Zx3G0?=
+ =?iso-8859-2?Q?hva/rqViYqT08nCLTVM/ZjEjP2t8WlPIxiQlpZrXiDX1jdclDuIy0cM6cN?=
+ =?iso-8859-2?Q?CQh4KAQJLp2Vs61Kq2hfWrW9y//AKNkkY4N/VIjHjIcZc4VdVpVpzbew6c?=
+ =?iso-8859-2?Q?QNuLHsCUZb5DblYPXehjD1DJaZCUAgRy8vd8ORovWHu/4M0JeCHTAHyNp9?=
+ =?iso-8859-2?Q?Bgk1LIAL1RfhCoHp3midGjBF8sl/jKv9ljMSOF1t7pS8VIPWqzUtbZCZXg?=
+ =?iso-8859-2?Q?ol73R8c4vizgw4oAdR6k9Xhg//CQAtKG65EvwGWbsOxIkeUeCPW6bY8Qif?=
+ =?iso-8859-2?Q?DFuriz6VO0B6L/XMcNVCv1GIdgaLhBHVHj3IjqO6pq2QsFiOPJMnQyUbbz?=
+ =?iso-8859-2?Q?4kBtRcqxsnorHLmRS4cdRWwlGV82?=
+x-forefront-antispam-report: CIP:255.255.255.255;CTRY:;LANG:cs;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:AM0P191MB0675.EURP191.PROD.OUTLOOK.COM;PTR:;CAT:NONE;SFS:(13230040)(19092799006)(1800799024)(376014)(366016)(38070700021)(8096899003);DIR:OUT;SFP:1102;
+x-ms-exchange-antispam-messagedata-chunkcount: 1
+x-ms-exchange-antispam-messagedata-0: =?iso-8859-2?Q?FdNZFTNaRzxn8qgguoYTDE+80zb4DRdPRVCAqJ3UAalv6d+0qlYBoOW+A4?=
+ =?iso-8859-2?Q?c54ezCj7j/4MIj2Zri2CVdlCYyjm7sKPegJQxxvG/Ak41C4OcrKakHZsBk?=
+ =?iso-8859-2?Q?UFncVeWNdIT/UU+AT2Ed/52e6DVk/+7U0JkY70EE9ys1cQXknQpeW6IUDg?=
+ =?iso-8859-2?Q?WOJ/RLqsnDzwYfinR+eWiTIBXf9o347MduhHwQDpB5qrV3Mo5pXBwHNAwv?=
+ =?iso-8859-2?Q?9oHw3Xe0j+ilndR/74DzjUzxA7w095tRr6sj+x1YG+TSD5xpqYYKjFA07D?=
+ =?iso-8859-2?Q?jNEhj14Ycupsoj7nbexTJVxIkH2aZN2q9g6lp/D16tgX2yXe49i4OlM8pe?=
+ =?iso-8859-2?Q?i64/RCtI6YrxKu0Y+gkSQjb6qbWuE2n05P23S7gzs6mf4KJcGhY3jfenzc?=
+ =?iso-8859-2?Q?MgjznWwcENpXDbGLlwZ2JFKLrvll8ZeCw/RLGKSaT4IEtQSTR4sNlIYA2J?=
+ =?iso-8859-2?Q?8TzNgFJJcquABGSlocgF5dSHO68gDafeziUGwmKTzWVneUoTTncMsS6CTx?=
+ =?iso-8859-2?Q?U2wqC6SvQls/9hQLT3uZgY5L+hXdMpublSGxrM8gODwD0eR3WH1V3PHicU?=
+ =?iso-8859-2?Q?81o+ee9whOiKN61OyXhadO2sBaCIo/9XKGu5FsKujEq4X5143MgcH9vXmz?=
+ =?iso-8859-2?Q?2nHoe38PmgvgvrD39J4SR+KIeixTAd+oDlHHi/NinqDwWwPNrRfzT/Y7Vr?=
+ =?iso-8859-2?Q?LKU+bu8JNDgeQAlVXiJYz3PZvzFZfZlMF3OeQdskGSIRCX3/hj2Kbt5YER?=
+ =?iso-8859-2?Q?2KvhFJg7MUHf31F7EWxTne8u1x2usmHfut/eHcpbuhghBLOMf2BpOwHkRD?=
+ =?iso-8859-2?Q?cXjtmbwjHd4RlgTUCUDFmOaI0iOrKr7fvhcTmf1vCc+XEBphTavFomMXYN?=
+ =?iso-8859-2?Q?5FDEqg14uH0GL1IQcK04J/L8p2NQb6mwkrqPQIrALmgDL6yLL7T10bONwr?=
+ =?iso-8859-2?Q?meQlJr8MmaA9/Q+CMlbGjNDbp2i5t0c9LbgBmh54C1lPKY5+foWVc7UyuW?=
+ =?iso-8859-2?Q?MLlL6M38CrLe6JbZA55INvdBVhMsfrvjR91A91nkDdkrMmU67IgMDNIxbf?=
+ =?iso-8859-2?Q?TWkiY8q1BZHy3pQB9xm0AWLa3dWBvPFlvSgTBQrVd4mXNt8A/pYE4I4SsK?=
+ =?iso-8859-2?Q?E2A/khARQ+UMq96rUnbmbitIVBllosoeQxfr9Oe7rQShuDpEci4Vf537SM?=
+ =?iso-8859-2?Q?SvY3qY268xeONYRszPiVesBxMQPQ1ib0aFs3RjsXYDJFTfXHcj/FYXMaCy?=
+ =?iso-8859-2?Q?a+uhLxKp2cZXJPzS5FFhFfBEZxY6fMZHv/4a9UlJag7UFQkrXDzcFSIuzG?=
+ =?iso-8859-2?Q?+S/z5K4BxlDZ6CGisubSvUDQHaQ7sG/RZRh2+AASrFSBCQGpddeOBX8BP5?=
+ =?iso-8859-2?Q?Ppz/ZkBpIB5NP+3CcKVm5GqmvBoH1uAYuGc8KbuFLp/BfOBs5IzuHC4LBW?=
+ =?iso-8859-2?Q?GTZJ89xBW2AF9dyLjxoQr7y3HpOM7lG/uxkqkWOuJzpLTMQBIDC4l4AOjZ?=
+ =?iso-8859-2?Q?ITaRGQ4cwneq9lk6TxOBzStg0CNXeZqivT0BGU37/WeC99hznex6HFnLiF?=
+ =?iso-8859-2?Q?eNIoG7qpPaaNBhk+TJt+zxnriCX9u+oE8neBauo4kMECjmxhNDISlNNpXU?=
+ =?iso-8859-2?Q?di+IE9suCt780qkdFFItly9ULvuLxJGBgN0ICZkfcZSXHaktOK7p8Z+tE3?=
+ =?iso-8859-2?Q?3m0bli21HYFzdfxbEvM6yxbJuHrn85HidGud5ez1xvmf8YPN0qzvncf6Af?=
+ =?iso-8859-2?Q?i1FaZfZx5QaqZJuzD5Q5QsDgYgGNzJpmhPJRLOb4BRbJNbWZXL6wI8sk+U?=
+ =?iso-8859-2?Q?mfylqAq9eA=3D=3D?=
+Content-Type: multipart/alternative;
+    boundary="_000_AM0P191MB0675F125B7FE81282DF07824BAB5AAM0P191MB0675EURP_"
+MIME-Version: 1.0
+X-OriginatorOrg: ppmas.cz
+X-MS-Exchange-CrossTenant-AuthAs: Internal
+X-MS-Exchange-CrossTenant-AuthSource: AM0P191MB0675.EURP191.PROD.OUTLOOK.COM
+X-MS-Exchange-CrossTenant-Network-Message-Id: e3c011b1-4249-4845-52b5-08de423dba9a
+X-MS-Exchange-CrossTenant-originalarrivaltime: 23 Dec 2025 16:10:02.3680
+ (UTC)
+X-MS-Exchange-CrossTenant-fromentityheader: Hosted
+X-MS-Exchange-CrossTenant-id: 2c7f79cd-a4a1-4f8d-a29e-204affc0d03b
+X-MS-Exchange-CrossTenant-mailboxtype: HOSTED
+X-MS-Exchange-CrossTenant-userprincipalname: Ksm1xoyrZthakci9LOW97jdyibOA+6q2ExUyZP/wFvdDUzhBuNZVAqZSxkAKdVkB5XFI6fJAtK2ROCyAOdjACw==
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: PR3P191MB0891
+

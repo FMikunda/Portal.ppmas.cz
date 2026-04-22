@@ -1,0 +1,263 @@
+<html lang="cs"><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><style type="text/css">
+<!--
+#a a
+	{padding:0}
+body
+	{margin:0;
+	padding:0}
+table, td
+	{border-collapse:collapse}
+img
+	{border:0;
+	height:auto;
+	line-height:100%;
+	outline:none;
+	text-decoration:none}
+p
+	{display:block;
+	margin:13px 0}
+-->
+</style><style type="text/css">
+<!--
+-->
+</style><style type="text/css">
+<!--
+-->
+</style><style type="text/css">
+<!--
+-->
+</style><style type="text/css">
+<!--
+@media only screen and (min-width:480px){
+.a
+	{width:100%!important;
+	max-width:100%}
+.b
+	{width:33.333333333333336%!important;
+	max-width:33.333333333333336%}
+
+	}
+-->
+</style><style media="screen and (min-width:480px)">
+<!--
+.c .a
+	{width:100%!important;
+	max-width:100%}
+.c .b
+	{width:33.333333333333336%!important;
+	max-width:33.333333333333336%}
+-->
+</style><style type="text/css">
+<!--
+[owa] .a
+	{width:100%!important;
+	max-width:100%}
+[owa] .b
+	{width:33.333333333333336%!important;
+	max-width:33.333333333333336%}
+-->
+</style><style type="text/css">
+<!--
+.d
+	{text-decoration:none}
+@media all and (max-width:480px){
+.e
+	{display:none!important}
+
+	}
+@media all and (min-width:481px){
+.f
+	{display:none!important}
+
+	}
+@media all and (max-width:480px){
+.g td
+	{width:100%!important}
+
+	}
+@media all and (max-width:480px){
+.h
+	{font-size:16px!important}
+.i
+	{font-size:16px!important}
+.j
+	{font-size:14px!important}
+.k
+	{font-size:37px!important}
+.l
+	{font-size:30px!important}
+.m
+	{font-size:26px!important}
+.n
+	{font-size:16px!important}
+.o
+	{font-size:16px!important}
+.p
+	{font-size:16px!important}
+.q
+	{font-size:14px!important}
+.r
+	{font-size:30px!important}
+.s
+	{font-size:16px!important}
+.h
+	{line-height:25.6px!important}
+.i
+	{line-height:22.4px!important}
+.k
+	{line-height:40.7px!important}
+.l
+	{line-height:33px!important}
+.m
+	{line-height:28.6px!important}
+.n
+	{line-height:22.4px!important}
+.q
+	{line-height:19.599999999999998px!important}
+.r
+	{line-height:33px!important}
+.t > table
+	{width:100%!important}
+.u
+	{display:none!important}
+.v .w > table > tbody > tr > td
+	{padding-bottom:24px!important}
+.x .w > table > tbody > tr > td
+	{padding-top:24px!important}
+.v.w > table > tbody > tr > td
+	{padding-bottom:24px!important}
+.x.w > table > tbody > tr > td
+	{padding-top:24px!important}
+.y .w > table > tbody > tr > td
+	{padding-top:16px!important}
+.z .w > table > tbody > tr > td
+	{padding-right:16px!important}
+.ab .w > table > tbody > tr > td
+	{padding-bottom:16px!important}
+.bb .w > table > tbody > tr > td
+	{padding-left:16px!important}
+.cb .w > table > tbody > tr > td
+	{padding-left:0px!important}
+.db .w > table > tbody > tr > td
+	{padding-right:0px!important}
+.eb > table > tbody > tr > td
+	{padding-right:16px!important}
+.fb > table > tbody > tr > td
+	{padding-left:16px!important}
+
+	}
+@media all and (min-width:481px){
+.gb .hb
+	{margin-left:16px!important}
+.gb .hb
+	{margin-right:16px!important}
+
+	}
+@media only screen and (max-width:480px){
+.ib > table > tbody > tr > td
+	{padding-bottom:0px!important}
+.jb > table > tbody > tr > td
+	{padding-top:24px!important}
+.kb
+	{width:36px!important;
+	height:36px!important}
+.lb
+	{width:12px!important}
+.mb
+	{margin:12px!important}
+.nb
+	{line-height:32px!important}
+.ob
+	{line-height:25px!important}
+.pb
+	{padding:0!important}
+.qb
+	{max-width:100%!important}
+.rb
+	{max-width:unset!important}
+.sb > table > tbody > tr > td
+	{padding-bottom:10px!important}
+.tb
+	{display:block!important;
+	padding-bottom:18px!important;
+	padding-top:18px!important}
+.tb > *
+	{width:70px!important;
+	border-width:1px!important}
+.ub
+	{padding-top:0px!important;
+	padding-bottom:0px!important}
+.vb
+	{padding-bottom:0px!important}
+.sb > table > tbody > tr > td
+	{padding-top:0px!important}
+.wb > table > tbody > tr > td
+	{padding:0!important}
+.xb
+	{padding:0!important}
+.yb > table > tbody > tr > td
+	{padding-top:8px!important;
+	padding-bottom:10px!important}
+.zb > table > tbody > tr > td
+	{padding-top:20px!important;
+	padding-bottom:10px!important}
+.ac
+	{padding-top:0px!important;
+	padding-bottom:18px!important}
+.ac > *
+	{width:70px!important}
+.bc
+	{padding:0 20px!important}
+.cc
+	{padding:10px 20px 0!important}
+.dc > div
+	{height:0px!important}
+.ec > table > tbody > tr > td
+	{padding-top:0px!important}
+.ec .w > table > tbody > tr > td
+	{padding-top:40px!important}
+
+	}
+@media only screen and (min-width:480px){
+.html-emails-background > tbody > tr > td
+	{padding:24px 0!important}
+.wb.fc > table
+	{border-right:1px solid #000000!important}
+.wb.gc > table
+	{border-left:1px solid #000000!important}
+.wb.hc > table
+	{height:67px!important}
+
+	}
+a, a:visited
+	{text-decoration:none}
+a, a:active, a:visited, a:hover, a:link
+	{color:#109FFF}
+.ic > table > tbody > tr > td
+	{overflow:hidden}
+.ic > div > table > tbody > tr > td
+	{overflow:hidden}
+[class="x_html-emails-background"]
+	{background-color:#F7F7F7!important}
+.tb
+	{display:none}
+[owa] .jc, [owa] .kc
+	{width:50%!important}
+[owa] .lc
+	{width:100%!important;
+	max-width:100%!important}
+[owa] .mc
+	{max-width:300;
+	margin:0 auto}
+[owa] .nc > table > tbody > tr > td
+	{padding:20px 0px 20px 0px!important}
+[owa] .oc > table > tbody > tr > td
+	{padding:40px 0px 20px 0px!important}
+[owa] .pc
+	{vertical-align:bottom!important}
+-->
+</style><meta name="format-detection" content="telephone=no,date=no,address=no,email=no,url=no"></head><body style="word-spacing:normal; background-color:#FFFFFF"><div style="display:none; font-size:1px; color:#ffffff; line-height:1px; max-height:0px; max-width:0px; opacity:0; overflow:hidden"><span>Co dokáže proměnit běžný městský dům v atraktivní, zdravé a energeticky úsporné místo k životu? V případě dejvického Trojdomí to byla odvaha ke změně, vytrvalost výboru SVJ a kvalitní práce odborn&amp;iacut</span><span>‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;</span></div><div style=""><div style="color:transparent; visibility:hidden; opacity:0; font-size:0px; border:0; max-height:1px; width:1px; margin:0px; padding:0px; border-width:0px!important; display:none!important; line-height:0px!important"><img src="https://u20043178.ct.sendgrid.net/wf/open?upn=u001.4ZgghKTP9ayE10gkFFbPSP7uB7oCaYlq37vjk7QRkgVjyxMtHLxeI2n0ClGhMEBczb0dI2Rl7pm0ytrI-2FYU0SG-2FweYgSkcQR12OzPaCgQucjTEwaCITDIzsJtdfYzXFZUN5ujTEdArmzKMdeEz0fGEji7WNJjkfIv-2FGaasKEYDw49weA0GKfgD4T8yNUd-2BaVnn-2BhpZoIardW3wq1rX6Eg3W9gjYeTmPLDa6-2FqqyNRBFtXqL-2BrXopW77dT7LVZTaSnjP8o0m-2FoFB1nyS9RDFeTsrQZLpVKK1EJ-2FtClo-2BR-2F-2B4xrll0bDX5tNwIP3tzfdE-2FlJxcCBVia85V9RCri27-2BsHWnQGFfXl9qbsWxHIRUzqPZF8vevaasPM-2F5S7dnFs7iF3CBv8Fs9Byh0nW9saTfM1hfkEaMgrBdgH6VhYgmz7AaXpH63lXf-2FBE7yVINS2CkJCId9egMyXjd-2BIK0U4Av7zh-2FPd2RjjsOXM8RCFNA2VNgXbCRQu29KIS6OncnMdZq-2FxiUrnJobHZ20bEqghhR9NUGYqsyJpHUCEoTyBFOJG6gqteBFiCW5UP9rAOR9szrGJo35iiV2N3w1J25D3vvwTGojDbhPDKKul5cgUtG-2BHcxY-2B3VGyr2wQYXXaLIli-2BnC-2BXkIw5HAVNd2Sm9lKLJxsCi3rmJbZeNIm6qMiEYAoF6y2kidmyGCPTdjygMKGYO" alt="" width="1" height="1" border="0" style="height:1px!important; width:1px!important; border-width:0!important; margin-top:0!important; margin-bottom:0!important; margin-right:0!important; margin-left:0!important; padding-top:0!important; padding-bottom:0!important; padding-right:0!important; padding-left:0!important"></div><style>
+<!--
+-->
+</style><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#FFFFFF; background-color:#FFFFFF; width:100%"><tbody><tr><td><div style="margin:0px auto; max-width:732px"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%"><tbody><tr><td style="direction:ltr; font-size:0px; padding:18px 20px 18px 20px; text-align:center"><div class="" style="font-size:0px; text-align:left; direction:ltr; display:inline-block; vertical-align:top; width:100%"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="vertical-align:top"><tbody><tr><td align="center" style="font-size:0px; padding:0; word-break:break-word"><div style="font-family:Helvetica,Ubuntu,Arial,sans-serif; font-size:12px; line-height:20px; text-align:center; color:#757575; white-space:pre-wrap"><strong style="font-weight:normal">Nezobrazuje se Vám tato zpráva? <u><a href="https://opravitfasadu.cz/so/e4PnCinbJ/c?w=ZmYoXkDKmF1gV6qK3tG909twkYWM95enJVrNsR8Ixnk.eyJ1IjoiaHR0cHM6Ly9vcHJhdml0ZmFzYWR1LmN6L3NvL2U0UG5DaW5iSj9sYW5ndWFnZVRhZz1jcyIsIm0iOiJtYWlsIiwiYyI6ImU5MmM4ZTk1LWIwODMtNDk2ZS1hZWVhLThiN2I4ZDk0N2JmOCJ9" rel="noopener noreferrer" target="_blank" style="font-family:Helvetica,Ubuntu,Arial,sans-serif; color:#222222; font-size:12px; line-height:20px; text-decoration:none">Zobrazit v&nbsp;prohlížeči</a></u></strong></div></td></tr></tbody></table></div></td></tr></tbody></table></div></td></tr></tbody></table><table align="center" class="html-emails-background" border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" bgcolor="#F7F7F7" style="background:#F7F7F7; width:100%; background-color:#F7F7F7"><tbody><tr><td><div style="margin:0px auto; max-width:732px"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%"><tbody><tr><td style="direction:ltr; font-size:0px; padding:16px; text-align:center"><div style="margin:0px auto; max-width:700px"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%"><tbody><tr><td style="border-left:0; border-right:0; border-top:0; direction:ltr; font-size:0px; padding:0; text-align:center"><div class="" style="font-size:0px; text-align:left; direction:ltr; display:inline-block; vertical-align:top; width:100%"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="vertical-align:top"><tbody><tr><td class="dc" style="background:#FFFFFF; font-size:0px; word-break:break-word"><div style="height:0px; line-height:0px"> </div></td></tr></tbody></table></div></td></tr></tbody></table></div><div class="h fb cb eb db x ec nc" style="color:#000000; font-family:helvetica,sans-serif; line-height:1.6; font-size:16px; background:#FFFFFF; background-color:#FFFFFF; margin:0px auto; max-width:700px"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#FFFFFF; background-color:#FFFFFF; width:100%"><tbody><tr><td style="border-left:0; border-right:0; direction:ltr; font-size:0px; padding:0px 60px 0px 60px; text-align:center"><div class="w" style="font-size:0px; text-align:left; direction:ltr; display:inline-block; vertical-align:top; width:100%"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td style="background-color:transparent; border:0px none transparent; border-radius:0px; vertical-align:top; padding:60px 0px 0px 0px"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td align="left" class="pb" style="font-size:0px; padding:0px; word-break:break-word"><div style="font-family:helvetica,sans-serif; font-size:16px; font-style:normal; line-height:1; text-align:left; text-transform:none; color:#000000; white-space:pre-wrap"><div style="text-align:center"><h2 class="r nb" style="margin:0; font-weight:normal; color:#000000; font-family:helvetica,sans-serif; font-size:40px; line-height:44px">Trojdomí v Dejvicích se</h2><h2 class="r nb" style="margin:0; font-weight:normal; color:#000000; font-family:helvetica,sans-serif; font-size:40px; line-height:44px">&nbsp; proměnilo k nepoznání – pohodlí, úspory a nový vzhled</h2><h2 class="r nb" style="margin:0; font-weight:normal; color:#000000; font-family:helvetica,sans-serif; font-size:40px; line-height:44px">&nbsp;</h2></div></div></td></tr></tbody></table></td></tr></tbody></table></div></td></tr></tbody></table></div><div class="fb cb eb db" style="background:#FFFFFF; background-color:#FFFFFF; margin:0px auto; max-width:700px"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#FFFFFF; background-color:#FFFFFF; width:100%"><tbody><tr><td style="border-left:0; border-right:0; direction:ltr; font-size:0px; padding:0px 100px 0px 100px; text-align:center"><div class="w" style="font-size:0px; text-align:left; direction:ltr; display:inline-block; vertical-align:top; width:100%"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td style="vertical-align:top; padding:0px 0px 0px 0px"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td align="center" style="font-size:0px; padding:0px; word-break:break-word"><div style="font-family:Ubuntu,Helvetica,Arial,sans-serif; font-size:13px; line-height:1; text-align:center; color:#000000; white-space:pre-wrap"><a href="https://opravitfasadu.cz/so/e4PnCinbJ/c?w=Rvb2nLNkSIOvKGxQVMjmBzNDOfSpd57bOXdx3lagO0g.eyJ1IjoiaHR0cHM6Ly93d3cub3ByYXZpdGZhc2FkdS5jei9wb3N0L3Ryb2pkb20lQzMlQUQtdi1kZWp2aWMlQzMlQURjaC1zZS1wcm9tJUM0JTlCbmlsby1rLW5lcG96biVDMyVBMW4lQzMlQUQtcG9ob2RsJUMzJUFELSVDMyVCQXNwb3J5LWEtbm92JUMzJUJELXZ6aGxlZCIsInIiOiI4OTcxMDY0OS05Zjk5LTRiNzUtYWUyYi05ZTI2NTAyNTg1NDEiLCJtIjoibWFpbCIsImMiOiJlOTJjOGU5NS1iMDgzLTQ5NmUtYWVlYS04YjdiOGQ5NDdiZjgifQ" target="_blank" style="display:inline-block; max-width:100%"><img src="https://static.wixstatic.com/media/394487_b2a8ac6ab962414c9a933fba425ab9e5~mv2.png/v1/fit/w_1000,h_2000,al_c,q_85/394487_b2a8ac6ab962414c9a933fba425ab9e5~mv2.png" width="auto" alt="" style="display:inline-block; max-width:100%; vertical-align:middle; width:auto"></a></div></td></tr></tbody></table></td></tr></tbody></table></div></td></tr></tbody></table></div><div class="h fb cb eb db x nc" style="color:#000000; font-family:helvetica,sans-serif; line-height:1.6; font-size:16px; background:#FFFFFF; background-color:#FFFFFF; margin:0px auto; max-width:700px"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#FFFFFF; background-color:#FFFFFF; width:100%"><tbody><tr><td style="border-left:0; border-right:0; direction:ltr; font-size:0px; padding:0px 60px 0px 60px; text-align:center"><div class="w" style="font-size:0px; text-align:left; direction:ltr; display:inline-block; vertical-align:top; width:100%"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td style="background-color:transparent; border:0px none transparent; border-radius:0px; vertical-align:top; padding:40px 0px 20px 0px"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td align="left" class="pb" style="font-size:0px; padding:0px; word-break:break-word"><div style="font-family:helvetica,sans-serif; font-size:16px; font-style:normal; line-height:1; text-align:left; text-transform:none; color:#000000; white-space:pre-wrap"><div style="text-align:center"><p class="h ob" style="margin:0; color:#000000; font-family:helvetica,sans-serif; font-size:16px; line-height:25px">&nbsp;</p><p class="h ob" style="margin:0; color:#000000; font-family:helvetica,sans-serif; font-size:16px; line-height:25px">Co dokáže proměnit běžný městský dům v atraktivní, zdravé a energeticky úsporné místo k životu? V případě dejvického Trojdomí to byla odvaha ke změně, vytrvalost výboru SVJ a kvalitní práce odborníků.</p><p class="h ob" style="margin:0; color:#000000; font-family:helvetica,sans-serif; font-size:16px; line-height:25px">Původním impulzem k rekonstrukci byly nepříjemné plísně v bytech a chátrající fasáda. Rekonstrukce se vlastníci dočkali po 8 letech a ....</p></div></div></td></tr></tbody></table></td></tr></tbody></table></div></td></tr></tbody></table></div><div class="fb cb eb db" style="background:#FFFFFF; background-color:#FFFFFF; margin:0px auto; max-width:700px"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#FFFFFF; background-color:#FFFFFF; width:100%"><tbody><tr><td style="border-left:0; border-right:0; direction:ltr; font-size:0px; padding:0px 20px 0px 20px; text-align:center"><div class="w" style="font-size:0px; text-align:left; direction:ltr; display:inline-block; vertical-align:top; width:100%"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td style="vertical-align:top; padding:20px 0px 20px 0px"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td align="center" valign="middle" class="ic" style="font-size:0px; padding:0; word-break:break-word"><div style="max-width:400px"><table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:separate; line-height:100%"><tbody><tr><td align="center" bgcolor="transparent" role="presentation" valign="middle" style="border:solid 1px #000000; border-radius:1px; background:transparent; overflow:visible"><a href="https://opravitfasadu.cz/so/e4PnCinbJ/c?w=xADdWTJS6zUrVxCTYLlhg2Mdjz-dsBGmTsxd_vOfvpw.eyJ1IjoiaHR0cHM6Ly93d3cub3ByYXZpdGZhc2FkdS5jei9wb3N0L3Ryb2pkb20lQzMlQUQtdi1kZWp2aWMlQzMlQURjaC1zZS1wcm9tJUM0JTlCbmlsby1rLW5lcG96biVDMyVBMW4lQzMlQUQtcG9ob2RsJUMzJUFELSVDMyVCQXNwb3J5LWEtbm92JUMzJUJELXZ6aGxlZCIsInIiOiIwZjcxMTBkOC05NWRiLTQ2MjctYjZkZS1mNmUyNTM4NTNhNzgiLCJtIjoibWFpbCIsImMiOiJlOTJjOGU5NS1iMDgzLTQ5NmUtYWVlYS04YjdiOGQ5NDdiZjgifQ" rel="noopener" target="_blank" style="display:block; background:transparent; color:#000000; font-family:helvetica,sans-serif; font-size:16px; font-weight:normal; line-height:120%; margin:0; text-decoration:none; text-transform:none; padding:12px 40px 12px 40px; border-radius:1px"><strong style="font-weight:inherit">čti dále</strong></a><img height="1" src="https://static.wixstatic.com/media/8f5152_9c9b518c839548d68838a8d097857b62~mv2.gif" alt="" style="display:block; width:98px!important; height:1px; max-width:100%!important; max-height:1px"></td></tr></tbody></table></div></td></tr></tbody></table></td></tr></tbody></table></div></td></tr></tbody></table></div><div class="fb cb eb db sb" style="background:#FFFFFF; background-color:#FFFFFF; margin:0px auto; max-width:700px"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#FFFFFF; background-color:#FFFFFF; width:100%"><tbody><tr><td style="border-left:0; border-right:0; direction:ltr; font-size:0px; padding:20px 20px 20px 20px; text-align:center"><div class="xb" style="height:10px; padding:0px 0px 0px 0px"></div><div class="wb hc qb" style="font-size:0px; text-align:left; direction:ltr; display:inline-block; vertical-align:middle; width:100%; max-width:33.333333333333336%"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td style="vertical-align:middle; padding-right:0px; padding-left:0px"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td align="center" class="vb" style="font-size:0px; padding:0px 10px 0px 10px; word-break:break-word"><div style="font-family:Ubuntu,Helvetica,Arial,sans-serif; font-size:13px; line-height:17px; text-align:center; color:#000000; white-space:pre-wrap"><a class="j" target="_blank" href="https://opravitfasadu.cz/so/e4PnCinbJ/c?w=LVhuVNmc4-OJzV9sJKhxBhs2BR3nXJrNIJ_UiLDByS8.eyJ1IjoiaHR0cHM6Ly9tYXBzLmdvb2dsZS5jb20vP3E9JUM0JThDZXNrJUMzJUE5K2NlbnRydW0rYnlkbGVuJUMzJUFEK3Muci5vIiwiciI6ImU4ZGVhNzE5LTI4MjktNDgyZi04MDI0LWViYjBjZWY2NzkyYiIsIm0iOiJtYWlsIiwiYyI6ImU5MmM4ZTk1LWIwODMtNDk2ZS1hZWVhLThiN2I4ZDk0N2JmOCJ9" style="font-family:trebuchet ms,sans-serif; font-size:12px; color:#000000; text-decoration:none"><strong style="font-weight:inherit">České centrum bydlení s.r.o</strong></a><br><a class="j" target="_blank" href="https://opravitfasadu.cz/so/e4PnCinbJ/c?w=WdOuYx76snYZhHRcnMsnTXn5WNVd6KTz4D4IIUn8soY.eyJ1IjoidGVsOjc3NTU2MzY1MSIsInIiOiJlOGRlYTcxOS0yODI5LTQ4MmYtODAyNC1lYmIwY2VmNjc5MmIiLCJtIjoibWFpbCIsImMiOiJlOTJjOGU5NS1iMDgzLTQ5NmUtYWVlYS04YjdiOGQ5NDdiZjgifQ" style="font-family:trebuchet ms,sans-serif; font-size:12px; color:#000000; text-decoration:none"><strong style="font-weight:inherit">775563651</strong></a></div></td></tr></tbody></table></td></tr></tbody></table></div><div class="wb gc fc hc qb" style="font-size:0px; text-align:left; direction:ltr; display:inline-block; vertical-align:middle; width:100%; max-width:33.333333333333336%"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td style="vertical-align:middle; padding-right:0px; padding-left:0px"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td align="center" class="tb" style="font-size:0px; padding:10px 25px; word-break:break-word"><p style="border-top:solid 0px #000000; font-size:1px; margin:0px auto; width:0px"></p></td></tr><tr><td align="center" style="font-size:0px; padding:10px 25px; padding-top:0px; padding-right:10px; padding-bottom:0px; padding-left:10px; word-break:break-word"><div style="font-family:Ubuntu,Helvetica,Arial,sans-serif; font-size:13px; line-height:1; text-align:center; color:#000000; white-space:pre-wrap"><p class="j" style="margin:0; font-family:trebuchet ms,sans-serif; font-size:12px; margin-bottom:10px">Sdílet na soc. sítích</p><p style="margin:0; overflow:hidden; white-space:nowrap"><a href="https://opravitfasadu.cz/so/e4PnCinbJ/c?w=ef7hfz2t4hsg08ikIviVtzMDHuT0ko8pRKDO5RWLt44.eyJ1IjoiaHR0cHM6Ly93d3cuZmFjZWJvb2suY29tL3NoYXJlci9zaGFyZXIucGhwP3U9aHR0cHM6Ly9vcHJhdml0ZmFzYWR1LmN6L3NvL2U0UG5DaW5iSj9sYW5ndWFnZVRhZz1jcyIsInIiOiJlOGRlYTcxOS0yODI5LTQ4MmYtODAyNC1lYmIwY2VmNjc5MmIiLCJtIjoibWFpbCIsImMiOiJlOTJjOGU5NS1iMDgzLTQ5NmUtYWVlYS04YjdiOGQ5NDdiZjgifQ" target="_blank" style="vertical-align:middle; display:inline-block; text-decoration:none"><img class="kb" src="https://images.wixstatic.com/media/5e9922_549fe65f377b4459894488d785954edd~mv2.png/v1/fit/w_750,h_750,br_-100,sat_-100,hue_180,lg_0/5e9922_549fe65f377b4459894488d785954edd~mv2.png" width="28" height="28" alt="Sdílet na Facebooku"><img class="lb" src="https://static.wixstatic.com/media/8f5152_9c9b518c839548d68838a8d097857b62~mv2.gif" width="6" height="1" alt="" style="border:0px"></a><a href="https://opravitfasadu.cz/so/e4PnCinbJ/c?w=nwSCcsIN6kEpTUuL1OIb6xkpo5plGkPv3TYkU12IupI.eyJ1IjoiaHR0cHM6Ly90d2l0dGVyLmNvbS9zaGFyZT91cmw9aHR0cHM6Ly9vcHJhdml0ZmFzYWR1LmN6L3NvL2U0UG5DaW5iSj9sYW5ndWFnZVRhZz1jcyIsInIiOiJlOGRlYTcxOS0yODI5LTQ4MmYtODAyNC1lYmIwY2VmNjc5MmIiLCJtIjoibWFpbCIsImMiOiJlOTJjOGU5NS1iMDgzLTQ5NmUtYWVlYS04YjdiOGQ5NDdiZjgifQ" target="_blank" style="vertical-align:middle; display:inline-block; text-decoration:none"><img class="kb" src="https://images.wixstatic.com/media/5e9922_64d32055fbe647738b345b72f05aef96~mv2.png/v1/fit/w_750,h_750,br_-100,sat_-100,hue_180,lg_0/5e9922_64d32055fbe647738b345b72f05aef96~mv2.png" width="28" height="28" alt="Sdílet na X (Twitter)"><img class="lb" src="https://static.wixstatic.com/media/8f5152_9c9b518c839548d68838a8d097857b62~mv2.gif" width="6" height="1" alt="" style="border:0px"></a><a href="https://opravitfasadu.cz/so/e4PnCinbJ/c?w=t8DCgQbY-rV1-Jiea0HadSrJt4H5Rk6DDy9gdmgeua4.eyJ1IjoiaHR0cHM6Ly9waW50ZXJlc3QuY29tL3Bpbi9jcmVhdGUvYnV0dG9uLz91cmw9aHR0cHM6Ly9vcHJhdml0ZmFzYWR1LmN6L3NvL2U0UG5DaW5iSj9sYW5ndWFnZVRhZz1jcyZtZWRpYT1odHRwcyUzQSUyRiUyRnN0YXRpYy53aXhzdGF0aWMuY29tJTJGbWVkaWElMkYzOTQ0ODdfYjJhOGFjNmFiOTYyNDE0YzlhOTMzZmJhNDI1YWI5ZTUlN0VtdjIucG5nJmRlc2NyaXB0aW9uPVRyb2pkb20lQzMlQUQrditEZWp2aWMlQzMlQURjaCtzZStwcm9tJUM0JTlCbmlsbytrK25lcG96biVDMyVBMW4lQzMlQUQrJUUyJTgwJTkzK3BvaG9kbCVDMyVBRCUyQyslQzMlQkFzcG9yeSthK25vdiVDMyVCRCt2emhsZWQiLCJyIjoiZThkZWE3MTktMjgyOS00ODJmLTgwMjQtZWJiMGNlZjY3OTJiIiwibSI6Im1haWwiLCJjIjoiZTkyYzhlOTUtYjA4My00OTZlLWFlZWEtOGI3YjhkOTQ3YmY4In0" target="_blank" style="vertical-align:middle; display:inline-block; text-decoration:none"><img class="kb" src="https://images.wixstatic.com/media/5e9922_11c1205feb0e4bad9e2936366a0117b1~mv2.png/v1/fit/w_750,h_750,br_-100,sat_-100,hue_180,lg_0/5e9922_11c1205feb0e4bad9e2936366a0117b1~mv2.png" width="28" height="28" alt="Sdílet na Pinterestu"></a></p></div></td></tr><tr><td align="center" class="tb" style="font-size:0px; padding:10px 25px; word-break:break-word"><p style="border-top:solid 0px #000000; font-size:1px; margin:0px auto; width:0px"></p></td></tr></tbody></table></td></tr></tbody></table></div><div class="wb hc qb" style="font-size:0px; text-align:left; direction:ltr; display:inline-block; vertical-align:middle; width:100%; max-width:33.333333333333336%"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td style="vertical-align:middle; padding-right:0px; padding-left:0px"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%"><tbody><tr><td align="center" class="ub" style="font-size:0px; padding:0px 10px 0px 10px; word-break:break-word"><div style="font-family:Ubuntu,Helvetica,Arial,sans-serif; font-size:13px; line-height:1; text-align:center; color:#000000; white-space:pre-wrap"><div style="display:inline-block; vertical-align:middle"><a class="" href="https://opravitfasadu.cz/so/e4PnCinbJ/c?w=r7a1DJyRlQUR1o10rbG7L31tUyl6f_bnUrxmHk4tGWA.eyJ1IjoiaHR0cHM6Ly93d3cub3ByYXZpdGZhc2FkdS5jei8iLCJyIjoiZThkZWE3MTktMjgyOS00ODJmLTgwMjQtZWJiMGNlZjY3OTJiIiwibSI6Im1haWwiLCJjIjoiZTkyYzhlOTUtYjA4My00OTZlLWFlZWEtOGI3YjhkOTQ3YmY4In0" target="_blank" style="text-decoration:none"><span class="j" style="font-family:trebuchet ms,sans-serif; font-size:12px; margin-right:1.5px; line-height:25px; display:inline-block; overflow:hidden; vertical-align:middle; color:#000000; max-height:100px"><strong style="font-weight:inherit">Koukněte na naše webovky</strong></span> &nbsp;<img class="pc" height="22" src="https://images.wixstatic.com/media/b49ee3_dd9b1a8812ae41138409a667954a6088~mv2.png/v1/fit/w_750,h_750,br_-100,sat_-100,hue_180,lg_0/b49ee3_dd9b1a8812ae41138409a667954a6088~mv2.png" width="22" alt="" style="vertical-align:middle; border:0"></a></div></div></td></tr></tbody></table></td></tr></tbody></table></div><div class="xb" style="height:10px; padding:0px 0px 0px 0px"></div></td></tr></tbody></table></div><div style="margin:0px auto; max-width:700px"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%"><tbody><tr><td style="border-bottom:0; border-left:0; border-right:0; direction:ltr; font-size:0px; padding:0; text-align:center"><div class="" style="font-size:0px; text-align:left; direction:ltr; display:inline-block; vertical-align:top; width:100%"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="vertical-align:top"><tbody><tr><td class="" style="background:#FFFFFF; font-size:0px; word-break:break-word"><div style="height:0px; line-height:0px"> </div></td></tr></tbody></table></div></td></tr></tbody></table></div></td></tr></tbody></table></div></td></tr></tbody></table><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#FFFFFF; background-color:#FFFFFF; width:100%"><tbody><tr><td><div style="margin:0px auto; max-width:732px"><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:100%"><tbody><tr><td style="direction:ltr; font-size:0px; padding:18px 20px 18px 20px; text-align:center"><div class="" style="font-size:0px; text-align:left; direction:ltr; display:inline-block; vertical-align:top; width:100%"><table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%" style="vertical-align:top"><tbody><tr><td align="center" style="font-size:0px; padding:0; word-break:break-word"><div style="font-family:Helvetica,Ubuntu,Arial,sans-serif; font-size:12px; line-height:20px; text-align:center; color:#757575; white-space:pre-wrap"><strong style="font-weight:normal">Tento e‑mail byl odeslán z&nbsp;<u><a href="https://opravitfasadu.cz/so/e4PnCinbJ/c?w=HjKPGcZQkyRx-PFKgT4cBBNMQPFFH_lbjMY7yVmxbLI.eyJ1IjoiaHR0cHM6Ly93d3cub3ByYXZpdGZhc2FkdS5jei8iLCJtIjoibWFpbCIsImMiOiJlOTJjOGU5NS1iMDgzLTQ5NmUtYWVlYS04YjdiOGQ5NDdiZjgifQ" rel="noopener noreferrer" target="_blank" style="font-family:Helvetica,Ubuntu,Arial,sans-serif; color:#222222; font-size:12px; line-height:20px; text-decoration:none">tohoto webu</a></u>.</strong></div></td></tr><tr><td align="center" style="font-size:0px; padding:0; word-break:break-word"><div style="font-family:Helvetica,Ubuntu,Arial,sans-serif; font-size:12px; line-height:20px; text-align:center; color:#757575; white-space:pre-wrap"><strong style="font-weight:normal">Pokud si již nepřejete dostávat tento e‑mail, změňte své e‑mailové předvolby <u><a href="https://www.opravitfasadu.cz//_manage-consent/api/revoke-consent/unsubscribe?wixToken=JWE.eyJhbGciOiJBMTI4S1ciLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoiZkhJbFA4M1cifQ.ySSF3Kma_1yzvgD8rFEHkXGBJGwtPCE0QCFakymy4IIs8Z-LSC0BlA.JSTKpTJA6BK3X_pkd9cqZg.hQ2XpfUHpEP55yDFHOyzsYgTpx13ObmO0_yMPB3-R08LTS-GyKsRj6ZvZU-FNsE5RNWffY3h_t_W-VG19-rkc5eksMQ3DxguHEM2OzbV5Ga6nVHbiYWpG_r-hgJEhR8eFhTtJ-gxfsSxkDUHis7uw4jO0jvU-2S3vP0thLD14hcxHp6KJQo591lZYT20VDNmm2Lqpo4KQvP8C0ovI1k1rlTLC2EtiH8GH4jvOGQYEvmqVrc0NC-7tWPcQML2pw6eKABOg2c9VJJZwtiuX9zZ6U7ZC_CVi7GjVR-i1Sc0eANxfp0tqJvWxu3GgR7_pZTJFjkxLXqUakkJu5t2XG1btYfuheRixDSrtuh35DkIkteyaPsR7l7FE4LoV64e05UAIyf0Z_l6jsUVsN4fdzDHcphIeFO3dARwuy89oEGu-PtXnEaJ3R5uOxJWuD5qdXA9.EMyk5HuVF-75GiepJnMWkg&amp;locale=en" rel="noopener noreferrer" target="_blank" style="font-family:Helvetica,Ubuntu,Arial,sans-serif; color:#222222; font-size:12px; line-height:20px; text-decoration:none">zde</a></u>.</strong></div></td></tr></tbody></table></div></td></tr></tbody></table></div></td></tr></tbody></table></div></body></html>

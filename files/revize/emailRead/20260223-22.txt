@@ -1,0 +1,37 @@
+2026-02-23 22:32:38	 Emails not found: a:0:{}
+2026-02-23 22:35:04	 Emails found: 1
+2026-02-23 22:35:04	 Processing email from: fmikunda@pc365.cz
+2026-02-23 22:35:04	   Subject: RE: Objednávka: Kalibrace Vodoměry na objektu U Nikolajky 3325/32 [Ref:72db08f957]
+2026-02-23 22:35:04	   Delivered: 2026-02-23 19:14:58
+2026-02-23 22:35:05	  SaveEmail Result: b:1;
+2026-02-23 22:35:05	 ref: 72db08f957
+2026-02-23 22:39:34	 Emails found: 1
+2026-02-23 22:39:34	 Processing email from: fmikunda@pc365.cz
+2026-02-23 22:39:34	   Subject: RE: Urgence objednávky: Kalibrace Vodoměry na objektu U Nikolajky 3325/32 [Ref:62ae067c10]
+2026-02-23 22:39:34	   Delivered: 2026-02-23 21:39:25
+2026-02-23 22:39:34	  SaveEmail Result: b:1;
+2026-02-23 22:39:34	 ref: 62ae067c10
+2026-02-23 22:41:05	 Emails found: 1
+2026-02-23 22:41:05	 Processing email from: fmikunda@pc365.cz
+2026-02-23 22:41:05	   Subject: RE: Urgence objednávky: Kalibrace Vodoměry na objektu U Nikolajky 3325/32 [Ref:903a6d2196]
+2026-02-23 22:41:05	   Delivered: 2026-02-23 21:40:58
+2026-02-23 22:41:05	  SaveEmail Result: b:1;
+2026-02-23 22:41:05	 ref: 903a6d2196
+2026-02-23 22:47:59	 Emails found: 1
+2026-02-23 22:47:59	 Processing email from: fmikunda@pc365.cz
+2026-02-23 22:47:59	   Subject: RE: Objednávka: Kalibrace Vodoměry na objektu Svitákova 2810/5 [Ref:c1c1900cf4]
+2026-02-23 22:47:59	   Delivered: 2026-02-23 21:47:17
+2026-02-23 22:48:01	  SaveEmail Result: b:1;
+2026-02-23 22:48:01	 ref:c1c1900cf4
+2026-02-23 22:51:45	 Emails found: 1
+2026-02-23 22:51:45	 Processing email from: fmikunda@pc365.cz
+2026-02-23 22:51:45	   Subject: RE: Urgence objednávky: Kalibrace Vodoměry na objektu Svitákova 2810/5 [Ref:6debead6bb]
+2026-02-23 22:51:45	   Delivered: 2026-02-23 21:51:35
+2026-02-23 22:51:46	  SaveEmail Result: b:1;
+2026-02-23 22:51:46	 ref:6debead6bb
+2026-02-23 22:54:13	 Emails found: 1
+2026-02-23 22:54:13	 Processing email from: fmikunda@pc365.cz
+2026-02-23 22:54:13	   Subject: RE: Urgence objednávky: Kalibrace Vodoměry na objektu Svitákova 2810/5 [Ref:6debead6bb]
+2026-02-23 22:54:13	   Delivered: 2026-02-23 21:51:35
+2026-02-23 22:54:14	  SaveEmail Result: b:1;
+2026-02-23 22:54:14	 ref:6debead6bb

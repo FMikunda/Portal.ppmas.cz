@@ -1,0 +1,5 @@
+{"model":"pohoda","requestId":6,"invoiceId":"240100082","invoiceIdScore":0.941,"customerId":"27212602","customerIdScore":0.99,"vendorId":"09512195","vendorIdScore":0.99,"vendorTaxId":"CZ8008100661","vendorTaxIdScore":0.99,"invoiceDate":"2024-11-03T00:00:00Z","invoiceDateScore":0.941,"invoiceTaxDate":"2024-10-31T00:00:00Z","invoiceTaxDateScore":0.994,"invoiceText":"Fakturujeme Vám činnost TDS na základě smlouvy 012/24 ze dne 20.7.2024","invoiceTextScore":0.989,"dueDate":"2024-11-17T00:00:00Z","dueDateScore":0.944,"bankAccount":"2424198080 5500","bankAccountScore":0.98,"variableSymbol":240100082.0,"variableSymbolScore":0.99,"totalAmount":"17 061,00","totalAmountScore":0.99}
+ DueDate:2024-11-17T00:00:00Z
+a:3:{s:6:"prefix";s:0:"";s:6:"number";s:0:"";s:4:"code";s:0:"";}
+SQL Result:
+ Modification file not found: /var/www2/portal/podatelnasvj/powerautomate/modifications/09512195.php

@@ -1,0 +1,80 @@
+2025-02-26 10:46:02	 Emails found: 19
+2025-02-26 10:46:02	 Processing email from: p.jancalek@email.cz
+2025-02-26 10:46:02	   Subject: Faktura- zimní údržba Britská čtvrť, Drnovská a Holyšovská po splatnosti
+2025-02-26 10:46:02	   Delivered: 2025-02-26 07:28:42
+2025-02-26 10:46:04	   Number of Attachments: 1
+2025-02-26 10:46:04	  SaveEmail Result: b:1;
+2025-02-26 10:46:04	 Processing email from: p.jancalek@email.cz
+2025-02-26 10:46:04	   Subject: Faktura Tachovská po splatnosti - upomínka
+2025-02-26 10:46:04	   Delivered: 2025-02-26 07:26:22
+2025-02-26 10:46:05	   Number of Attachments: 1
+2025-02-26 10:46:05	  SaveEmail Result: b:1;
+2025-02-26 10:46:05	 Processing email from: obchod@domsys.eu
+2025-02-26 10:46:05	   Subject: Neuhrazená faktura 25010287 je po splatnosti
+2025-02-26 10:46:05	   Delivered: 2025-02-26 07:00:10
+2025-02-26 10:46:06	   Number of Attachments: 2
+2025-02-26 10:46:06	  SaveEmail Result: b:1;
+2025-02-26 10:46:06	 Processing email from: payments@profisms.cz
+2025-02-26 10:46:06	   Subject: ProfiSMS - Prijeti platby
+2025-02-26 10:46:06	   Delivered: 2024-05-20 02:50:08
+2025-02-26 10:46:06	 Already in the system, skipping (6)
+2025-02-26 10:46:06	 Processing email from: GPOTISCZ_eFakturace@otis.com
+2025-02-26 10:46:06	   Subject: OTIS a.s. - Poděkování za platbu
+2025-02-26 10:46:06	   Delivered: 2024-05-14 20:06:40
+2025-02-26 10:46:06	 Already in the system, skipping (7)
+2025-02-26 10:46:06	 Processing email from: payments@profisms.cz
+2025-02-26 10:46:06	   Subject: ProfiSMS - Prijeti platby
+2025-02-26 10:46:06	   Delivered: 2024-04-25 02:30:10
+2025-02-26 10:46:06	 Already in the system, skipping (8)
+2025-02-26 10:46:06	 Processing email from: payments@profisms.cz
+2025-02-26 10:46:06	   Subject: ProfiSMS - Prijeti platby
+2025-02-26 10:46:06	   Delivered: 2024-03-14 00:50:11
+2025-02-26 10:46:06	 Already in the system, skipping (9)
+2025-02-26 10:46:06	 Processing email from: payments@profisms.cz
+2025-02-26 10:46:06	   Subject: ProfiSMS - Prijeti platby
+2025-02-26 10:46:06	   Delivered: 2024-02-27 06:00:09
+2025-02-26 10:46:06	 Already in the system, skipping (10)
+2025-02-26 10:46:06	 Processing email from: payments@profisms.cz
+2025-02-26 10:46:06	   Subject: ProfiSMS - Prijeti platby
+2025-02-26 10:46:06	   Delivered: 2024-01-24 03:20:08
+2025-02-26 10:46:06	 Already in the system, skipping (11)
+2025-02-26 10:46:06	 Processing email from: GPOTISCZ_eFakturace@otis.com
+2025-02-26 10:46:06	   Subject: OTIS a.s. - Poděkování za platbu
+2025-02-26 10:46:06	   Delivered: 2024-01-10 09:31:52
+2025-02-26 10:46:06	 Already in the system, skipping (12)
+2025-02-26 10:46:06	 Processing email from: GPOTISCZ_eFakturace@otis.com
+2025-02-26 10:46:06	   Subject: OTIS a.s. - Poděkování za platbu
+2025-02-26 10:46:06	   Delivered: 2024-01-10 09:31:52
+2025-02-26 10:46:06	 Already in the system, skipping (13)
+2025-02-26 10:46:06	 Processing email from: GPOTISCZ_eFakturace@otis.com
+2025-02-26 10:46:06	   Subject: OTIS a.s. - Poděkování za platbu
+2025-02-26 10:46:06	   Delivered: 2023-12-20 09:31:49
+2025-02-26 10:46:06	 Already in the system, skipping (14)
+2025-02-26 10:46:06	 Processing email from: payments@profisms.cz
+2025-02-26 10:46:06	   Subject: ProfiSMS - Prijeti platby
+2025-02-26 10:46:06	   Delivered: 2023-12-19 03:20:11
+2025-02-26 10:46:06	 Already in the system, skipping (15)
+2025-02-26 10:46:06	 Processing email from: GPOTISCZ_eFakturace@otis.com
+2025-02-26 10:46:06	   Subject: OTIS a.s. - Poděkování za platbu
+2025-02-26 10:46:06	   Delivered: 2023-10-11 08:31:42
+2025-02-26 10:46:06	 Already in the system, skipping (16)
+2025-02-26 10:46:06	 Processing email from: GPOTISCZ_eFakturace@otis.com
+2025-02-26 10:46:06	   Subject: OTIS a.s. - Poděkování za platbu
+2025-02-26 10:46:06	   Delivered: 2023-10-03 08:31:33
+2025-02-26 10:46:06	 Already in the system, skipping (17)
+2025-02-26 10:46:06	 Processing email from: GPOTISCZ_eFakturace@otis.com
+2025-02-26 10:46:06	   Subject: OTIS a.s. - Poděkování za platbu
+2025-02-26 10:46:06	   Delivered: 2023-10-03 08:31:31
+2025-02-26 10:46:06	 Already in the system, skipping (18)
+2025-02-26 10:46:06	 Processing email from: GPOTISCZ_eFakturace@otis.com
+2025-02-26 10:46:06	   Subject: OTIS a.s. - Poděkování za platbu
+2025-02-26 10:46:06	   Delivered: 2023-10-02 08:33:55
+2025-02-26 10:46:06	 Already in the system, skipping (19)
+2025-02-26 10:46:06	 Processing email from: GPOTISCZ_eFakturace@otis.com
+2025-02-26 10:46:06	   Subject: OTIS a.s. - Poděkování za platbu
+2025-02-26 10:46:06	   Delivered: 2023-09-18 08:32:06
+2025-02-26 10:46:06	 Already in the system, skipping (20)
+2025-02-26 10:46:06	 Processing email from: payments@profisms.cz
+2025-02-26 10:46:06	   Subject: ProfiSMS - Prijeti platby
+2025-02-26 10:46:06	   Delivered: 2023-02-16 04:00:11
+2025-02-26 10:46:06	 Already in the system, skipping (21)

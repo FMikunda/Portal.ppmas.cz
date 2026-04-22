@@ -1,0 +1,134 @@
+2024-11-04 20:53:13	 
+---------------------------------------------------
+/* SYNC nastaveni objektu */
+2024-11-04 20:53:13	 
+---------------------------------------------------
+/* ID spravce + 10.000 - zamezi konfliktu s ppmas2.users.id*/
+2024-11-04 20:53:13	 QUERY: INSERT INTO ppmas2.subject (internal_id,external_id,name,invoice_approver) Select oid,domsys_subject_id,name,10000+spravce from ppmas.objekt WHERE oid NOT IN (Select internal_id from ppmas2.subject where internal_id IS NOT NULL) and active=1;
+2024-11-04 20:53:13	 RESULT0 | 
+2024-11-04 20:53:13	 Affected rows: 0
+2024-11-04 20:53:13	 Time: 0.0035262107849121
+2024-11-04 20:53:13	 
+---------------------------------------------------
+/* Update objektu  - prava */
+2024-11-04 20:53:13	 QUERY: UPDATE ppmas2.subject s, ppmas.objekt o SET s.acldoc=o.acldoc,s.aclsml=o.aclsml,s.aclsmldoc=o.aclsmldoc,s.aclrev=o.aclrev,s.aclser=o.aclser,s.aclzapis=o.aclzapis, s.aclcfp=o.aclcfp,s.aclcfo=o.aclcfo,s.aclczal=o.aclczal,s.aclfpl=o.aclfpl,s.aclppl=o.aclppl,s.aclvyu=o.aclvyu,s.aclrpt_svj=o.aclrpt_svj,s.aclrpt_vyb=o.aclrpt_vyb,s.acleda=o.acleda,s.aclinv=o.faktura_allow,s.invoice_approve_limit=o.faktura_approve_fixlimit,s.dluznici=o.dluznici,s.dluzniciCastka=o.dluzniciCastka, s.newpodsvj=o.newpodsvj,o.custom_contact=s.custom_contact, s.external_id=o.domsys_subject_id, s.active=o.active WHERE s.internal_id=o.oid;
+2024-11-04 20:53:13	 RESULT0 | 
+2024-11-04 20:53:13	 Affected rows: 0
+2024-11-04 20:53:13	 Time: 0.0018830299377441
+2024-11-04 20:53:13	 
+---------------------------------------------------
+/* Update objektu - jmeno */
+2024-11-04 20:53:13	 QUERY: UPDATE ppmas2.subject s, ppmas.domsys_subject d SET s.name=d.name, s.id_num=d.id_num, s.web=d.web, s.address_street=d.address_street, s.address_city=d.address_city, s.address_zip=d.address_zip, s.bank_account=d.bank_account, s.bank_code=d.bank_code WHERE s.external_id=d.subject_id;
+2024-11-04 20:53:13	 RESULT0 | 
+2024-11-04 20:53:13	 Affected rows: 0
+2024-11-04 20:53:13	 Time: 0.00072002410888672
+2024-11-04 20:53:13	 
+---------------------------------------------------
+/* USERS - Spravce */
+2024-11-04 20:53:13	 QUERY: Insert into ppmas2.users (upn,role_id,email,displayName,uid) Select email,type,email,CONCAT_WS(' ',firstname, lastname),uid FROM ppmas.logins WHERE `type` LIKE 'spravce' AND `enabled` = 1 and email!="" ON DUPLICATE KEY UPDATE upn=upn;
+2024-11-04 20:53:13	 RESULT0 | 
+2024-11-04 20:53:13	 Affected rows: 0
+2024-11-04 20:53:13	 Time: 0.0039908885955811
+2024-11-04 20:53:13	 
+---------------------------------------------------
+/* NASTAV PRAVA SPRAVCE (per objekt) */
+2024-11-04 20:53:13	 QUERY: INSERT into ppmas2.user_role_relationship select s.subject_id, 'spravce',u.id from ppmas.objekt o JOIN ppmas2.subject s ON s.internal_id=o.oid JOIN ppmas2.users u ON u.uid=o.spravce   ON DUPLICATE KEY UPDATE ppmas2.user_role_relationship.subject_id=ppmas2.user_role_relationship.subject_id;
+2024-11-04 20:53:13	 RESULT0 | 
+2024-11-04 20:53:13	 Affected rows: 0
+2024-11-04 20:53:13	 Time: 0.0010709762573242
+2024-11-04 20:53:13	 
+---------------------------------------------------
+/* Aktualizuj invoice Approver*/
+2024-11-04 20:53:13	 
+---------------------------------------------------
+/* subject.invoice_approver vetsi nez 10.000, nebyl nalezen = uzivatel odstranen */
+2024-11-04 20:53:13	 QUERY: UPDATE ppmas2.subject s , ppmas2.users u  SET s.invoice_approver=u.id WHERE s.invoice_approver>10000 and u.uid=s.invoice_approver-10000;
+2024-11-04 20:53:13	 RESULT0 | 
+2024-11-04 20:53:13	 Affected rows: 0
+2024-11-04 20:53:13	 Time: 0.00045895576477051
+2024-11-04 20:53:13	 
+---------------------------------------------------
+/* PERSONS */
+2024-11-04 20:53:13	 QUERY: TRUNCATE ppmas2.persons;
+2024-11-04 20:53:13	 RESULT0 | 
+2024-11-04 20:53:13	 Affected rows: 0
+2024-11-04 20:53:13	 Time: 0.06374192237854
+2024-11-04 20:53:13	 QUERY: INSERT into ppmas2.persons Select `ownership_person_id`,`person_id`,`subject_id`,`ownership_id`,`type`,`description`,`ownership_group_id`,`ownership_group_name`,`mass_send`,`name`,`email`,`cell_phone`,`phone`,`address_street`,`address_city`,`address_zip`,`address_country`,`postal_address_street`,`postal_address_city`,`postal_address_zip`,`postal_address_country` from ppmas.domsys_persons;
+2024-11-04 20:53:17	 RESULT0 | 
+2024-11-04 20:53:17	 Affected rows: 32235
+2024-11-04 20:53:17	 Time: 3.3023090362549
+2024-11-04 20:53:17	 QUERY: UPDATE ppmas2.persons p, ppmas2.subject s SET p.subject_id=s.subject_id WHERE p.subject_id=s.external_id;
+2024-11-04 20:53:18	 RESULT0 | 
+2024-11-04 20:53:18	 Affected rows: 26212
+2024-11-04 20:53:18	 Time: 0.78236508369446
+2024-11-04 20:53:18	 QUERY: DELETE from ppmas2.persons WHERE subject_id NOT IN (Select subject_id from ppmas2.subject);
+2024-11-04 20:53:18	 RESULT0 | 
+2024-11-04 20:53:18	 Affected rows: 6023
+2024-11-04 20:53:18	 Time: 0.21800088882446
+2024-11-04 20:53:18	 
+---------------------------------------------------
+/* OWNERS */
+2024-11-04 20:53:18	 QUERY: TRUNCATE ppmas2.owners;
+2024-11-04 20:53:18	 RESULT0 | 
+2024-11-04 20:53:18	 Affected rows: 0
+2024-11-04 20:53:18	 Time: 0.063778162002563
+2024-11-04 20:53:18	 QUERY: INSERT INTO ppmas2.owners Select * from ppmas.domsys_owners;
+2024-11-04 20:53:19	 RESULT0 | 
+2024-11-04 20:53:19	 Affected rows: 22596
+2024-11-04 20:53:19	 Time: 0.72090697288513
+2024-11-04 20:53:19	 QUERY: UPDATE ppmas2.owners p, ppmas2.subject s SET p.subject_id=s.subject_id WHERE p.subject_id=s.external_id;
+2024-11-04 20:53:19	 RESULT0 | 
+2024-11-04 20:53:19	 Affected rows: 18626
+2024-11-04 20:53:19	 Time: 0.72185182571411
+2024-11-04 20:53:19	 QUERY: DELETE from ppmas2.owners WHERE subject_id NOT IN (Select subject_id from ppmas2.subject);
+2024-11-04 20:53:19	 RESULT0 | 
+2024-11-04 20:53:19	 Affected rows: 3970
+2024-11-04 20:53:19	 Time: 0.13465595245361
+2024-11-04 20:53:19	 
+---------------------------------------------------
+/* VYBOR SVJ*/
+2024-11-04 20:53:19	 QUERY: TRUNCATE ppmas2.vybor;
+2024-11-04 20:53:20	 RESULT0 | 
+2024-11-04 20:53:20	 Affected rows: 0
+2024-11-04 20:53:20	 Time: 0.10515999794006
+2024-11-04 20:53:20	 QUERY: INSERT INTO ppmas2.vybor (person_id, subject_id, job_name, datefrom, dateto,person_name,email,cell_phone) Select v.person_id, v.subject_id, v.job_name, v.datefrom, v.dateto,v.person_name,v.email,v.cell_phone from ppmas.domsys_vybor v WHERE v.person_id NOT IN (Select person_id from ppmas2.vybor);
+2024-11-04 20:53:20	 RESULT0 | 
+2024-11-04 20:53:20	 Affected rows: 700
+2024-11-04 20:53:20	 Time: 0.072708129882812
+2024-11-04 20:53:20	 QUERY: UPDATE ppmas2.vybor p, ppmas2.subject s SET p.subject_id=s.subject_id WHERE p.subject_id=s.external_id;
+2024-11-04 20:53:20	 RESULT0 | 
+2024-11-04 20:53:20	 Affected rows: 549
+2024-11-04 20:53:20	 Time: 0.018359899520874
+2024-11-04 20:53:20	 QUERY: DELETE from ppmas2.vybor WHERE subject_id NOT IN (Select subject_id from ppmas2.subject);
+2024-11-04 20:53:20	 RESULT0 | 
+2024-11-04 20:53:20	 Affected rows: 151
+2024-11-04 20:53:20	 Time: 0.0079379081726074
+2024-11-04 20:53:20	 
+---------------------------------------------------
+/* Vybor Exclude (not visible) */
+2024-11-04 20:53:20	 QUERY: UPDATE ppmas2.vybor SET visible=0 WHERE person_id IN (Select person_id from (Select  p.person_id, e.uid as 'excl' from ppmas2.vybor v JOIN ppmas.domsys_persons p ON p.person_id=v.person_id LEFT JOIN ppmas.domsys_vybor_exclude e ON e.uid=p.ownership_id LEFT JOIN ppmas.domsys_subject o ON o.subject_id=p.subject_id Having excl is not null order by o.qhouse_oid) as a);
+2024-11-04 20:53:20	 RESULT0 | 
+2024-11-04 20:53:20	 Affected rows: 128
+2024-11-04 20:53:20	 Time: 0.026678800582886
+2024-11-04 20:53:20	 
+---------------------------------------------------
+/* Schvaluje faktury */
+2024-11-04 20:53:20	 QUERY: UPDATE ppmas2.vybor SET invoiceApprover=1 WHERE person_id IN (Select person_id from (Select p.person_id,s.uid as 'FA' from ppmas2.vybor v JOIN ppmas.domsys_persons p ON p.person_id=v.person_id LEFT JOIN ppmas.faktury_schvaluje s ON s.uid=p.ownership_id LEFT JOIN ppmas.domsys_subject o ON o.subject_id=p.subject_id HAVING FA IS NOT NULL order by o.qhouse_oid) as a);
+2024-11-04 20:53:20	 RESULT0 | 
+2024-11-04 20:53:20	 Affected rows: 263
+2024-11-04 20:53:20	 Time: 0.014600992202759
+2024-11-04 20:53:20	 
+---------------------------------------------------
+/* POLOZKY ROZPOCTU */
+2024-11-04 20:53:20	 QUERY: TRUNCATE ppmas2.rozpocet_polozky;
+2024-11-04 20:53:20	 RESULT0 | 
+2024-11-04 20:53:20	 Affected rows: 0
+2024-11-04 20:53:20	 Time: 0.072845935821533
+2024-11-04 20:53:20	 QUERY: INSERT INTO ppmas2.rozpocet_polozky SELECT * from ppmas.domsys_rozpocet;
+2024-11-04 20:53:20	 RESULT0 | 
+2024-11-04 20:53:20	 Affected rows: 14147
+2024-11-04 20:53:20	 Time: 0.499587059021
+2024-11-04 20:53:20	 QUERY: UPDATE ppmas2.rozpocet_polozky p, ppmas2.subject s SET p.subject_id=s.subject_id WHERE p.subject_id=s.external_id;
+2024-11-04 20:53:21	 RESULT0 | 
+2024-11-04 20:53:21	 Affected rows: 11324
+2024-11-04 20:53:21	 Time: 0.33442783355713

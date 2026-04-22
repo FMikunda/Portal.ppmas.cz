@@ -1,0 +1,291 @@
+2025-12-27 11:08:47	 Emails found: 50
+2025-12-27 11:08:47	 Processing email from: marie.havelkova.79@gmail.com
+2025-12-27 11:08:47	   Subject: Přístupové údaje
+2025-12-27 11:08:47	   Delivered: 2025-12-27 10:04:13
+2025-12-27 11:08:47	  SaveEmail Result: b:1;
+2025-12-27 11:08:48	 Processing email from: ixx@email.cz
+2025-12-27 11:08:48	   Subject: Vodomer Lublanske 3 jednotka 1 Guryeva Elena
+2025-12-27 11:08:48	   Delivered: 2025-12-27 10:03:38
+2025-12-27 11:08:48	   Number of Attachments: 1
+2025-12-27 11:08:48	  SaveEmail Result: b:1;
+2025-12-27 11:08:49	 Processing email from: ixx@email.cz
+2025-12-27 11:08:49	   Subject: Vodomer Lublanske 3 jednotka 13 Obuchov Igor 
+2025-12-27 11:08:49	   Delivered: 2025-12-27 10:01:47
+2025-12-27 11:08:50	   Number of Attachments: 2
+2025-12-27 11:08:50	  SaveEmail Result: b:1;
+2025-12-27 11:08:51	 Processing email from: sovalubomir1970@gmail.com
+2025-12-27 11:08:51	   Subject: 
+2025-12-27 11:08:51	   Delivered: 2025-12-27 09:22:21
+2025-12-27 11:08:52	  SaveEmail Result: b:1;
+2025-12-27 11:08:52	 Processing email from: liba.peskova@gmail.com
+2025-12-27 11:08:52	   Subject: Re: Nekonečného 3185 – žádost o zpřístupnění bytových jednotek za účelem provedení fyzických odečtů vodoměrů
+2025-12-27 11:08:52	   Delivered: 2025-12-27 09:21:42
+2025-12-27 11:08:53	  SaveEmail Result: b:1;
+2025-12-27 11:08:53	 Processing email from: pavlaadamkova@gmail.com
+2025-12-27 11:08:53	   Subject: Nefunguje topení
+2025-12-27 11:08:53	   Delivered: 2025-12-27 07:50:37
+2025-12-27 11:08:54	  SaveEmail Result: b:1;
+2025-12-27 11:08:54	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:08:54	   Subject: Nedoručitelná: SLA Varování - Nezpracován požadavek z KZ od SJ Šunda Pavel a Šundová-Drosu Adriana-Iuliana
+2025-12-27 11:08:54	   Delivered: 2025-12-26 23:18:08
+2025-12-27 11:08:55	   Number of Attachments: 1
+2025-12-27 11:08:55	  SaveEmail Result: b:1;
+2025-12-27 11:08:56	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován požadavek z KZ od SJ Šunda Pavel a Šundová-Drosu Adriana-Iuliana
+2025-12-27 11:08:56	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:08:56	   Subject: Nedoručitelná: SLA Varování - Nezpracován požadavek z KZ od SJ Moshashvily Rafael a Moshashvily Daniela
+2025-12-27 11:08:56	   Delivered: 2025-12-26 23:18:08
+2025-12-27 11:08:56	   Number of Attachments: 1
+2025-12-27 11:08:56	  SaveEmail Result: b:1;
+2025-12-27 11:08:57	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován požadavek z KZ od SJ Moshashvily Rafael a Moshashvily Daniela
+2025-12-27 11:08:57	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:08:57	   Subject: Nedoručitelná: SLA Varování - Nezpracován požadavek z KZ od SJ Amelyanenka Anton a Amelyanenka Alena
+2025-12-27 11:08:57	   Delivered: 2025-12-26 23:16:11
+2025-12-27 11:08:58	   Number of Attachments: 1
+2025-12-27 11:08:58	  SaveEmail Result: b:1;
+2025-12-27 11:08:58	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován požadavek z KZ od SJ Amelyanenka Anton a Amelyanenka Alena
+2025-12-27 11:08:58	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:08:58	   Subject: Nedoručitelná: SLA Varování - Nezpracován požadavek z KZ od Ondřej Cibulka
+2025-12-27 11:08:58	   Delivered: 2025-12-26 23:16:11
+2025-12-27 11:08:59	   Number of Attachments: 1
+2025-12-27 11:08:59	  SaveEmail Result: b:1;
+2025-12-27 11:09:00	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován požadavek z KZ od Ondřej Cibulka
+2025-12-27 11:09:00	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:00	   Subject: Nedoručitelná: SLA Varování - Nezpracován požadavek z KZ od Tuček Radim Ing.
+2025-12-27 11:09:00	   Delivered: 2025-12-26 23:16:10
+2025-12-27 11:09:00	   Number of Attachments: 1
+2025-12-27 11:09:00	  SaveEmail Result: b:1;
+2025-12-27 11:09:01	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován požadavek z KZ od Tuček Radim Ing.
+2025-12-27 11:09:01	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:01	   Subject: Nedoručitelná: SLA Varování - Nezpracován požadavek z KZ od Doležel Petr, Doleželová Jana
+2025-12-27 11:09:01	   Delivered: 2025-12-26 23:16:10
+2025-12-27 11:09:01	   Number of Attachments: 1
+2025-12-27 11:09:01	  SaveEmail Result: b:1;
+2025-12-27 11:09:02	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován požadavek z KZ od Doležel Petr, Doleželová Jana
+2025-12-27 11:09:02	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:02	   Subject: Nedoručitelná: SLA Varování - Nezpracován požadavek z KZ od Doležel Petr, Doleželová Jana
+2025-12-27 11:09:02	   Delivered: 2025-12-26 23:16:10
+2025-12-27 11:09:02	   Number of Attachments: 1
+2025-12-27 11:09:02	  SaveEmail Result: b:1;
+2025-12-27 11:09:03	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován požadavek z KZ od Doležel Petr, Doleželová Jana
+2025-12-27 11:09:03	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:03	   Subject: Nedoručitelná: SLA Varování - Nezpracován požadavek z KZ od Silvestrová Aneta
+2025-12-27 11:09:03	   Delivered: 2025-12-26 23:16:10
+2025-12-27 11:09:04	   Number of Attachments: 1
+2025-12-27 11:09:04	  SaveEmail Result: b:1;
+2025-12-27 11:09:04	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován požadavek z KZ od Silvestrová Aneta
+2025-12-27 11:09:04	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:04	   Subject: Nedoručitelná: SLA Varování - Nezpracován požadavek z KZ od SJ Bašek Jiří Ing. a Bašková Veronika Ing.
+2025-12-27 11:09:04	   Delivered: 2025-12-26 23:16:09
+2025-12-27 11:09:05	   Number of Attachments: 1
+2025-12-27 11:09:05	  SaveEmail Result: b:1;
+2025-12-27 11:09:06	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován požadavek z KZ od SJ Bašek Jiří Ing. a Bašková Veronika Ing.
+2025-12-27 11:09:06	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:06	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:06	   Delivered: 2025-12-26 23:16:09
+2025-12-27 11:09:06	   Number of Attachments: 1
+2025-12-27 11:09:06	  SaveEmail Result: b:1;
+2025-12-27 11:09:07	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:07	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:07	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:07	   Delivered: 2025-12-26 23:16:08
+2025-12-27 11:09:07	   Number of Attachments: 1
+2025-12-27 11:09:07	  SaveEmail Result: b:1;
+2025-12-27 11:09:08	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:08	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:08	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:08	   Delivered: 2025-12-26 23:16:08
+2025-12-27 11:09:09	   Number of Attachments: 1
+2025-12-27 11:09:09	  SaveEmail Result: b:1;
+2025-12-27 11:09:10	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:10	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:10	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:10	   Delivered: 2025-12-26 23:14:11
+2025-12-27 11:09:10	   Number of Attachments: 1
+2025-12-27 11:09:10	  SaveEmail Result: b:1;
+2025-12-27 11:09:11	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:11	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:11	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:11	   Delivered: 2025-12-26 23:14:11
+2025-12-27 11:09:11	   Number of Attachments: 1
+2025-12-27 11:09:11	  SaveEmail Result: b:1;
+2025-12-27 11:09:12	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:12	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:12	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:12	   Delivered: 2025-12-26 23:14:11
+2025-12-27 11:09:12	   Number of Attachments: 1
+2025-12-27 11:09:12	  SaveEmail Result: b:1;
+2025-12-27 11:09:13	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:13	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:13	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:13	   Delivered: 2025-12-26 23:14:10
+2025-12-27 11:09:14	   Number of Attachments: 1
+2025-12-27 11:09:14	  SaveEmail Result: b:1;
+2025-12-27 11:09:14	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:14	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:14	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:14	   Delivered: 2025-12-26 23:14:10
+2025-12-27 11:09:15	   Number of Attachments: 1
+2025-12-27 11:09:15	  SaveEmail Result: b:1;
+2025-12-27 11:09:15	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:15	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:15	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:15	   Delivered: 2025-12-26 23:14:10
+2025-12-27 11:09:16	   Number of Attachments: 1
+2025-12-27 11:09:16	  SaveEmail Result: b:1;
+2025-12-27 11:09:17	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:17	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:17	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:17	   Delivered: 2025-12-26 23:14:09
+2025-12-27 11:09:17	   Number of Attachments: 1
+2025-12-27 11:09:17	  SaveEmail Result: b:1;
+2025-12-27 11:09:18	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:18	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:18	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:18	   Delivered: 2025-12-26 23:14:09
+2025-12-27 11:09:18	   Number of Attachments: 1
+2025-12-27 11:09:18	  SaveEmail Result: b:1;
+2025-12-27 11:09:19	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:19	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:19	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:19	   Delivered: 2025-12-26 23:14:08
+2025-12-27 11:09:19	   Number of Attachments: 1
+2025-12-27 11:09:19	  SaveEmail Result: b:1;
+2025-12-27 11:09:20	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:20	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:20	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:20	   Delivered: 2025-12-26 23:14:08
+2025-12-27 11:09:20	   Number of Attachments: 1
+2025-12-27 11:09:20	  SaveEmail Result: b:1;
+2025-12-27 11:09:21	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:21	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:21	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:21	   Delivered: 2025-12-26 23:12:11
+2025-12-27 11:09:22	   Number of Attachments: 1
+2025-12-27 11:09:22	  SaveEmail Result: b:1;
+2025-12-27 11:09:22	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:22	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:22	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:22	   Delivered: 2025-12-26 23:12:10
+2025-12-27 11:09:23	   Number of Attachments: 1
+2025-12-27 11:09:23	  SaveEmail Result: b:1;
+2025-12-27 11:09:23	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:23	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:23	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:23	   Delivered: 2025-12-26 23:12:10
+2025-12-27 11:09:24	   Number of Attachments: 1
+2025-12-27 11:09:24	  SaveEmail Result: b:1;
+2025-12-27 11:09:25	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:25	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:25	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:25	   Delivered: 2025-12-26 23:12:10
+2025-12-27 11:09:25	   Number of Attachments: 1
+2025-12-27 11:09:25	  SaveEmail Result: b:1;
+2025-12-27 11:09:26	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:26	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:26	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:26	   Delivered: 2025-12-26 23:12:09
+2025-12-27 11:09:27	   Number of Attachments: 1
+2025-12-27 11:09:27	  SaveEmail Result: b:1;
+2025-12-27 11:09:27	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:27	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:27	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:27	   Delivered: 2025-12-26 23:12:09
+2025-12-27 11:09:28	   Number of Attachments: 1
+2025-12-27 11:09:28	  SaveEmail Result: b:1;
+2025-12-27 11:09:29	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:29	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:29	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:29	   Delivered: 2025-12-26 23:12:09
+2025-12-27 11:09:29	   Number of Attachments: 1
+2025-12-27 11:09:29	  SaveEmail Result: b:1;
+2025-12-27 11:09:30	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:30	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:30	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:30	   Delivered: 2025-12-26 23:12:08
+2025-12-27 11:09:30	   Number of Attachments: 1
+2025-12-27 11:09:30	  SaveEmail Result: b:1;
+2025-12-27 11:09:31	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:31	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:31	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:31	   Delivered: 2025-12-26 23:12:08
+2025-12-27 11:09:31	   Number of Attachments: 1
+2025-12-27 11:09:31	  SaveEmail Result: b:1;
+2025-12-27 11:09:32	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:32	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:32	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:32	   Delivered: 2025-12-26 23:12:08
+2025-12-27 11:09:33	   Number of Attachments: 1
+2025-12-27 11:09:33	  SaveEmail Result: b:1;
+2025-12-27 11:09:34	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:34	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:34	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:34	   Delivered: 2025-12-26 23:10:12
+2025-12-27 11:09:35	   Number of Attachments: 1
+2025-12-27 11:09:35	  SaveEmail Result: b:1;
+2025-12-27 11:09:36	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:36	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:36	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:36	   Delivered: 2025-12-26 23:10:11
+2025-12-27 11:09:36	   Number of Attachments: 1
+2025-12-27 11:09:36	  SaveEmail Result: b:1;
+2025-12-27 11:09:37	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:37	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:37	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:37	   Delivered: 2025-12-26 23:10:10
+2025-12-27 11:09:38	   Number of Attachments: 1
+2025-12-27 11:09:38	  SaveEmail Result: b:1;
+2025-12-27 11:09:39	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:39	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:39	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:39	   Delivered: 2025-12-26 23:10:10
+2025-12-27 11:09:39	   Number of Attachments: 1
+2025-12-27 11:09:39	  SaveEmail Result: b:1;
+2025-12-27 11:09:40	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:40	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:40	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:40	   Delivered: 2025-12-26 23:10:10
+2025-12-27 11:09:41	   Number of Attachments: 1
+2025-12-27 11:09:41	  SaveEmail Result: b:1;
+2025-12-27 11:09:42	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:42	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:42	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:42	   Delivered: 2025-12-26 23:10:09
+2025-12-27 11:09:42	   Number of Attachments: 1
+2025-12-27 11:09:42	  SaveEmail Result: b:1;
+2025-12-27 11:09:43	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:43	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:43	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:43	   Delivered: 2025-12-26 23:10:09
+2025-12-27 11:09:44	   Number of Attachments: 1
+2025-12-27 11:09:44	  SaveEmail Result: b:1;
+2025-12-27 11:09:45	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:45	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:45	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:45	   Delivered: 2025-12-26 23:10:08
+2025-12-27 11:09:46	   Number of Attachments: 1
+2025-12-27 11:09:46	  SaveEmail Result: b:1;
+2025-12-27 11:09:46	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:46	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:46	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:46	   Delivered: 2025-12-26 23:10:08
+2025-12-27 11:09:47	   Number of Attachments: 1
+2025-12-27 11:09:47	  SaveEmail Result: b:1;
+2025-12-27 11:09:47	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:47	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:47	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:47	   Delivered: 2025-12-26 23:10:08
+2025-12-27 11:09:48	   Number of Attachments: 1
+2025-12-27 11:09:48	  SaveEmail Result: b:1;
+2025-12-27 11:09:48	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:48	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:48	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od machacek.marek@gmail.com
+2025-12-27 11:09:48	   Delivered: 2025-12-26 23:08:13
+2025-12-27 11:09:49	   Number of Attachments: 1
+2025-12-27 11:09:49	  SaveEmail Result: b:1;
+2025-12-27 11:09:50	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od machacek.marek@gmail.com
+2025-12-27 11:09:50	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:50	   Subject: Nedoručitelná: SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-27 11:09:50	   Delivered: 2025-12-26 23:08:13
+2025-12-27 11:09:51	   Number of Attachments: 1
+2025-12-27 11:09:51	  SaveEmail Result: b:1;
+2025-12-27 11:09:52	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - SLA Varování - Nezpracován email od MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com

@@ -1,0 +1,2 @@
+ALTER TABLE `podatelna_svj_invoice_extract_data` ADD `zalohyItems` TEXT CHARACTER SET ascii COLLATE ascii_general_ci NULL AFTER `invoiceTextScore`, ADD `zalohyItemsCount` TINYINT NOT NULL DEFAULT '0' AFTER `zalohyItems`; 
+ALTER TABLE `podatelna_svj_invoice_extract_data` ADD `bankAccount` CHAR(30) CHARACTER SET ascii COLLATE ascii_bin NULL AFTER `taxDateScore`; 

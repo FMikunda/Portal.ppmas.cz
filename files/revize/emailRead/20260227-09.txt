@@ -1,0 +1,17 @@
+2026-02-27 09:23:01	 Emails found: 1
+2026-02-27 09:23:01	 Processing email from: fmikunda@pc365.cz
+2026-02-27 09:23:01	   Subject: RE: Objednávka: Revize Detekce plynů na objektu Vorařská 2386/1 [Ref:a7efb44ad0]
+2026-02-27 09:23:01	   Delivered: 2026-02-27 08:22:47
+2026-02-27 09:23:02	  SaveEmail Result: b:1;
+2026-02-27 09:23:02	 ref:a7efb44ad0
+2026-02-27 09:26:17	 Emails found: 1
+2026-02-27 09:26:17	 Processing email from: fmikunda@pc365.cz
+2026-02-27 09:26:17	   Subject: RE: Objednávka: Revize Detekce plynů na objektu Vorařská 2386/1 [Ref:a7efb44ad0]
+2026-02-27 09:26:17	   Delivered: 2026-02-27 08:26:11
+2026-02-27 09:26:18	  SaveEmail Result: b:1;
+2026-02-27 09:26:18	 ref:a7efb44ad0
+2026-02-27 09:30:53	 Emails found: 1
+2026-02-27 09:30:53	 Processing email from: fmikunda@pc365.cz
+2026-02-27 09:30:53	   Subject: RE: Objednávka: Revize Detekce plynů na objektu Vorařská 2386/1
+2026-02-27 09:30:53	   Delivered: 2026-02-27 08:30:35
+2026-02-27 09:30:53	  SaveEmail Result: b:1;

@@ -1,0 +1,9 @@
+variableSymbol
+paymentBankAccount
+vendorId
+invoiceTaxDate
+invoiceText
+customerId
+invoiceId
+invoiceTotal
+vendorTaxId

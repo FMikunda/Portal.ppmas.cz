@@ -1,0 +1,72 @@
+2024-11-03 18:00:02	 Emails found: 20
+2024-11-03 18:00:02	 Processing email from: rada@ppmas.cz
+2024-11-03 18:00:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 18:00:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 18:00:02	   Number of Attachments: 2
+2024-11-03 18:00:02	  SaveEmail Result: b:1;
+2024-11-03 18:05:02	 Emails found: 20
+2024-11-03 18:05:02	 Processing email from: rada@ppmas.cz
+2024-11-03 18:05:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 18:05:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 18:05:02	   Number of Attachments: 2
+2024-11-03 18:05:02	  SaveEmail Result: b:1;
+2024-11-03 18:10:02	 Emails found: 20
+2024-11-03 18:10:02	 Processing email from: rada@ppmas.cz
+2024-11-03 18:10:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 18:10:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 18:10:02	   Number of Attachments: 2
+2024-11-03 18:10:02	  SaveEmail Result: b:1;
+2024-11-03 18:15:02	 Emails found: 20
+2024-11-03 18:15:02	 Processing email from: rada@ppmas.cz
+2024-11-03 18:15:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 18:15:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 18:15:02	   Number of Attachments: 2
+2024-11-03 18:15:02	  SaveEmail Result: b:1;
+2024-11-03 18:20:02	 Emails found: 20
+2024-11-03 18:20:02	 Processing email from: rada@ppmas.cz
+2024-11-03 18:20:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 18:20:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 18:20:02	   Number of Attachments: 2
+2024-11-03 18:20:02	  SaveEmail Result: b:1;
+2024-11-03 18:25:02	 Emails found: 20
+2024-11-03 18:25:02	 Processing email from: rada@ppmas.cz
+2024-11-03 18:25:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 18:25:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 18:25:02	   Number of Attachments: 2
+2024-11-03 18:25:02	  SaveEmail Result: b:1;
+2024-11-03 18:30:02	 Emails found: 20
+2024-11-03 18:30:02	 Processing email from: rada@ppmas.cz
+2024-11-03 18:30:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 18:30:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 18:30:02	   Number of Attachments: 2
+2024-11-03 18:30:02	  SaveEmail Result: b:1;
+2024-11-03 18:35:02	 Emails found: 20
+2024-11-03 18:35:02	 Processing email from: rada@ppmas.cz
+2024-11-03 18:35:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 18:35:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 18:35:02	   Number of Attachments: 2
+2024-11-03 18:35:02	  SaveEmail Result: b:1;
+2024-11-03 18:40:02	 Emails found: 20
+2024-11-03 18:40:02	 Processing email from: rada@ppmas.cz
+2024-11-03 18:40:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 18:40:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 18:40:02	   Number of Attachments: 2
+2024-11-03 18:40:02	  SaveEmail Result: b:1;
+2024-11-03 18:45:02	 Emails found: 20
+2024-11-03 18:45:02	 Processing email from: rada@ppmas.cz
+2024-11-03 18:45:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 18:45:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 18:45:02	   Number of Attachments: 2
+2024-11-03 18:45:02	  SaveEmail Result: b:1;
+2024-11-03 18:50:02	 Emails found: 20
+2024-11-03 18:50:02	 Processing email from: rada@ppmas.cz
+2024-11-03 18:50:02	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 18:50:02	   Delivered: 2024-11-03 16:13:57
+2024-11-03 18:50:02	   Number of Attachments: 2
+2024-11-03 18:50:02	  SaveEmail Result: b:1;
+2024-11-03 18:55:01	 Emails found: 20
+2024-11-03 18:55:01	 Processing email from: rada@ppmas.cz
+2024-11-03 18:55:01	   Subject: FW: Fakturace TDS 10/24
+2024-11-03 18:55:01	   Delivered: 2024-11-03 16:13:57
+2024-11-03 18:55:01	   Number of Attachments: 2
+2024-11-03 18:55:01	  SaveEmail Result: b:1;

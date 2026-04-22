@@ -1,0 +1,100 @@
+2025-03-02 21:43:37	 Emails found: 20
+2025-03-02 21:43:37	 Processing email from: p.jancalek@email.cz
+2025-03-02 21:43:37	   Subject: Faktury
+2025-03-02 21:43:37	   Delivered: 2025-03-02 16:42:59
+2025-03-02 21:43:38	   Number of Attachments: 2
+2025-03-02 21:43:38	  SaveEmail Result: b:1;
+2025-03-02 21:43:38	 Processing email from: pohledavky.obchod@cpost.cz
+2025-03-02 21:43:38	   Subject: Upozornění na neuhrazenou fakturu č. 5290728102
+2025-03-02 21:43:38	   Delivered: 2025-03-01 14:15:18
+2025-03-02 21:43:39	  SaveEmail Result: b:1;
+2025-03-02 21:43:39	 Processing email from: obchod@domsys.eu
+2025-03-02 21:43:39	   Subject: Faktura k úhradě č. 25010653
+2025-03-02 21:43:39	   Delivered: 2025-03-01 06:30:36
+2025-03-02 21:43:40	   Number of Attachments: 3
+2025-03-02 21:43:40	  SaveEmail Result: b:1;
+2025-03-02 21:43:40	 Processing email from: ucetni@abs-group.cz
+2025-03-02 21:43:40	   Subject: Faktura č. 250210230
+2025-03-02 21:43:40	   Delivered: 2025-02-28 20:01:59
+2025-03-02 21:43:41	   Number of Attachments: 1
+2025-03-02 21:43:41	  SaveEmail Result: b:1;
+2025-03-02 21:43:41	 Processing email from: ucetni@abs-group.cz
+2025-03-02 21:43:41	   Subject: Faktura č. 250210232
+2025-03-02 21:43:41	   Delivered: 2025-02-28 19:44:26
+2025-03-02 21:43:43	   Number of Attachments: 1
+2025-03-02 21:43:43	  SaveEmail Result: b:1;
+2025-03-02 21:43:43	 Processing email from: ucetni@abs-group.cz
+2025-03-02 21:43:43	   Subject: Faktura č. 250210231
+2025-03-02 21:43:43	   Delivered: 2025-02-28 19:44:20
+2025-03-02 21:43:44	   Number of Attachments: 1
+2025-03-02 21:43:44	  SaveEmail Result: b:1;
+2025-03-02 21:43:44	 Processing email from: jirku@ppmas.cz
+2025-03-02 21:43:44	   Subject: BD Zbraslav 1435 FV2549009, údržba SP za 02.2025
+2025-03-02 21:43:44	   Delivered: 2025-02-28 17:40:38
+2025-03-02 21:43:45	   Number of Attachments: 1
+2025-03-02 21:43:45	  SaveEmail Result: b:1;
+2025-03-02 21:43:45	 Processing email from: jirku@ppmas.cz
+2025-03-02 21:43:45	   Subject: BS Lofty Palmovka- FV2549008 úklid SP za 02.2025
+2025-03-02 21:43:45	   Delivered: 2025-02-28 17:39:35
+2025-03-02 21:43:46	   Number of Attachments: 1
+2025-03-02 21:43:46	  SaveEmail Result: b:1;
+2025-03-02 21:43:46	 Processing email from: fakturkasticha@seznam.cz
+2025-03-02 21:43:46	   Subject: faktura
+2025-03-02 21:43:46	   Delivered: 2025-02-28 13:32:09
+2025-03-02 21:43:48	   Number of Attachments: 2
+2025-03-02 21:43:48	  SaveEmail Result: b:1;
+2025-03-02 21:43:48	 Processing email from: fakturkasticha@seznam.cz
+2025-03-02 21:43:48	   Subject: faktura
+2025-03-02 21:43:48	   Delivered: 2025-02-28 08:31:08
+2025-03-02 21:43:49	   Number of Attachments: 1
+2025-03-02 21:43:49	  SaveEmail Result: b:1;
+2025-03-02 21:43:49	 Processing email from: fakturkasticha@seznam.cz
+2025-03-02 21:43:49	   Subject: faktura
+2025-03-02 21:43:49	   Delivered: 2025-02-28 08:30:41
+2025-03-02 21:43:50	   Number of Attachments: 1
+2025-03-02 21:43:50	  SaveEmail Result: b:1;
+2025-03-02 21:43:50	 Processing email from: fakturkasticha@seznam.cz
+2025-03-02 21:43:50	   Subject: faktura
+2025-03-02 21:43:50	   Delivered: 2025-02-28 08:30:10
+2025-03-02 21:43:52	   Number of Attachments: 1
+2025-03-02 21:43:52	  SaveEmail Result: b:1;
+2025-03-02 21:43:52	 Processing email from: fakturkasticha@seznam.cz
+2025-03-02 21:43:52	   Subject: faktura
+2025-03-02 21:43:52	   Delivered: 2025-02-28 08:29:31
+2025-03-02 21:43:53	   Number of Attachments: 1
+2025-03-02 21:43:53	  SaveEmail Result: b:1;
+2025-03-02 21:43:53	 Processing email from: fakturkasticha@seznam.cz
+2025-03-02 21:43:53	   Subject: faktura
+2025-03-02 21:43:53	   Delivered: 2025-02-28 08:28:56
+2025-03-02 21:43:54	   Number of Attachments: 1
+2025-03-02 21:43:54	  SaveEmail Result: b:1;
+2025-03-02 21:43:54	 Processing email from: fakturkasticha@seznam.cz
+2025-03-02 21:43:54	   Subject: faktura
+2025-03-02 21:43:54	   Delivered: 2025-02-28 08:28:23
+2025-03-02 21:43:55	   Number of Attachments: 1
+2025-03-02 21:43:55	  SaveEmail Result: b:1;
+2025-03-02 21:43:55	 Processing email from: fakturkasticha@seznam.cz
+2025-03-02 21:43:55	   Subject: faktura
+2025-03-02 21:43:55	   Delivered: 2025-02-28 08:26:59
+2025-03-02 21:43:56	   Number of Attachments: 1
+2025-03-02 21:43:56	  SaveEmail Result: b:1;
+2025-03-02 21:43:56	 Processing email from: fakturkasticha@seznam.cz
+2025-03-02 21:43:56	   Subject: faktura
+2025-03-02 21:43:56	   Delivered: 2025-02-28 08:26:31
+2025-03-02 21:43:57	   Number of Attachments: 1
+2025-03-02 21:43:57	  SaveEmail Result: b:1;
+2025-03-02 21:43:57	 Processing email from: fakturkasticha@seznam.cz
+2025-03-02 21:43:57	   Subject: faktura
+2025-03-02 21:43:57	   Delivered: 2025-02-28 08:26:04
+2025-03-02 21:43:59	   Number of Attachments: 1
+2025-03-02 21:43:59	  SaveEmail Result: b:1;
+2025-03-02 21:43:59	 Processing email from: fakturkasticha@seznam.cz
+2025-03-02 21:43:59	   Subject: faktura
+2025-03-02 21:43:59	   Delivered: 2025-02-28 08:25:38
+2025-03-02 21:44:00	   Number of Attachments: 1
+2025-03-02 21:44:00	  SaveEmail Result: b:1;
+2025-03-02 21:44:00	 Processing email from: fakturkasticha@seznam.cz
+2025-03-02 21:44:00	   Subject: faktura
+2025-03-02 21:44:00	   Delivered: 2025-02-28 08:25:06
+2025-03-02 21:44:01	   Number of Attachments: 1
+2025-03-02 21:44:01	  SaveEmail Result: b:1;

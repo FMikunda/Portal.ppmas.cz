@@ -1,0 +1,4 @@
+ALTER TABLE `podatelna_svj_invoice_approval` ADD `email` VARCHAR(250) CHARACTER SET ascii COLLATE ascii_general_ci;
+ALTER TABLE `factory_sendmail_attachment` CHANGE `filePath` `filepath` VARCHAR(255) CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL;  NOT NULL AFTER `name`; 
+ALTER TABLE `factory_sendmail` CHANGE `toRecipient` `toRecipients` TEXT CHARACTER SET ascii COLLATE ascii_general_ci NOT NULL, CHANGE `ccRecipient` `ccRecipients` TEXT CHARACTER SET ascii COLLATE ascii_general_ci NULL DEFAULT NULL, CHANGE `bccRecipient` `bccRecipients` TEXT CHARACTER SET ascii COLLATE ascii_general_ci NULL DEFAULT NULL; 
+ALTER TABLE `factory_sendmail_attachment` CHANGE `id` `id` INT NOT NULL AUTO_INCREMENT; 

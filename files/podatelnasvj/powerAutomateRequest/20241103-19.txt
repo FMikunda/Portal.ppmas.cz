@@ -1,0 +1,12 @@
+2024-11-03 19:01:01	 New Items for processing: 1
+2024-11-03 19:01:02	 Automate request #3 for Item Att|Eml1|, type:parseInvoice, model:, fileName:Faktura_240100082.pdf - Hnězdenská 10-24.pdf
+2024-11-03 19:01:02	 Response OK
+2024-11-03 19:02:01	 New Items for processing: 1
+2024-11-03 19:02:02	 Automate request #4 for Item Att|Eml1|, type:extractInvoice, model:model_1, fileName:Faktura_240100082.pdf - Hnězdenská 10-24.pdf
+2024-11-03 19:02:02	 Response OK
+2024-11-03 19:06:01	 New Items for processing: 1
+2024-11-03 19:06:02	 Automate request #5 for Item Att|Eml1|, type:parseInvoice, model:, fileName:Faktura_240100082.pdf - Hnězdenská 10-24.pdf
+2024-11-03 19:06:02	 Response OK
+2024-11-03 19:07:01	 New Items for processing: 1
+2024-11-03 19:07:01	 Automate request #6 for Item Att|Eml1|, type:extractInvoice, model:pohoda, fileName:Faktura_240100082.pdf - Hnězdenská 10-24.pdf
+2024-11-03 19:07:01	 Response OK

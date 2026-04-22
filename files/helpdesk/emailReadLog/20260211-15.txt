@@ -1,0 +1,242 @@
+2026-02-11 15:05:33	 Emails found: 50
+2026-02-11 15:05:33	 Processing email from: jan.hlavac333@gmail.com
+2026-02-11 15:05:33	   Subject: Rekuperace Objekt Mozartova 3337/14
+2026-02-11 15:05:33	   Delivered: 2026-02-11 14:04:56
+2026-02-11 15:05:44	 Emails found: 50
+2026-02-11 15:05:44	 Processing email from: jan.hlavac333@gmail.com
+2026-02-11 15:05:44	   Subject: Rekuperace Objekt Mozartova 3337/14
+2026-02-11 15:05:44	   Delivered: 2026-02-11 14:04:56
+2026-02-11 15:05:45	  SaveEmail Result: b:1;
+2026-02-11 15:05:46	 Processing email from: petra.tlachova@email.cz
+2026-02-11 15:05:46	   Subject: Re: [#INC00116713] - Odpověd na požadavek
+2026-02-11 15:05:46	   Delivered: 2026-02-11 13:58:58
+2026-02-11 15:05:48	  SaveEmail Result: b:1;
+2026-02-11 15:08:31	 Emails found: 50
+2026-02-11 15:08:31	 Processing email from: jan.hlavac333@gmail.com
+2026-02-11 15:08:31	   Subject: Rekuperace Objekt Mozartova 3337/14
+2026-02-11 15:08:31	   Delivered: 2026-02-11 14:04:56
+2026-02-11 15:08:31	 Already in the system, skipping (1)
+2026-02-11 15:08:32	 Processing email from: petra.tlachova@email.cz
+2026-02-11 15:08:32	   Subject: Re: [#INC00116713] - Odpověd na požadavek
+2026-02-11 15:08:32	   Delivered: 2026-02-11 13:58:58
+2026-02-11 15:08:34	  SaveEmail Result: b:1;
+2026-02-11 15:08:35	 Processing email from: kdejenejlip@gmail.com
+2026-02-11 15:08:35	   Subject: Re: [#INC00116692] - Odpověd na požadavek
+2026-02-11 15:08:35	   Delivered: 2026-02-11 13:58:15
+2026-02-11 15:08:37	   Number of Attachments: 1
+2026-02-11 15:08:37	  SaveEmail Result: b:1;
+2026-02-11 15:08:38	 Processing email from: moravova@merenionline.cz
+2026-02-11 15:08:38	   Subject: Gollové 1289 - vyúčtování 2025
+2026-02-11 15:08:38	   Delivered: 2026-02-11 13:56:49
+2026-02-11 15:08:40	   Number of Attachments: 4
+2026-02-11 15:08:40	  SaveEmail Result: b:1;
+2026-02-11 15:08:41	 Processing email from: buchackova@ppmas.cz
+2026-02-11 15:08:41	   Subject: Zora Hrivňáková  dovolená
+2026-02-11 15:08:41	   Delivered: 2026-02-11 13:53:04
+2026-02-11 15:08:42	   Number of Attachments: 1
+2026-02-11 15:08:42	  SaveEmail Result: b:1;
+2026-02-11 15:08:43	 Processing email from: kaceeenka@volny.cz
+2026-02-11 15:08:43	   Subject: Re: Zpráva předsedy SVJ Podvinný Mlýn 2348/2349 za ÚNOR 2026
+2026-02-11 15:08:43	   Delivered: 2026-02-11 13:51:35
+2026-02-11 15:08:44	  SaveEmail Result: b:1;
+2026-02-11 15:08:45	 Processing email from: buchackova@ppmas.cz
+2026-02-11 15:08:45	   Subject: FW: Změna termínu dovolené
+2026-02-11 15:08:45	   Delivered: 2026-02-11 13:50:57
+2026-02-11 15:08:46	   Number of Attachments: 1
+2026-02-11 15:08:46	  SaveEmail Result: b:1;
+2026-02-11 15:08:48	 Processing email from: emil.aslan@fsv.cuni.cz
+2026-02-11 15:08:48	   Subject: Re: Kloudova 989 - energetický štítek
+2026-02-11 15:08:48	   Delivered: 2026-02-11 13:46:24
+2026-02-11 15:08:49	  SaveEmail Result: b:1;
+2026-02-11 15:08:50	 Processing email from: JiriKnobloch@seznam.cz
+2026-02-11 15:08:50	   Subject: Re: [#INC00116525] - Odpověd na požadavek
+2026-02-11 15:08:50	   Delivered: 2026-02-11 13:42:33
+2026-02-11 15:08:51	  SaveEmail Result: b:1;
+2026-02-11 15:08:53	 Processing email from: eservice.cz@otis.com
+2026-02-11 15:08:53	   Subject: Pracovní list - 260201389
+2026-02-11 15:08:53	   Delivered: 2026-02-11 13:40:30
+2026-02-11 15:08:55	   Number of Attachments: 7
+2026-02-11 15:08:55	  SaveEmail Result: b:1;
+2026-02-11 15:08:56	 Processing email from: jindrichova@ppmas.cz
+2026-02-11 15:08:56	   Subject: RE: FW: 1200 Poštova Barbora Suchanová
+2026-02-11 15:08:56	   Delivered: 2026-02-11 13:40:14
+2026-02-11 15:08:57	   Number of Attachments: 2
+2026-02-11 15:08:57	  SaveEmail Result: b:1;
+2026-02-11 15:08:59	 Processing email from: Jiri.Vavrouch@seznam.cz
+2026-02-11 15:08:59	   Subject: Prosím o aktualizaci kontaktních údajů Nájemce pro SVJ
+2026-02-11 15:08:59	   Delivered: 2026-02-11 13:38:29
+2026-02-11 15:09:00	  SaveEmail Result: b:1;
+2026-02-11 15:09:01	 Processing email from: pohledavkyIZ@eon.cz
+2026-02-11 15:09:01	   Subject: E.ON Energie, a.s. - Výzva k úhradě
+2026-02-11 15:09:01	   Delivered: 2026-02-11 13:38:18
+2026-02-11 15:09:02	   Number of Attachments: 1
+2026-02-11 15:09:02	  SaveEmail Result: b:1;
+2026-02-11 15:09:04	 Email contains electronic signature
+2026-02-11 15:09:04	 openssl smime -verify -in C:/web/www_Apache/ppmas2///files/helpdesk/att/f93388ee1450029e82a804eeea2f5d41f8242259a7a7bc138a862b1c3bf2fd65 -noverify -out C:/web/www_Apache/ppmas2///files/helpdesk/att/f93388ee1450029e82a804eeea2f5d41f8242259a7a7bc138a862b1c3bf2fd65tmp
+2026-02-11 15:09:04	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2026-02-11 15:09:04	   Subject: Nedoručitelná: V remízku 936/937 – zápis ze shromáždění
+2026-02-11 15:09:04	   Delivered: 2026-02-11 13:36:15
+2026-02-11 15:09:05	   Number of Attachments: 1
+2026-02-11 15:09:05	  SaveEmail Result: b:1;
+2026-02-11 15:09:07	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - V remízku 936/937 – zápis ze shromáždění
+2026-02-11 15:09:07	 Processing email from: maria.anim@gmail.com
+2026-02-11 15:09:07	   Subject: Re: Slovinská 623_Informace k rekonstrukci chodeb
+2026-02-11 15:09:07	   Delivered: 2026-02-11 13:34:03
+2026-02-11 15:09:08	   Number of Attachments: 1
+2026-02-11 15:09:08	  SaveEmail Result: b:1;
+2026-02-11 15:09:10	 Processing email from: helpdesk@ppmas.cz
+2026-02-11 15:09:10	   Subject: V remízku 936/937 – zápis ze shromáždění
+2026-02-11 15:09:10	   Delivered: 2026-02-11 13:32:10
+2026-02-11 15:09:12	   Number of Attachments: 1
+2026-02-11 15:09:12	  SaveEmail Result: b:1;
+2026-02-11 15:09:14	 Processing email from: cojenoveho@eva.cz
+2026-02-11 15:09:14	   Subject: Rotační mop Mopio teď 290 Kč! Ariel 19 kapslí 129 Kč, sazečka Všetana 49 Kč, dveřní stříška 590 Kč, prací gel 100 dávek 159 Kč, 25 absorpčních podložek 119 Kč atd.
+2026-02-11 15:09:14	   Delivered: 2026-02-11 13:29:29
+2026-02-11 15:09:16	   Number of Attachments: 6
+2026-02-11 15:09:16	  SaveEmail Result: b:1;
+2026-02-11 15:09:17	 Processing email from: vondrak.jiri@gmail.com
+2026-02-11 15:09:17	   Subject: Re: Čerpadlová 1034 - informace k zakalené / rezavé vodě v objektu
+2026-02-11 15:09:17	   Delivered: 2026-02-11 13:22:37
+2026-02-11 15:09:18	  SaveEmail Result: b:1;
+2026-02-11 15:09:20	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2026-02-11 15:09:20	   Subject: Nedoručitelná: Slovinská 623_Informace k rekonstrukci chodeb
+2026-02-11 15:09:20	   Delivered: 2026-02-11 13:20:18
+2026-02-11 15:09:21	   Number of Attachments: 1
+2026-02-11 15:09:21	  SaveEmail Result: b:1;
+2026-02-11 15:09:23	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - Slovinská 623_Informace k rekonstrukci chodeb
+2026-02-11 15:09:23	 Processing email from: helpdesk@ppmas.cz
+2026-02-11 15:09:23	   Subject: Soukalova 2212 - zkouška total/central stop 13.2.2026
+2026-02-11 15:09:23	   Delivered: 2026-02-11 13:00:06
+2026-02-11 15:09:24	  SaveEmail Result: b:1;
+2026-02-11 15:09:26	 Processing email from: brychtova@ppmas.cz
+2026-02-11 15:09:26	   Subject: Re: Zálohy a doplatek dluhu
+2026-02-11 15:09:26	   Delivered: 2026-02-11 12:56:41
+2026-02-11 15:09:27	   Number of Attachments: 4
+2026-02-11 15:09:27	  SaveEmail Result: b:1;
+2026-02-11 15:09:28	 Processing email from: brychtova@ppmas.cz
+2026-02-11 15:09:28	   Subject: Re: Zálohy a doplatek dluhu
+2026-02-11 15:09:28	   Delivered: 2026-02-11 12:54:34
+2026-02-11 15:09:30	   Number of Attachments: 4
+2026-02-11 15:09:30	  SaveEmail Result: b:1;
+2026-02-11 15:09:31	 Processing email from: moravova@merenionline.cz
+2026-02-11 15:09:31	   Subject: RE: Pod Harfou 994+995 - vyúčtování 2025
+2026-02-11 15:09:31	   Delivered: 2026-02-11 12:51:42
+2026-02-11 15:09:33	   Number of Attachments: 3
+2026-02-11 15:09:33	  SaveEmail Result: b:1;
+2026-02-11 15:09:34	 Processing email from: jakub.vozka@rtr-projects.com
+2026-02-11 15:09:34	   Subject: Automatická odpověď: Soukalova 2180 - zkouška total/central stop 13.2.2026
+2026-02-11 15:09:34	   Delivered: 2026-02-11 12:48:15
+2026-02-11 15:09:35	  SaveEmail Result: b:1;
+2026-02-11 15:09:36	 Processing email from: petr.spacek4@pcr.cz
+2026-02-11 15:09:36	   Subject: Kaskády Barrandov XI - Opětovné nahlášení průtoku vody do garážového stání G2
+2026-02-11 15:09:36	   Delivered: 2026-02-11 12:47:17
+2026-02-11 15:09:41	   Number of Attachments: 1
+2026-02-11 15:09:41	  SaveEmail Result: b:1;
+2026-02-11 15:09:42	 Processing email from: reklamace@ubm-development.com
+2026-02-11 15:09:42	   Subject: Re: Arcus City, byt H.06.02 - reklamace topení
+2026-02-11 15:09:42	   Delivered: 2026-02-11 12:40:36
+2026-02-11 15:09:43	   Number of Attachments: 14
+2026-02-11 15:09:43	  SaveEmail Result: b:1;
+2026-02-11 15:09:45	 Processing email from: danvuk12@gmail.com
+2026-02-11 15:09:45	   Subject: Re: Walterovo nám 985 - žádost o pronájem parkovacího místa
+2026-02-11 15:09:45	   Delivered: 2026-02-11 12:39:18
+2026-02-11 15:09:46	  SaveEmail Result: b:1;
+2026-02-11 15:09:47	 Processing email from: protivankova@ceskecentrumbydleni.cz
+2026-02-11 15:09:47	   Subject: Trojdomí v Dejvicích se proměnilo k nepoznání – pohodlí, úspory a nový vzhled
+2026-02-11 15:09:47	   Delivered: 2026-02-11 12:37:48
+2026-02-11 15:09:49	  SaveEmail Result: b:1;
+2026-02-11 15:09:51	 Processing email from: info@pr01.wixemails.com
+2026-02-11 15:09:51	   Subject: Trojdomí v Dejvicích se proměnilo k nepoznání – pohodlí, úspory a nový vzhled
+2026-02-11 15:09:51	   Delivered: 2026-02-11 12:37:48
+2026-02-11 15:09:51	  SaveEmail Result: b:1;
+2026-02-11 15:09:53	 Processing email from: info@pr01.wixemails.com
+2026-02-11 15:09:53	   Subject: Trojdomí v Dejvicích se proměnilo k nepoznání – pohodlí, úspory a nový vzhled
+2026-02-11 15:09:53	   Delivered: 2026-02-11 12:37:48
+2026-02-11 15:09:54	  SaveEmail Result: b:1;
+2026-02-11 15:09:55	 Processing email from: protivankova@ceskecentrumbydleni.cz
+2026-02-11 15:09:55	   Subject: Trojdomí v Dejvicích se proměnilo k nepoznání – pohodlí, úspory a nový vzhled
+2026-02-11 15:09:55	   Delivered: 2026-02-11 12:37:47
+2026-02-11 15:09:57	  SaveEmail Result: b:1;
+2026-02-11 15:09:58	 Processing email from: moravova@merenionline.cz
+2026-02-11 15:09:58	   Subject: Ondrákové 1288 - vyúčtování 2025
+2026-02-11 15:09:58	   Delivered: 2026-02-11 12:33:25
+2026-02-11 15:10:00	   Number of Attachments: 4
+2026-02-11 15:10:00	  SaveEmail Result: b:1;
+2026-02-11 15:10:01	 Processing email from: info@eqca.cz
+2026-02-11 15:10:01	   Subject: Zálohy a doplatek dluhu
+2026-02-11 15:10:01	   Delivered: 2026-02-11 12:32:33
+2026-02-11 15:10:03	   Number of Attachments: 2
+2026-02-11 15:10:03	  SaveEmail Result: b:1;
+2026-02-11 15:10:04	 Processing email from: helpdesk@ppmas.cz
+2026-02-11 15:10:04	   Subject: Soukalova 2180 - zkouška total/central stop 13.2.2026
+2026-02-11 15:10:04	   Delivered: 2026-02-11 12:28:04
+2026-02-11 15:10:05	  SaveEmail Result: b:1;
+2026-02-11 15:10:06	 Processing email from: elkan@ppmas.cz
+2026-02-11 15:10:06	   Subject: Re: Objednávka: Servis Pojezdová brána na objektu Test 999
+2026-02-11 15:10:06	   Delivered: 2026-02-11 12:27:13
+2026-02-11 15:10:07	   Number of Attachments: 1
+2026-02-11 15:10:07	  SaveEmail Result: b:1;
+2026-02-11 15:10:09	 Processing email from: no-reply@revolut.com
+2026-02-11 15:10:09	   Subject: You've been sent CZK4,819 📣
+2026-02-11 15:10:09	   Delivered: 2026-02-11 12:22:42
+2026-02-11 15:10:10	  SaveEmail Result: b:1;
+2026-02-11 15:10:12	 Processing email from: jmcrsro@seznam.cz
+2026-02-11 15:10:12	   Subject: Re: [#INC00116676] - Odpověd na požadavek
+2026-02-11 15:10:12	   Delivered: 2026-02-11 12:20:49
+2026-02-11 15:10:13	  SaveEmail Result: b:1;
+2026-02-11 15:10:14	 Processing email from: jindrichova@ppmas.cz
+2026-02-11 15:10:14	   Subject: FW: FW: 1200 Poštova Barbora Suchanová
+2026-02-11 15:10:14	   Delivered: 2026-02-11 12:19:17
+2026-02-11 15:10:15	   Number of Attachments: 2
+2026-02-11 15:10:15	  SaveEmail Result: b:1;
+2026-02-11 15:10:16	 Processing email from: info@munipolis.cz
+2026-02-11 15:10:16	   Subject: KAMÍNKY NA CHODNÍCÍCH JAKO PREVENCE NÁLEDÍ ZATÍM ZŮSTANOU
+2026-02-11 15:10:16	   Delivered: 2026-02-11 12:16:32
+2026-02-11 15:10:18	  SaveEmail Result: b:1;
+2026-02-11 15:10:19	 Processing email from: peter.halecky@finep.cz
+2026-02-11 15:10:19	   Subject: RE: reklamace 707x - fasáda domu
+2026-02-11 15:10:19	   Delivered: 2026-02-11 12:11:11
+2026-02-11 15:10:20	  SaveEmail Result: b:1;
+2026-02-11 15:10:22	 Processing email from: helpdesk@ppmas.cz
+2026-02-11 15:10:22	   Subject: U Pergamenky 1629 - celoplošné mytí garáží - 17.2.2026
+2026-02-11 15:10:22	   Delivered: 2026-02-11 12:06:07
+2026-02-11 15:10:24	   Number of Attachments: 1
+2026-02-11 15:10:24	  SaveEmail Result: b:1;
+2026-02-11 15:10:25	 Processing email from: danielamitkov@gmail.com
+2026-02-11 15:10:25	   Subject: Re: [#INC00113244] - Odpověd na požadavek
+2026-02-11 15:10:25	   Delivered: 2026-02-11 11:58:08
+2026-02-11 15:10:26	  SaveEmail Result: b:1;
+2026-02-11 15:10:27	 Processing email from: lipovska@ppmas.cz
+2026-02-11 15:10:27	   Subject: Čerpadlová 1034 - shromáždění 2.3.2026
+2026-02-11 15:10:27	   Delivered: 2026-02-11 11:58:00
+2026-02-11 15:10:29	   Number of Attachments: 1
+2026-02-11 15:10:29	  SaveEmail Result: b:1;
+2026-02-11 15:10:30	 Processing email from: alina.soloshko@bohemianestates.com
+2026-02-11 15:10:30	   Subject: Re: POD POD HARFOU 943-KABEŠOVA 943-PŘERUŠENÍ DODÁVKY VODY
+2026-02-11 15:10:30	   Delivered: 2026-02-11 11:54:17
+2026-02-11 15:10:31	  SaveEmail Result: b:1;
+2026-02-11 15:10:33	 Processing email from: info@skonab.online
+2026-02-11 15:10:33	   Subject: VIP AKCE STŘEDA 11.2.2026 - Ekologické lavičky a sestavy v bezkonkurenční slevě 60%
+2026-02-11 15:10:33	   Delivered: 2026-02-11 11:49:12
+2026-02-11 15:10:34	  SaveEmail Result: b:1;
+2026-02-11 15:10:35	 Processing email from: info@skonab.online
+2026-02-11 15:10:35	   Subject: VIP AKCE STŘEDA 11.2.2026 - Ekologické lavičky a sestavy v bezkonkurenční slevě 60%
+2026-02-11 15:10:35	   Delivered: 2026-02-11 11:49:11
+2026-02-11 15:10:36	  SaveEmail Result: b:1;
+2026-02-11 15:10:38	 Processing email from: info@skonab.online
+2026-02-11 15:10:38	   Subject: VIP AKCE STŘEDA 11.2.2026 - Ekologické lavičky a sestavy v bezkonkurenční slevě 60%
+2026-02-11 15:10:38	   Delivered: 2026-02-11 11:49:11
+2026-02-11 15:10:39	  SaveEmail Result: b:1;
+2026-02-11 15:10:40	 Processing email from: info@skonab.online
+2026-02-11 15:10:40	   Subject: VIP AKCE STŘEDA 11.2.2026 - Ekologické lavičky a sestavy v bezkonkurenční slevě 60%
+2026-02-11 15:10:40	   Delivered: 2026-02-11 11:49:11
+2026-02-11 15:10:42	  SaveEmail Result: b:1;
+2026-02-11 15:10:43	 Processing email from: info@skonab.online
+2026-02-11 15:10:43	   Subject: VIP AKCE STŘEDA 11.2.2026 - Ekologické lavičky a sestavy v bezkonkurenční slevě 60%
+2026-02-11 15:10:43	   Delivered: 2026-02-11 11:49:09
+2026-02-11 15:10:44	  SaveEmail Result: b:1;
+2026-02-11 15:10:46	 Processing email from: sustova@ppmas.cz
+2026-02-11 15:10:46	   Subject: Re: reklamace 707x - fasáda domu
+2026-02-11 15:10:46	   Delivered: 2026-02-11 11:43:25
+2026-02-11 15:10:47	   Number of Attachments: 1
+2026-02-11 15:10:47	  SaveEmail Result: b:1;

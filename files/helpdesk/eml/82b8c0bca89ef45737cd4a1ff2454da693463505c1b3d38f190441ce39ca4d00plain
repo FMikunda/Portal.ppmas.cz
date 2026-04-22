@@ -1,0 +1,251 @@
+		Vaši zprávu se nepovedlo doručit příjemci ca55363@tiscali.cz.
+
+		Když se Office 365 pokusil odeslat vaši zprávu, e-mailový server
+na straně příjmu, který je mimo Office 365, nahlásil chybu.
+
+		helpdesk 
+		Office 365 
+		ca55363 
+
+		Odesílatel 
+
+		VYŽADUJE SE AKCE. 
+
+		Chyba porušení zásady nebo systémová chyba 
+
+		Jak to opravit
+
+		Další informace o problému najdete v části Nahlášená chyba v
+části Podrobnosti o chybě. Z chybové zprávy se můžete
+dozvědět, v čem byl problém a jak se dá vyřešit. Pokud chybová
+zpráva například vysvětluje, že zpráva se zablokovala kvůli
+možnému výskytu viru nebo proto, že byla moc velká, zkuste
+zprávu odeslat znovu bez příloh.
+
+		Pokud problém nedokážete vyřešit, pravděpodobně ho dokáže
+vyřešit jedině správce e-mailů příjemce. Kontaktujte příjemce
+jiným způsobem (například telefonicky) a požádejte ho, aby o
+problému informoval svého správce e-mailů. Předejte mu
+nahlášenou chybu z části Podrobnosti o chybě níže.
+
+_Byly tyto informace užitečné? Pošlete Microsoftu svůj názor
+[https://go.microsoft.com/fwlink/p/?LinkID=717199]._ 
+
+-------------------------
+
+Další informace pro správce e-mailů
+
+		_Stavový kód: 550 5.0.350_ 
+
+Chyba nahlášená serverem na straně příjmu nebyla dostatečně
+konkrétní na to, aby bylo možné přesně určit podstatu
+problému. Tyto chyby často znamenají, že zpráva porušuje
+nastavení zabezpečení nebo zásady nakonfigurované na e-mailových
+serverech příjemce.
+
+Pokud odesílatel nemůže problém vyřešit úpravou zprávy, může
+problém pravděpodobně vyřešit pouze správce e-mailů příjemce.
+Zkuste toto:
+
+PROJDĚTE SI CHYBOVOU ZPRÁVU A VYHLEDEJTE V NÍ INFORMACE O PROBLÉMU
+– Nahlášenou chybu vrácenou externím e-mailovým serverem
+najdete níže v části Podrobnosti o chybě. Z této chyby se
+můžete dozvědět, v čem byl problém a jak se dá vyřešit. Pokud
+se například v chybové zprávě uvádí, že zpráva byla
+odmítnuta kvůli problému s architekturou SPF (Sender Policy
+Framework), pak se budete muset spojit s doménovým registrátorem a
+správně nakonfigurovat SPF záznamy domény.
+
+PROJDĚTE SI CHYBOVOU ZPRÁVU A ZJISTĚTE Z NÍ, V ČEM JE PROBLÉM
+– Zkuste například najít název domény (jako třeba
+contoso.com). Název domény v chybové zprávě může naznačovat,
+kdo je za chybu zodpovědný. Může to být e-mailový server
+příjemce nebo služba třetí strany, kterou vaše organizace nebo
+organizace příjemce používá ke zpracování nebo filtrování
+e-mailových zpráv.
+
+POKUD PROBLÉM NEDOKÁŽETE VYŘEŠIT, KONTAKTUJTE SPRÁVCE E-MAILŮ
+ODPOVĚDNÉ STRANY – Dejte mu kód chyby a chybovou zprávu z tohoto
+oznámení o nedoručení, abyste mu pomohli s řešením problému. V
+případě problémů s porušením zabezpečení nebo nedodržením
+zásad může stačit, když si správce přidá vaše odesílající
+IP adresy nebo domény do seznamu povolených odesílatelů.
+
+Problém pravděpodobně může vyřešit pouze správce e-mailů
+příjemce. Je však bohužel málo pravděpodobné, že by vám tyto
+typy externě nahlášených chyb dokázalo pomoci opravit oddělení
+podpory pro Office 365.
+
+		Podrobnosti o původní zprávě
+
+		Datum vytvoření:
+		23.12.2025 15:22:04
+
+		Adresa odesílatele:
+		helpdesk@ppmas.cz
+
+		Adresa příjemce:
+		ca55363@tiscali.cz
+
+		Předmět:
+		Vánoční přání
+
+Podrobnosti o chybě
+
+		Chyba:
+		_550 5.0.350 Remote server returned an error -> 550 user not exist_ 
+
+		Zprávu odmítl(a):
+		ax.virusfree.cz
+
+Podrobnosti oznámení
+
+		Odesílatel:
+		_FRWP191MB2928.EURP191.PROD.OUTLOOK.COM_ 
+
+		Směrování zpráv
+
+		SMĚROVÁNÍ
+		ČAS (UTC)
+		OD
+		KOMU
+		SE SERVEREM
+		DOBA PŘENOSU
+
+		1
+		23.12.2025
+15:22:06
+		VI1P191MB0688.EURP191.PROD.OUTLOOK.COM
+		VI1P191MB0688.EURP191.PROD.OUTLOOK.COM
+		mapi
+		2 s
+
+		2
+		23.12.2025
+15:22:06
+		VI1P191MB0688.EURP191.PROD.OUTLOOK.COM
+		FRWP191MB2928.EURP191.PROD.OUTLOOK.COM
+		Microsoft SMTP Server (version=TLS1_2,
+cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384)
+		*
+
+Hlavičky původní zprávy
+
+ARC-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
+ b=bEYQQfm9+VQ6bPxZ4EhBA1SmuaHBCXaD0eq1zStyW4ZfvkPdKTsltdjd/ByBuok/C0v/WtrIeb3EB+X6n83+YLuETMF2v+HbcklRK43+CKa/uFnqnNNXhWCYyqbitEWBOMQkBZomTAN7tbKcNf8LtyJJ2/clmYNH+KVJOkGRWMB2ishI18v3exsl4Tgm3wrgOlw0t+iIvaYx7YVkybKBotAdHRhTosChVnPRSwpXNVh72h60yhsjlBgJvwYVwvqYozIXrq1GdiPqrx7KIoEK9jNHWxcYalf4QIEEokIizPQ/mXB0cym8t3HNQ5JUctH3vP74Sz52Ife0i0czHHymHQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=5VsI14JtEvjyc72RUnwjVDQnXNm+JMVep7CqQaGkibM=;
+ b=P7/PKIRYsIPI1HPepWrXJF+WRzMiVtwifbHlQ82F5zWZSO9eWiOaBquCaX9plp27LyRW/j7h1qTMJOB9cMFusARO+hLDyJiU1R92r2jlHYvxPXxgS1vYH+gIQxVrc31yrvCQDjfdl2hYYqXudbnICz6bvLcu7oIjq3rEUCH+cfvvuInTn9EsQ/NLbqZ2yyHg+BiTJzNvydmfnSJzXzDEwBtBew7G4c/7i3tFtREhgSMi2ONZC1AG5/3tD8wDN4vtswqdKOyt2vDriiTFERrs0IEBu8BkcHFvTHvI2m5jTzSWno/fQ3I7tnmV1+ey1rAI59c7ExGvZdLQDnNko8B0eg==
+ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=pass
+ smtp.mailfrom=ppmas.cz; dmarc=pass action=none header.from=ppmas.cz;
+ dkim=pass header.d=ppmas.cz; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=ppmas.cz; s=selector1;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-SenderADCheck;
+ bh=5VsI14JtEvjyc72RUnwjVDQnXNm+JMVep7CqQaGkibM=;
+ b=GvFXsi3guBldCP3D/FkmLattnxWObcf3hJXt8idOcFFEnu93WxOBowFAt3hvw5bfrf3v2nLDkydnREATrh0Ui+Ejewdsj0oRXtM0qQkTcYQOqcFMHa3qh8uEy8Lj4q3OjZLe+4VT6FpDtPRV2g8eTNJUjAzvSGguykU5RB2TGVE=
+Received: from VI1P191MB0688.EURP191.PROD.OUTLOOK.COM (2603:10a6:800:138::10)
+ by FRWP191MB2928.EURP191.PROD.OUTLOOK.COM (2603:10a6:d10:178::13) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9434.11; Tue, 23 Dec
+ 2025 15:22:06 +0000
+Received: from VI1P191MB0688.EURP191.PROD.OUTLOOK.COM
+ ([fe80::725:fb55:1f6b:c196]) by VI1P191MB0688.EURP191.PROD.OUTLOOK.COM
+ ([fe80::725:fb55:1f6b:c196%4]) with mapi id 15.20.9434.009; Tue, 23 Dec 2025
+ 15:22:06 +0000
+From: Helpdesk <helpdesk@ppmas.cz>
+To: "ca55363@tiscali.cz" <ca55363@tiscali.cz>, "pospisil.dusan@tiscali.cz"
+    <pospisil.dusan@tiscali.cz>
+Subject: =?iso-8859-2?B?VuFub+hu7SBw+OFu7Q==?=
+Thread-Topic: =?iso-8859-2?B?VuFub+hu7SBw+OFu7Q==?=
+Thread-Index: AQHcdB/lq8jZcRjNn0e2bLiTVyKhVQ==
+Date: Tue, 23 Dec 2025 15:22:04 +0000
+Message-ID: <VI1P191MB0688DD60495A4D4559CCAC41BAB5A@VI1P191MB0688.EURP191.PROD.OUTLOOK.COM>
+Accept-Language: cs-CZ, en-US
+Content-Language: en-US
+X-MS-Has-Attach:
+X-MS-TNEF-Correlator:
+authentication-results: dkim=none (message not signed)
+ header.d=none;dmarc=none action=none header.from=ppmas.cz;
+x-ms-publictraffictype: Email
+x-ms-traffictypediagnostic: VI1P191MB0688:EE_|FRWP191MB2928:EE_
+x-ms-office365-filtering-correlation-id: 06e6f10c-b59b-432d-b100-08de4237087a
+x-ms-exchange-senderadcheck: 1
+x-ms-exchange-antispam-relay: 0
+x-microsoft-antispam: BCL:0;ARA:13230040|366016|19092799006|376014|1800799024|38070700021|8096899003;
+x-microsoft-antispam-message-info: =?iso-8859-2?Q?dmvuKni6b4XCz27edDMG/ZkMMlTRCbvtJ5pzUSr5Ltp+VJHsNEqJoWewUB?=
+ =?iso-8859-2?Q?01zcPqJ2ciscKDj8+CBv0DyD3G3eq0xnq6ff+irZUNVGNWpV0A0CSKEUO5?=
+ =?iso-8859-2?Q?NgyA+8xl/MtYAK1fMeUVIqphg7leuV8D3Cq6LaCp9ER9KxOuSVLwANd61A?=
+ =?iso-8859-2?Q?lgWCLolpPjQKz+yv2tcoA6dyfR5xhiApBhGdJ0uAqS/epulFe/qGJkniuM?=
+ =?iso-8859-2?Q?oAC0NfyEB65RyFhgjcpuneeLNkuuAeejhxyxnpx2Nc85k4PAt+4EALLoaY?=
+ =?iso-8859-2?Q?DZwflv5pSKAmVNDHQtVstVb6uzJ5YxeLXa7R6KXCXJhgSh3mmXG0vUyYmI?=
+ =?iso-8859-2?Q?+FOqdYGjCC9x1fiKxcM5ZeZxQv4igtPZkHrQha9iyb6D8gEPrrXpe1Cox+?=
+ =?iso-8859-2?Q?2WIszzij5C4bBCDZXDTFnAIgx39QUeu4flV0+XpSx3XpUWw1qqiYqSsQll?=
+ =?iso-8859-2?Q?shayaJvQBoLD6wDgbWL5O3GI11UJYwZ5fnFPyOYwUE1fK4Uzep843eQYky?=
+ =?iso-8859-2?Q?CfJEHL6AtqL9mCqqZwTt4GSyWRVsTxtHlt633KOQCQIdN2Fbmo25V+sxz3?=
+ =?iso-8859-2?Q?FyrQLpgF3xunUpt6hm4PQItdEHdKHho7ByFgW9ikwb/4ucCbA7tJJTjuXJ?=
+ =?iso-8859-2?Q?AwElaB9nl61CVVJLaNf0mvkW87SM2eLheaorLHsDgc/CWEXuMScGMPbner?=
+ =?iso-8859-2?Q?E8NaylnnE+sS7ZCN7l+h+9H36GN6OqMu2xPDoWgN19bo52/WVSRjrVNy5e?=
+ =?iso-8859-2?Q?Qvw9/Emmx3JBDdWpZ6h9G5v9zpd0fs4p/j80Y2dKrm+JZUoYYga/NXmcFh?=
+ =?iso-8859-2?Q?GWGR/ba6fa9MERefNeb/PqT068zkkZjzk9ufu57kmVifR2ZCLc3i8EmFW1?=
+ =?iso-8859-2?Q?bgk5jFqw32+7Y8OKneKP1uB9CTEP1HXvkMKllAFRuE63h/sNdTO+YvQFbv?=
+ =?iso-8859-2?Q?dA+OsDjnnZcd6J/jsH05oiA3O6jlZoDnXb/mZBS3jlvgktcyvLRBMDR75k?=
+ =?iso-8859-2?Q?26FLXUkPNxKcF2yIhA7hSGjm9aepbnbf/yOSS5euHuwAXF5M1FuUSSOmj2?=
+ =?iso-8859-2?Q?9bUbHArUStMDT5Lfe09itflplhVf1ahInaBeQ7a9aKoEKj0yDcB8H+9z8W?=
+ =?iso-8859-2?Q?L/6L2oXHLH+K3NH8l+WDG/AoAiQGr5qEks9DOAuSUfE1D2ABvVCYQbfNk/?=
+ =?iso-8859-2?Q?7cVEs5ajfC/qfzSvlOJHCWm0RqwHihNlZtYUNzlmMIeeht4xZ+XrqhoucT?=
+ =?iso-8859-2?Q?45CcpOJM9AZt9WTSkE6sUfZZhVuF8NQR2cH7FCvOCJFjJ9ll4CTSdNGJr0?=
+ =?iso-8859-2?Q?qohusYgQ/ZXSk7pkP1kQ+Lnbt0dxZ3DScZi591GFLkK9ETVNsAIN78Pvcd?=
+ =?iso-8859-2?Q?NOsOES0p9bhS+r41brolX0ZINXQ08tszrMoFdW0bGVdANgXv7AN6MVyc2i?=
+ =?iso-8859-2?Q?nfbWtaHCAymOyFdpzGLlkrIJ/gl+QyRXepSfI9iVSskxJg1f7W19OvWxAW?=
+ =?iso-8859-2?Q?7aaV3akdGgJR6G1qjRuJhF/DK6CcTOiT3YYCbwPtdKdZmqFvxRm/ZKAgnd?=
+ =?iso-8859-2?Q?6sZOyY0ugHvuXSRTl1HsjtBnPLvG?=
+x-forefront-antispam-report: CIP:255.255.255.255;CTRY:;LANG:cs;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:VI1P191MB0688.EURP191.PROD.OUTLOOK.COM;PTR:;CAT:NONE;SFS:(13230040)(366016)(19092799006)(376014)(1800799024)(38070700021)(8096899003);DIR:OUT;SFP:1102;
+x-ms-exchange-antispam-messagedata-chunkcount: 1
+x-ms-exchange-antispam-messagedata-0: =?iso-8859-2?Q?giqvVmvJPIgcckWPSso+Uo0V0WZIkv6bCzrjMaAoCS65YRllKEJp7T3cCl?=
+ =?iso-8859-2?Q?Ji32h953dgU7SC+ZFIvIsnPJyVPZpFVXht/zPiakR7iVJHiB6sI9Gz6CEp?=
+ =?iso-8859-2?Q?EERLer8GsiNzs7gHLHc6NJShur8ztxREWEDB2sbKRRioWYBiDU9R7H/AyF?=
+ =?iso-8859-2?Q?pzLgYiU5GVH8ORf7qyU8Fim1u/NsNHe5RC3p5dF6G8q8gGjSecsP3AXWrl?=
+ =?iso-8859-2?Q?zhzQ4E+vp6R6AnOULrZXsndPrxkP3Hp9Kg2sbkL+9pOpQk05m9p9m2F+eu?=
+ =?iso-8859-2?Q?9jwiFnVPN+SUSvuom6wPd5uTIx2s+4O6Ln2oggREZfSv06etExMhs8ZmmA?=
+ =?iso-8859-2?Q?Z8EExNEng+1hfcpQTEYcnZgsOWPrTRZYYXgKSOFhz2k4v+Xl66s4zpcCxV?=
+ =?iso-8859-2?Q?dmvQt93QejLaDnxSPpObgHLT64bBwnJTtVDdlZxVJgzUtjal2C35LkmfuT?=
+ =?iso-8859-2?Q?wq8sPasJuLtUkh0enq+K7R4XqjWoRTv1Ntm+RE5P2NvfBDu/m4quD+z2vI?=
+ =?iso-8859-2?Q?WoXagV6NblL2WO9j/KlLXeKIQrPAyA3Y1SIcKNkdv2zK6hQyYC0TvVJRCE?=
+ =?iso-8859-2?Q?0cm7O7ZPz+9AjqzDAD9DDDX/mqpy3oJ4kANQsNmM/uF5/FvaGTw0iNX3YI?=
+ =?iso-8859-2?Q?UIWP2HLWzHmVwx75Vyiq+MMD8LOoa1aFS2jREJFbZZuN6EFUgHu03fT+dg?=
+ =?iso-8859-2?Q?iXSOTAieqi5cG5TOxlaXu+W75IvJukVm4M67s9I2t7WJQ1rh4wnS7DzYte?=
+ =?iso-8859-2?Q?ESxgFO6fNkYMyI5+lJ03VT2XG8fzSBK7IAhfxPcD8oMYqqTlhvQjIBqgsT?=
+ =?iso-8859-2?Q?JAWuaQ5ZxkYBZO8dvERfRgBpYuTyol2D5g3qDl1TCMNfEcyG0IFKNAcRpf?=
+ =?iso-8859-2?Q?5c6YcD05lNbNrBT6Tpr8PgdnRetNdOHebCT/mld6sK+IBHXWvjHSHa6N5l?=
+ =?iso-8859-2?Q?xZED4dr/490h5Q6fzs2YrIOmoJeH8vhbDesITTuT88K7HG3Kg47HWZHJNP?=
+ =?iso-8859-2?Q?Pu7cHXHoFDmAB69/NdjmAg1y8GCWP1bV33i9TCnqp20H/PtX+cC4eWc0Us?=
+ =?iso-8859-2?Q?sgPLJ7A/8eYC/lkuU4OsI5Z8LtbCYxbb+6FLfQ05oPuCOMavCVnvFOFSLY?=
+ =?iso-8859-2?Q?fx4lKBsZLn2BSwyOKlcEepcBIk646hZzFdi2jLlfk/VD5I7MBSgOhC3b5L?=
+ =?iso-8859-2?Q?fuHkDj4k2/txD0N4GjgLuPnQJmshd7GPQWq0BwhRRaiBNR+RnX8GX8FD+b?=
+ =?iso-8859-2?Q?LXPKQ8XZfvxUTXFXuVq1NWlv+fsnmBV6a8E+K73ddoNV1W1P9Mekl59ZAZ?=
+ =?iso-8859-2?Q?3Zv8V89rJUIxRfdPUusKgOaPpMhGw79r7CmUMf4zf5yj+cYY4QzVlXEcgl?=
+ =?iso-8859-2?Q?7JzlQVZBcxwpj0rU/8+2J9o0uf0HCJprD+txfXjWhTRs58gvVADgjHjCwI?=
+ =?iso-8859-2?Q?kca8lvj2LuCjyJlUUyxCCgdueAvKNx4vxapdxwaoP1p7btJtVpt4uWk7rP?=
+ =?iso-8859-2?Q?fEpLDLJ+2rM06oA6YcwZgygqBOcrHGCqvRU0CxLvtZRhOfcwfje/svHS8r?=
+ =?iso-8859-2?Q?lshTOgH8QqJM7gzHu4dKYN5RKL1Nz2n/SGQn+s8rCtnhM4GphyEYgYE4fq?=
+ =?iso-8859-2?Q?0vIlTNzRrbkn1VEVGIep4SJNciOmf4M8TRtk6yP8lM/qxY2h41syGGC1QC?=
+ =?iso-8859-2?Q?NffxctV2ShWNt7iNjGEGeggb5/QXR4MqzFnl6CMPt6THmY7/WGZ/yLggiw?=
+ =?iso-8859-2?Q?CeeLgjtgesKyxv6B0gWBdb2w6mvSN0NbyYmyJgaTqtwfJhN6XGMz+jWLOm?=
+ =?iso-8859-2?Q?DaQkEmaO1A=3D=3D?=
+Content-Type: multipart/alternative;
+    boundary="_000_VI1P191MB0688DD60495A4D4559CCAC41BAB5AVI1P191MB0688EURP_"
+MIME-Version: 1.0
+X-OriginatorOrg: ppmas.cz
+X-MS-Exchange-CrossTenant-AuthAs: Internal
+X-MS-Exchange-CrossTenant-AuthSource: VI1P191MB0688.EURP191.PROD.OUTLOOK.COM
+X-MS-Exchange-CrossTenant-Network-Message-Id: 06e6f10c-b59b-432d-b100-08de4237087a
+X-MS-Exchange-CrossTenant-originalarrivaltime: 23 Dec 2025 15:22:04.9581
+ (UTC)
+X-MS-Exchange-CrossTenant-fromentityheader: Hosted
+X-MS-Exchange-CrossTenant-id: 2c7f79cd-a4a1-4f8d-a29e-204affc0d03b
+X-MS-Exchange-CrossTenant-mailboxtype: HOSTED
+X-MS-Exchange-CrossTenant-userprincipalname: yPeGWPMao2yDhI4rWA9hhVtn0+xhTzBUdAiOhyGBVYD3xVI8qIDi5v8qqsWPYEUvYBN9ONM2Qv06jnT0duqHhQ==
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: FRWP191MB2928
+

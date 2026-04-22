@@ -1,0 +1,11 @@
+INSERT INTO `podatelna_svj_email_state` (`id`, `name`, `icon`, `color`) VALUES ('20', 'Čeká na potvrzení', 'alarm', 'teal'), ('30', 'Chybná faktura', 'uninstall', 'indigo'); 
+ALTER TABLE `podatelna_svj_email_state` ADD `unprocessed` INT NOT NULL DEFAULT '0' AFTER `color`, ADD INDEX (`unprocessed`); 
+UPDATE `podatelna_svj_email_state` SET `unprocessed` = '1' WHERE `podatelna_svj_email_state`.`id` = 10; UPDATE `podatelna_svj_email_state` SET `unprocessed` = '1' WHERE `podatelna_svj_email_state`.`id` = 20; UPDATE `podatelna_svj_email_state` SET `unprocessed` = '1' WHERE `podatelna_svj_email_state`.`id` = 30; 
+ALTER TABLE `podatelna_svj_email_inbox` ADD `processedBy` VARCHAR(100) NULL AFTER `porcessedDateTime`; 
+ALTER TABLE `podatelna_svj_email_state` ADD `waitingResponse` TINYINT NULL DEFAULT '0' AFTER `unprocessed`, ADD INDEX (`waitingResponse`); 
+UPDATE `podatelna_svj_email_state` SET `waitingResponse` = '1' WHERE `podatelna_svj_email_state`.`id` = 20; UPDATE `podatelna_svj_email_state` SET `waitingResponse` = '1' WHERE `podatelna_svj_email_state`.`id` = 30; 
+INSERT INTO `podatelna_svj_email_state` (`id`, `name`, `icon`, `color`, `unprocessed`, `waitingResponse`) VALUES ('21', 'Čeká na konverzi emailu na PDF', 'cogs', 'orange', '1', '1'); 
+INSERT INTO `podatelna_svj_email_attachment_state` (`id`, `name`, `icon`, `color`, `waitingSend`, `waitingResponse`, `allowManual`) VALUES ('98', 'Příloha jako potvrzení jiné faktury', 'checkmark', 'green', '0', '0', '0'); 
+INSERT INTO `podatelna_svj_email_state` (`id`, `name`, `icon`, `color`, `unprocessed`, `waitingResponse`) VALUES ('97', 'Email připojen jako příloha', 'install', 'green', '0', '0'); 
+ALTER TABLE `podatelna_svj_email_inbox` CHANGE `porcessedDateTime` `processedDateTime` DATETIME NULL DEFAULT NULL; 
+CREATE TABLE `podatelna_svj_powerautomate_queue` (`id` INT NOT NULL AUTO_INCREMENT , `email_id` INT NULL DEFAULT NULL , `attachment_id` INT NULL DEFAULT NULL , `type` CHAR(10) NOT NULL , `pages` CHAR(10) NULL DEFAULT NULL , `created` DATETIME NULL DEFAULT NULL , `createdBy` INT NULL DEFAULT NULL , PRIMARY KEY (`id`), INDEX (`email_id`), INDEX (`attachment_id`), INDEX (`type`)) ENGINE = InnoDB;

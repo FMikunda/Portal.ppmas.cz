@@ -1,0 +1,263 @@
+		Vaši zprávu se nepovedlo doručit příjemci
+asistentka-ED1@eurodane.cz.
+
+		Příjemce asistentka-ED1 se v doméně eurodane.cz nenašel.
+
+		helpdesk 
+		Office 365 
+		asistentka-ED1 
+
+		VYŽADUJE SE AKCE. 
+
+		Příjemce 
+
+		Neznámá adresa Komu 
+
+		Jak to opravit
+
+		Adresa možná není napsaná správně nebo neexistuje.
+Vyzkoušejte jednu z těchto možností:
+
+	* Pošlete zprávu znovu a postupujte při tom takto: V Outlooku
+otevřete toto oznámení o nedoručení a na pásu karet oznámení
+zvolte POSLAT ZNOVU. V Outlooku na webu vyberte toto oznámení o
+nedoručení a potom vyberte odkaz POKUD CHCETE ZPRÁVU POSLAT ZNOVU,
+KLIKNĚTE SEM. Potom odstraňte a znova napište celou adresu
+příjemce. Pokud se zobrazí doporučení seznamu automatického
+dokončování, nevybírejte ho. Jakmile dopíšete celou adresu,
+klikněte na POSLAT.
+	* Kontaktujte příjemce (třeba telefonicky) a zkontrolujte, jestli
+jeho adresa existuje a je správně.
+	* Příjemce mohl nastavit přeposílání pošty na špatnou adresu.
+Poproste ho, aby zkontroloval, jestli všechna pravidla
+přeposílání správně fungují.
+	* Vymažte seznam automatického dokončování příjemců v
+Outlooku nebo Outlooku na webu podle postupu v článku o řešení
+problémů s doručováním e-mailů s kódem chyby 5.1.1 v Office 365
+[https://go.microsoft.com/fwlink/?LinkId=389363]. Pak zprávu pošlete
+znovu, ale než vyberete POSLAT, odstraňte v ní a znovu napište
+celou adresu příjemce.
+
+		Pokud s tím budou problémy dál, přepošlete tuto zprávu svému
+správci e-mailů. Pokud jste správce e-mailů, přečtěte si dole
+část DALŠÍ INFORMACE PRO SPRÁVCE E-MAILŮ.
+
+_Byly tyto informace užitečné? Pošlete Microsoftu svůj názor
+[https://go.microsoft.com/fwlink/?LinkId=525920]._ 
+
+-------------------------
+
+Další informace pro správce e-mailů
+
+		_Stavový kód: 550 5.1.1_ 
+
+K této chybě dochází, když odesílatel pošle zprávu na
+e-mailovou adresu hostovanou v Office 365, ale adresa je nesprávná
+nebo v cílové doméně není. Chybu hlásí e-mailový server
+domény příjemce, ale obvykle ji musí opravit člověk, který
+zprávu poslal. Pokud postup uvedený nahoře v části JAK TO OPRAVIT
+problém nevyřeší a jste správce e-mailu příjemce, zkuste
+udělat jednu z těchto věcí:
+
+E-MAILOVÁ ADRESA EXISTUJE A JE SPRÁVNÁ – Potvrďte, že adresa
+příjemce existuje, je správná a přijímá zprávy.
+
+SYNCHRONIZACE ADRESÁŘŮ – Pokud máte hybridní prostředí a
+používáte synchronizaci adresářů, ujistěte se, že e-mailová
+adresa příjemce se synchronizuje správně v Office 365 i v
+místním adresáři.
+
+NESPRÁVNĚ FUNGUJÍCÍ PRAVIDLO PRO PŘEPOSÍLÁNÍ: Zkontrolujte
+pravidla pro přeposílání, která se nechovají podle
+očekávání. Pravidlo pro přeposílání může nakonfigurovat
+správce přes pravidla toku pošty nebo nastavení adresy pro
+přeposílání u poštovní schránky. Nebo ho může nastavit
+příjemce prostřednictvím funkce Pravidla doručené pošty.
+
+NASTAVENÍ TOKU POŠTY ANI ZÁZNAMY MX NEJSOU SPRÁVNÉ. – Tuto
+chybu může způsobovat chybně nakonfigurované nastavení toku
+pošty nebo záznamů MX. V nastavení toku pošty v Office 365 si
+zkontrolujte, že máte správně nastavenou doménu a případné
+konektory toku pošty. Taky se ve spolupráci s doménovým
+registrátorem ujistěte, že jsou správně nakonfigurované záznamy
+MX pro vaši doménu.
+
+Další informace a tipy pro řešení tohoto problému najdete v
+článku o řešení problémů s doručováním e-mailů s kódem
+chyby 550 5.1.1 v Office 365
+[https://go.microsoft.com/fwlink/?LinkId=389363].
+
+		Podrobnosti o původní zprávě
+
+		Datum vytvoření:
+		23.12.2025 16:14:03
+
+		Adresa odesílatele:
+		helpdesk@ppmas.cz
+
+		Adresa příjemce:
+		asistentka-ED1@eurodane.cz
+
+		Předmět:
+		Vánoční přání PPM
+
+Podrobnosti o chybě
+
+		Chyba:
+		_550 5.1.1 <asistentka-ED1@eurodane.cz>: Recipient address rejected:
+User unknown in virtual mailbox table_ 
+
+		Zprávu odmítl(a):
+		mail.cekit.cz
+
+Podrobnosti oznámení
+
+		Odesílatel:
+		_AM7P191MB0728.EURP191.PROD.OUTLOOK.COM_ 
+
+		Směrování zpráv
+
+		SMĚROVÁNÍ
+		ČAS (UTC)
+		OD
+		KOMU
+		SE SERVEREM
+		DOBA PŘENOSU
+
+		1
+		23.12.2025
+16:14:03
+		AM0P191MB0675.EURP191.PROD.OUTLOOK.COM
+		AM0P191MB0675.EURP191.PROD.OUTLOOK.COM
+		mapi
+		*
+
+		2
+		23.12.2025
+16:14:03
+		AM0P191MB0675.EURP191.PROD.OUTLOOK.COM
+		AM7P191MB0728.EURP191.PROD.OUTLOOK.COM
+		Microsoft SMTP Server (version=TLS1_2,
+cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384)
+		*
+
+Hlavičky původní zprávy
+
+ARC-Seal: i=1; a=rsa-sha256; s=arcselector10001; d=microsoft.com; cv=none;
+ b=Wf532PlMdgrlHOP4U4paKDtxXzQBy0Zb6X920U6MylIvohAdnVduQzZupei455svDlJOGKO5qHqO1tVfQODvjDbUwTLnMUfWo7UheqxsdfxtQKVj0LLDuAD8ktGalii/PzA0NRNWzV9xms3sUk1gPx3gW3lu9mfbW0EA/7HxM/taJhl7cWG8KtUXO66FKouWzxnu47Fiqn/5L+Wz/ExAMo4XX0iRKLLgEOJeuliDq2B2cLvAcqVc51iTlL+ZsJ2tc9OS8RTNqFB7n9SVrk91bc4PbPeJqAnzI41uXXQUqs21bM2/75rufmANFSFIZv63CsAKwY7RDnF0EKeUK5lS/w==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=microsoft.com;
+ s=arcselector10001;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-AntiSpam-MessageData-ChunkCount:X-MS-Exchange-AntiSpam-MessageData-0:X-MS-Exchange-AntiSpam-MessageData-1;
+ bh=4f5crUAzAhvtGkqB+SPSWlJjNSD2uQK8RcBVFWCXVdI=;
+ b=DsMWhMNQikFc1HC15Xygow8pGBM/4n0dcX65l0QEUHIbrmVt0GwBqzVDKL7mMWvi9kPKLzKY9GFg0jhXW3yTgurqxSW0utaYsJaJJ1wf9Ilyt0Wm52gjs3x/l3ngi8BMEEkj/x45q46RnFRh3UFxdDAnz+qNPK23Z6FiycgbMEVlKzMW58Ig7XY3wNBGb/y4rnBumvNW7DBJqWoCDKVE8YPTF8L2aWHcx9Z+NmR/W4uibq2FTGdVlxsjuIYZj9fOD6HjCkvoTgeMUq2AKyHDSxy3D4C3ojfNrGTpZVOaMhSjvroSl1fm74/0ZlN6gTSmQkAX807Gr9+J1OauXdmMCg==
+ARC-Authentication-Results: i=1; mx.microsoft.com 1; spf=pass
+ smtp.mailfrom=ppmas.cz; dmarc=pass action=none header.from=ppmas.cz;
+ dkim=pass header.d=ppmas.cz; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=ppmas.cz; s=selector1;
+ h=From:Date:Subject:Message-ID:Content-Type:MIME-Version:X-MS-Exchange-SenderADCheck;
+ bh=4f5crUAzAhvtGkqB+SPSWlJjNSD2uQK8RcBVFWCXVdI=;
+ b=CqK1w2d4yBqKDW1HmtojmFuoNGT+B5v7EIuxwCT/qXiMru3E86zFvUPVvDuboo9+nIblOrM4lAOHjg1oBTHclXKoJa+EEwc61RDmfF1CN76IyJRkuMPJJrPbzL0xAToXHhwfL0ywqABxg8GVsBN3rPK4cuyw7UIOQyYw2IskqBs=
+Received: from AM0P191MB0675.EURP191.PROD.OUTLOOK.COM (2603:10a6:20b:146::17)
+ by AM7P191MB0728.EURP191.PROD.OUTLOOK.COM (2603:10a6:20b:139::11) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9434.11; Tue, 23 Dec
+ 2025 16:14:03 +0000
+Received: from AM0P191MB0675.EURP191.PROD.OUTLOOK.COM
+ ([fe80::f8b:7e00:fccd:575d]) by AM0P191MB0675.EURP191.PROD.OUTLOOK.COM
+ ([fe80::f8b:7e00:fccd:575d%6]) with mapi id 15.20.9434.009; Tue, 23 Dec 2025
+ 16:14:03 +0000
+From: Helpdesk <helpdesk@ppmas.cz>
+To: "pivonka@radekpivonka.cz" <pivonka@radekpivonka.cz>,
+    "asistentka-ED1@eurodane.cz" <asistentka-ED1@eurodane.cz>
+Subject: =?iso-8859-2?B?VuFub+hu7SBw+OFu7SBQUE0=?=
+Thread-Topic: =?iso-8859-2?B?VuFub+hu7SBw+OFu7SBQUE0=?=
+Thread-Index: AQHcdCcn0Vs/EAYQXUyuRUCQvEwq4w==
+Date: Tue, 23 Dec 2025 16:14:03 +0000
+Message-ID: <AM0P191MB0675601098DAC8414FEC51D9BAB5A@AM0P191MB0675.EURP191.PROD.OUTLOOK.COM>
+Accept-Language: cs-CZ, en-US
+Content-Language: en-US
+X-MS-Has-Attach:
+X-MS-TNEF-Correlator:
+authentication-results: dkim=none (message not signed)
+ header.d=none;dmarc=none action=none header.from=ppmas.cz;
+x-ms-publictraffictype: Email
+x-ms-traffictypediagnostic: AM0P191MB0675:EE_|AM7P191MB0728:EE_
+x-ms-office365-filtering-correlation-id: effc44b3-ea48-4544-2e29-08de423e4a70
+x-ms-exchange-senderadcheck: 1
+x-ms-exchange-antispam-relay: 0
+x-microsoft-antispam: BCL:0;ARA:13230040|1800799024|366016|376014|19092799006|38070700021|8096899003;
+x-microsoft-antispam-message-info: =?iso-8859-2?Q?49q7b5NvyZzDpdv46OZ47lFmEs3CpeYp9zoawBe/5h9wt0WpbtfPg5YTKY?=
+ =?iso-8859-2?Q?+PRSiw7bt0d3I1BNhRT0TD8Jey3H2IU6S2pOG4B6TetDW1MlQhS75zGFZu?=
+ =?iso-8859-2?Q?O+4tPBzdMcb/Nej0oV8RlV3iulDfPFmdTcu3zYc+2J+xwxQ/jgMS2ERNcT?=
+ =?iso-8859-2?Q?t0M64EJErtuOseM8bDc5Uh8bW7COfLhPlNtd37EYRzxXFcC/4bdwCM3Uu8?=
+ =?iso-8859-2?Q?9v9Szd4Ujs7WGNSE3ZuzAtSaoRIb694Tme6xShjWdWTlZeoTUMQhkjYBED?=
+ =?iso-8859-2?Q?un5AchTEM7E4rT4w0fV9S7KEBpAV5MQ5aYbV+23E8aF7pvVI/zNsVDkmi0?=
+ =?iso-8859-2?Q?fixfxD950PgihMCMJxg12KP8yVK/1tomqqCfDnUr2KmM9/yw4CVJphlWEG?=
+ =?iso-8859-2?Q?T7ayPPWA95JW32XKfRBi0jIgKqieAhjJUPvtgM7JCfC0DwPUT/ItitA53Q?=
+ =?iso-8859-2?Q?NTsrGgBZ+7Ul6p+26mjMEIw2DS3GbViFgEJ5vuG8u96Mr2leTJNvOBekTz?=
+ =?iso-8859-2?Q?U+Ha7DKawBMBdP1LTPc/JdVbqbgo1PNYpsso1acq8AQl8w0AX/To8aN/Z1?=
+ =?iso-8859-2?Q?rQD6yjsPXtg5IYj3xmIPt3OIdXKeAapS7Q1HkpmsiGZokXdCUoH+OXep8K?=
+ =?iso-8859-2?Q?z9chuZ7aKyndOKZ7DHSZlXFQZtcImHv+RJcsgu0ePuRrkk8MD+gjUwPYbi?=
+ =?iso-8859-2?Q?TeC38HGwez/p7Kh/LYkAGNG0WXRz4rXgTiFK2GcHsKeLaK3znzDKkkSKsd?=
+ =?iso-8859-2?Q?UEMTxO5maaTvkuzScZLuaTLfxCTNfkeMgkX+lSbR0UNdCieNpKQ6hWg8Hi?=
+ =?iso-8859-2?Q?t78pA8OGdyjrZnGNxGGhAhPA2wmdzxx5OceDi3dWvRjyjFLDqqvn5JwQSp?=
+ =?iso-8859-2?Q?24UQ+h2nDFWiz4zpNEnmkc4dkkcunJ+OxPXK+qzp+6VQuceMvMX5QEQ2ST?=
+ =?iso-8859-2?Q?szsa60xkPa6xgkiNKur0+pCvninZEP4Hjy9J3pAPuNDKRcTyMat9G8ou3W?=
+ =?iso-8859-2?Q?3G6HG1E50IA6x+cQbA8ITmvr/WinkQPUksInJoa7Q3HVOwq5MzMEMFOEZ7?=
+ =?iso-8859-2?Q?7VLov5DxahmlZIoUOSyg6I90Qk1e81YBXqihNFe+9r58PAW+cQVRyGLYtG?=
+ =?iso-8859-2?Q?o3/gFksitlm2Oq34uRE713EgKfwFOs+pITvGfUc5vNrEYY//2oaKghC+CX?=
+ =?iso-8859-2?Q?tnWcLo5ka0ajUsg03lSctLEPUmlpKvypCti/ZGjlB9E/Cgqt4WQ4Z/Mr47?=
+ =?iso-8859-2?Q?pofvL6eC6HXO+I+hiPjmpy1zwSSxWq7qfmOQiTv+GNygjJ5i3igbuJIKfx?=
+ =?iso-8859-2?Q?5/pU3mK2LUna3v7r8WMukiZd9q+wzuLoppdO8fuPsTWsuq9Dgc0TCeExsQ?=
+ =?iso-8859-2?Q?Tl2NohrrDHcCgR5VMSgGvn0DV2TLwQdam3BK0YJbyud6oV6LsjtrAkIafi?=
+ =?iso-8859-2?Q?xP8UnMK5pj6az62URb4SIRQvbMSrufWBuvPuEBkJgkVUoUXOdWZaZJzk6l?=
+ =?iso-8859-2?Q?MSsJjVekNd0tt8dbmfRelwVwbpZ+8+cfZmh9ysqJKYV7IoRmwnEQj0m2Vx?=
+ =?iso-8859-2?Q?9hhtIG2t1/swqdEhUpqacHwq/C0U?=
+x-forefront-antispam-report: CIP:255.255.255.255;CTRY:;LANG:cs;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:AM0P191MB0675.EURP191.PROD.OUTLOOK.COM;PTR:;CAT:NONE;SFS:(13230040)(1800799024)(366016)(376014)(19092799006)(38070700021)(8096899003);DIR:OUT;SFP:1102;
+x-ms-exchange-antispam-messagedata-chunkcount: 1
+x-ms-exchange-antispam-messagedata-0: =?iso-8859-2?Q?YLQNPFuZ5s8TuwmkwJ7RYoWpKAjh7p1zb5w8AHgDzIA4K4Nrk0IQqqghc7?=
+ =?iso-8859-2?Q?KdzB3GrDAg9Q8UrMAZqRqce5kbOA/yjPdtAynNlucepodD0FKG7RpCf04Y?=
+ =?iso-8859-2?Q?1DedzT7fT97VRDZr962kEQrUkbzXYc3gakMu240rtQehg0CLE3e64PLmdJ?=
+ =?iso-8859-2?Q?y2FEZ1wzRhCHslKrpS9TlKmrABdN6D0yNrf1sFXxrR0GZ31aepqFMeBmji?=
+ =?iso-8859-2?Q?VXoTGEFrZ8aZR3cwuZbc9rGaa8T+jR1pCjad9DM0iGWPok0lYYlVdD+u8a?=
+ =?iso-8859-2?Q?FLNOO8G3723a0CRHGrP5qtGEabXQ1mSWhUJriHM7gZUcX845zazqxF6Jgs?=
+ =?iso-8859-2?Q?25Bb5QGzmNxBhQW12cou3eGCeICB/BmP9PLpZtupVIFAZ494JUlDaHzSJH?=
+ =?iso-8859-2?Q?cJr612BSOQV4JxuZHuJE17VdizdG+iNj2Qm6vh+fyCUtmltl7r5nrvL/P7?=
+ =?iso-8859-2?Q?vHsSEKyWDc3Y17bsMdR2hnutZPvQn++ik699Jtcqw/YLqb937uDaW5wfUo?=
+ =?iso-8859-2?Q?/3mNS+D9Q8ZEQiSiqo+FW6RCLu3l5y8H07QbSE42yTqZWg+q1KbLiqhXgE?=
+ =?iso-8859-2?Q?ED9Cf6nu6YfTbnKsCNyHziun8+EnEeuJH3X/WWEUQroCgJLKXBRm/hxwOh?=
+ =?iso-8859-2?Q?WqtNqyK74J4fp0aHNUl50M78ckYUNalTiekUWWYU5+++SH4RwpywThiPq3?=
+ =?iso-8859-2?Q?J/dqZsEtCVO+jc2v+wlY5Tdu0u3UUj/DxDA4C2Wxt3p9jp1vBq6WTBwCnl?=
+ =?iso-8859-2?Q?3dvdRqSlFxyka4qKXH09beTCpoPfj8aTMIPzUJ93gBYKxm0K44QYhAv6dh?=
+ =?iso-8859-2?Q?TfQtNygPf2qS00dekR6N573OmTbApZBeXnUaSZ5MhUslYQmpo2L5CaEj/N?=
+ =?iso-8859-2?Q?HMhcz2uE2kCMRMtCEW5bzCWetq0F6nwKcbWKS5Mepp4xftSla3d2/NuJjf?=
+ =?iso-8859-2?Q?jKyPVkCv2Bg2VTNW7+fSdiOs5yU8G8ccQGd+eIy4y2RTS0a+Rgk5ZI9MF3?=
+ =?iso-8859-2?Q?JuQWVbvG1xBek44y5dQUIuY/RrrxiWTAu7pjcB7IvTDBsnVclErGZ4K+w5?=
+ =?iso-8859-2?Q?U1CcCf+A5e4TXwpa8q7CT56WrzXSKMe2puFSWRNVnFiJrkj/j0/HsUBTlm?=
+ =?iso-8859-2?Q?UxnmG5L4RQ2avJ/6hoGwz8Xw6sO/ZUEJcB79Kod2bK0Qv1wLWp8PC5kqB6?=
+ =?iso-8859-2?Q?JuFf9ECZmV3eZdCotVNvoH6AJ/SEBg5Y57+HNqYHSCgzxL+WbTgjgGh6q3?=
+ =?iso-8859-2?Q?3Ftk3jCm+DiOHoRc+FvGsAI1qjFoZ48L+IRGCTaWx3yTVe8La+9O5fF4iN?=
+ =?iso-8859-2?Q?I9hrLFH9DN2BV4CeMGkdyKS3f/fz+P/Ls42Zyyv+Y57AIf7BYQRcmFAuhy?=
+ =?iso-8859-2?Q?OMYWrxPbF1L2ajXn47bvWL3wMCePDmX9cgEVgh+QE0TOWqT8aj7vM7c6A4?=
+ =?iso-8859-2?Q?DbgjahORCBdcKphA/AxDqWGzV5BdJRIl2mD09rWlXJc5DYBbayUcCduthQ?=
+ =?iso-8859-2?Q?rySyG6oDMD2xUNs5BnG5Kds+mGHHWNEfbmLe3N7aJ/GUedW3HCjPKgCGPR?=
+ =?iso-8859-2?Q?X5Hx/dkRMJ71VvYd33By1LiQiM5k53Ycwgt282Tq4pCCAwu7hf0iiTMoU3?=
+ =?iso-8859-2?Q?dI3vCYEiRfxwNNTQDOWsdU1BcWzMcNt70xYPwla7ET8YIWGycMMyTsVvc1?=
+ =?iso-8859-2?Q?U7Qx5VWvXLI/i3auOxQa2u17v3V/B6+MdLQXb0I7Cltze6QMIdB3KIonFD?=
+ =?iso-8859-2?Q?B75e3W6Q9c4L5efxm/Qq5GZHX3qVMu7x4B+A/4PhG8tp6bbwCvl1kVvEga?=
+ =?iso-8859-2?Q?S+edaf5eYA=3D=3D?=
+Content-Type: multipart/alternative;
+    boundary="_000_AM0P191MB0675601098DAC8414FEC51D9BAB5AAM0P191MB0675EURP_"
+MIME-Version: 1.0
+X-OriginatorOrg: ppmas.cz
+X-MS-Exchange-CrossTenant-AuthAs: Internal
+X-MS-Exchange-CrossTenant-AuthSource: AM0P191MB0675.EURP191.PROD.OUTLOOK.COM
+X-MS-Exchange-CrossTenant-Network-Message-Id: effc44b3-ea48-4544-2e29-08de423e4a70
+X-MS-Exchange-CrossTenant-originalarrivaltime: 23 Dec 2025 16:14:03.5900
+ (UTC)
+X-MS-Exchange-CrossTenant-fromentityheader: Hosted
+X-MS-Exchange-CrossTenant-id: 2c7f79cd-a4a1-4f8d-a29e-204affc0d03b
+X-MS-Exchange-CrossTenant-mailboxtype: HOSTED
+X-MS-Exchange-CrossTenant-userprincipalname: WnINx9283cVo+P4RYdb3AAPjdFpR2fHUtNPLnPhe1ys8qa2Bn9GVKFeEh1XMihySXbnBjPkBKQY+25HhgC2Ebg==
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: AM7P191MB0728
+

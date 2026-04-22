@@ -1,0 +1,6 @@
+vytezovanifaktur@ppmas.cz
+?F$Wm-v4YM28n8}
+ClientID: 2f99c4a27b51420bbd22d5b592c430d5
+Secret: p8e-T6x2RvvNoD9hnS5nhQvYkLJMC9y1Q6pk
+OrgID: F5FC1E3966A7F1BB0A495C33@AdobeOrg
+https://developer.adobe.com/

@@ -1,0 +1,5 @@
+{"model":"model_1","requestId":4,"invoiceId":"240100082","invoiceIdScore":0.941,"customerId":"2424198080 5500","customerIdScore":0.438,"vendorId":"ze dne:","vendorIdScore":0.978,"vendorTaxId":"CZ8008100661","vendorTaxIdScore":0.938,"invoiceDate":"2024-11-03T00:00:00Z","invoiceDateScore":0.941,"invoiceTaxDate":"2024-07-20T00:00:00Z","invoiceTaxDateScore":0.986,"invoiceText":"Dovolujeme si Vás upozornit, že v případě nedodržení data splatnosti uvedeného na faktuře Vám budeme účtovat úrok z prodlení v dohodnuté, resp. zákonné výši a smluvní pokutu (byla-li sjednána).","invoiceTextScore":0.95,"dueDate":"2024-11-17T00:00:00Z","dueDateScore":0.944,"bankAccount":"+420727947552","bankAccountScore":0.989,"variableSymbol":"240100082","variableSymbolScore":0.986,"totalAmount":"17 061,00","totalAmountScore":0.894}N;
+ DueDate:2024-11-17T00:00:00Z
+a:3:{s:6:"prefix";s:0:"";s:6:"number";s:0:"";s:4:"code";s:0:"";}
+SQL Result:
+ Modification file not found: /var/www2/portal/podatelnasvj/powerautomate/modifications/.php

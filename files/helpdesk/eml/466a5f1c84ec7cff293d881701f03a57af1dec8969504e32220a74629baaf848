@@ -1,0 +1,296 @@
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"><meta name="viewport" content="initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, width=device-width"><meta name="robots" content="noindex, nofollow"><style>
+<!--
+@font-face
+	{font-family:SegoeUI;
+	font-style:normal;
+	font-weight:400}
+@font-face
+	{font-family:Roboto;
+	font-style:normal;
+	font-weight:100}
+@font-face
+	{font-family:Roboto;
+	font-style:normal;
+	font-weight:100}
+@font-face
+	{font-family:Roboto;
+	font-style:normal;
+	font-weight:300}
+@font-face
+	{font-family:Roboto;
+	font-style:normal;
+	font-weight:300}
+@font-face
+	{font-family:Roboto;
+	font-style:normal;
+	font-weight:400}
+@font-face
+	{font-family:Roboto;
+	font-style:normal;
+	font-weight:400}
+@font-face
+	{font-family:Roboto;
+	font-style:normal;
+	font-weight:500}
+@font-face
+	{font-family:Roboto;
+	font-style:normal;
+	font-weight:500}
+@font-face
+	{font-family:Roboto;
+	font-style:normal;
+	font-weight:700}
+@font-face
+	{font-family:Roboto;
+	font-style:normal;
+	font-weight:700}
+@font-face
+	{font-family:Roboto;
+	font-style:normal;
+	font-weight:900}
+@font-face
+	{font-family:Roboto;
+	font-style:normal;
+	font-weight:900}
+@font-face
+	{font-family:'UltimaProBold';
+	font-style:normal;
+	font-weight:700}
+-->
+</style><style type="text/css">
+<!--
+.ExternalClass
+	{width:100%}
+.ExternalClass, .ExternalClass p, .ExternalClass span, .ExternalClass font, .ExternalClass td, .ExternalClass div
+	{line-height:100%}
+body
+	{margin:0;
+	padding:0}
+table td
+	{border-collapse:collapse}
+p
+	{margin:0;
+	padding:0}
+a, a:link
+	{color:#064740;
+	text-decoration:underline}
+a:visited
+	{color:#064740;
+	text-decoration:underline;
+	text-decoration:underline!important}
+a:focus
+	{color:#9ffa9d!important;
+	text-decoration:underline!important}
+a:hover
+	{color:#9ffa9d!important;
+	text-decoration:underline!important}
+body, #body_style
+	{background:#FFFFFF;
+	color:#000000;
+	font-family:'Bricolage Grotesque',Arial,sans-serif;
+	font-size:15px;
+	line-height:100%}
+span.yshortcuts
+	{color:#000000;
+	background-color:none;
+	border:none}
+.fl-face.fl-back
+	{width:0;
+	height:0;
+	font-size:0;
+	line-height:0;
+	display:none}
+@media only screen and (max-width: 600px) {
+.responsive
+	{width:100%!important;
+	max-width:100%!important;
+	height:auto!important}
+.column2
+	{column-count:2;
+	font-size:14px!important;
+	line-height:30px!important}
+.tl-xs
+	{text-align:left!important}
+.tc-xs
+	{text-align:center!important}
+.tr-xs
+	{text-align:right!important}
+.tlt-xs
+	{margin:auto!important;
+	float:left!important}
+.tct-xs
+	{margin:0 auto!important;
+	float:none!important}
+.trt-xs
+	{margin:auto!important;
+	float:right!important}
+.b-xs
+	{display:block!important}
+.h-xs
+	{display:none!important;
+	visibility:hidden!important}
+.v-xs
+	{display:block!important;
+	visibility:visible!important;
+	font-size:inherit!important;
+	line-height:inherit!important}
+.vi-xs
+	{width:inherit!important;
+	height:auto!important;
+	overflow:visible!important;
+	max-height:100%!important}
+.f-xs
+	{width:100%!important;
+	max-width:none!important;
+	box-sizing:border-box!important}
+.vt-xs
+	{display:table!important;
+	visibility:visible!important;
+	overflow:inherit!important}
+.p0-xs
+	{padding:0!important}
+.pv0-xs
+	{padding-left:0!important;
+	padding-right:0!important}
+.ph0-xs
+	{padding-top:0!important;
+	padding-bottom:0!important}
+.h0-xs
+	{height:auto!important}
+
+	}
+@media only screen and (max-width: 480px) {
+.fs10-xxs
+	{font-size:10px!important}
+
+	}
+-->
+</style><style type="text/css">
+<!--
+@media only screen and (max-width:600px) {
+.setLogoWidth
+	{width:110px!important}
+.responsive
+	{max-width:100%!important}
+.product-title-4col
+	{font-size:14px!important;
+	line-height:24px!important;
+	height:78px!important}
+.product-title-3col
+	{font-size:14px!important;
+	line-height:24px!important}
+.product-title-2col
+	{font-size:14px!important;
+	line-height:24px!important}
+.product-title-1col
+	{font-size:26px!important;
+	line-height:34px!important}
+.product-button-4col
+	{font-size:16px!important;
+	line-height:44px!important;
+	width:120px!important;
+	height:44px!important}
+.product-button-3col
+	{font-size:16px!important;
+	line-height:44px!important;
+	width:150px!important;
+	height:44px!important}
+.product-button-2col
+	{font-size:16px!important;
+	line-height:44px!important;
+	width:150px!important;
+	height:44px!important}
+.product-button-1col
+	{font-size:16px!important;
+	line-height:44px!important;
+	width:150px!important;
+	height:44px!important}
+.product-elabel
+	{text-align:center!important}
+.product-price
+	{text-align:center!important}
+.header_text
+	{font-size:20px!important;
+	line-height:28px!important}
+.setWidthAuto
+	{width:auto!important}
+.m-navItem td
+	{padding:10px 10px 10px 10px!important}
+.m-navItem td a
+	{font-size:13px!important;
+	line-height:17px!important}
+.m-Name
+	{font-size:16px!important;
+	line-height:28px!important}
+.m-Name span
+	{font-size:26px!important;
+	line-height:30px!important}
+.mainLogo
+	{width:130px!important}
+.changeFontsText
+	{font-size:13px!important;
+	line-height:16px!important}
+.disablePadding
+	{padding:0px 0px 0px 0px!important}
+.m-changePadding
+	{padding:0px 10px 0px 10px!important}
+.changeNamePaddding
+	{padding:5px 0px 5px 0px!important}
+.disableBorder
+	{border-left:0px!important}
+.mobile-break
+	{width:100%;
+	display:table}
+.mobile-tbody
+	{display:block!important}
+.mobile-disable
+	{display:none!important}
+.pt10-xs
+	{padding-top:10px!important}
+.pb10-xs
+	{padding-bottom:10px!important}
+.pl20-xs
+	{padding-left:20px!important}
+.pb-10
+	{padding-bottom:10px!important}
+.m-disableHeight
+	{height:auto!important;
+	max-height:none!important}
+.m-100
+	{width:100%!important}
+.m-220
+	{width:220px!important;
+	min-width:220px!important}
+.m-f15
+	{font-size:15px!important;
+	line-height:17px!important}
+.m-f13
+	{font-size:13px!important;
+	line-height:16px!important}
+.m-f12
+	{font-size:12px!important;
+	line-height:14px!important}
+.m-p5
+	{padding:5px 5px 5px 5px!important}
+.m-pr5
+	{padding-right:5px!important}
+.m-discountPadding
+	{padding:2px 8px 2px 5px!important}
+.m-185
+	{width:100%!important;
+	min-width:185px!important}
+.m-h58
+	{height:58px!important}
+.width100
+	{width:100%!important;
+	max-width:100%!important}
+.logo_mobile
+	{width:130px!important;
+	max-width:130px!important}
+.logo_padding
+	{padding:15px 0px 10px 0px!important}
+
+	}
+-->
+</style></head><body class="ff" alink="#064740" link="#064740" bgcolor="#FFFFFF" style="background:#FFFFFF; color:#000000; font-family:'Bricolage Grotesque',Arial,sans-serif; font-size:15px"><div style="display:none; max-height:0px; overflow:hidden">Ať jsou svátky plné odpočinku, radosti a pevného zdraví pro vás i vaše blízké.</div><div style="display:none; max-height:0px; overflow:hidden">&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌</div><div style="font-size:0; line-height:0"><img src="https://t.targito.pilulka.cz/o?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411" width="1" height="1" alt=" "><img src="https://t.targito.pilulka.cz/oh?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411" width="2" height="2" alt="" style="opacity:0!important; left:-9999px; top:-9999px"></div><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td style="background:#FFFFFF"><table cellpadding="0" cellspacing="0" border="0" width="100%" class="f-xs" style="clear:both; max-width:100%; margin:0 auto"><tbody><tr><td width="100%" align="center" style=""><table cellpadding="0" cellspacing="0" border="0" bgcolor="#f5f5f5" width="100%" align="center" style="background-color:#f5f5f5"><tbody><tr><td align="center" width="100%"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center" style="max-width:600px; margin:0 auto"><tbody><tr><td width="100%" align="center"><table cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" width="100%" align="center" style="background-color:#ffffff"><tbody><tr><td align="center" width="100%"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center"><tbody><tr><td width="100%" align="center"><table cellpadding="0" cellspacing="0" border="0" width="100%" class="f-xs" style="clear:both; max-width:100%; margin:0 auto"><tbody><tr><td width="100%" style="padding:10px 0px 10px 0px; line-height:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center" style=""><tbody><tr><td width="100%" class="ff" align="center" style="font-family:SegoeUI,Arial,sans-serif; font-size:16px; color:#333333; line-height:24px"><div style="font-size:12px; line-height:20px; color:#95a6b4">Nezobrazil se vám e-mail správně? <a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=unt_1&amp;u=https%3A%2F%2Fapi.targito.com%2Fpublic%2Fctv%2F6e148a5a-958f-4f5c-932e-919d67878076%2Fc6bc2adc-0844-4a8f-b783-fce294205fc7%2F1766570411%2Fd4c99a12-63e1-4e8f-9788-0b25204e91c8" style="color:#064740; text-decoration:underline">Klikněte zde</a>.</div></td></tr></tbody></table></td></tr></tbody></table><table cellpadding="0" cellspacing="0" border="0" bgcolor="#064740" width="100%" align="center" style="background-color:#064740; background-image:url('https://i.targito.com/im/6e14?options=600x0&amp;imageUrl=https%3A%2F%2Fcdn.targito.com%2F6e148a5a-958f-4f5c-932e-919d67878076%2Fmedia%2Fbg_green.png'); background-repeat:no-repeat; background-position:right top"><tbody><tr><td align="center" width="100%" style="padding:0px 0px 0px 0px"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center"><tbody><tr><td width="100%" align="center"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="left" style=""><tbody><tr><td width="281" class="ff pl20-xs" align="left" style="padding:0px 0px 0px 50px; font-family:'Bricolage Grotesque',Arial,sans-serif; font-size:19px; color:#333333; line-height:22px"><div class="header_text" style="font-size:32px; line-height:38px; font-weight:400; color:#FFFFFF; word-break:break-all">pro vás,<br><span style="color:#FCCCE6">Ivo</span> </div></td><td width="319" align="right" style="font-size:0px; line-height:0px; padding:0px 0px 0px 0px"><a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=asd_1&amp;u=https%3A%2F%2Fwww.pilulka.cz%2F%3Futm_source%3Dnewsletter%26utm_campaign%3Dcz_vesele_vanoce_24_12_2025%26utm_content%3Dasd-1%26utm_medium%3Demail%26utm_term%3D" title="Pilulka.cz - lékárna pro lepší život" target="_blank" style="display:block"><img src="https://i.targito.com/im/6e14?options=638x0&amp;imageUrl=https%3A%2F%2Fcdn.targito.com%2F6e148a5a-958f-4f5c-932e-919d67878076%2Fmedia%2Fdots_logo.png" width="319" alt="Pilulka.cz - lékárna pro lepší život" border="0" style="max-width:100%; width:319px; height:auto"> </a></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table><table cellpadding="0" cellspacing="0" border="0" bgcolor="#e9f8eb" width="100%" align="center" style="background-color:#e9f8eb"><tbody><tr><td align="center" width="100%" style="padding:10px 10px 10px 10px"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center"><tbody><tr><td width="100%" align="center"><table cellpadding="0" cellspacing="0" border="0" align="center" width="auto"><tbody><tr class="tr"><td width="36" class="tc" align="center" valign="middle" style="vertical-align:middle; padding:0px 0px 0px 0px; max-width:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="left" style="font-size:0px; line-height:0px"><a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=asd_1&amp;u=https%3A%2F%2Fwww.pilulka.cz%2Fakce-a-slevy-doprava-zdarma%3Futm_source%3Dnewsletter%26utm_campaign%3Dcz_vesele_vanoce_24_12_2025%26utm_content%3Dasd-1%26utm_medium%3Demail%26utm_term%3D" title="Doprava zdarma - sleva až 41% | Pilulka.cz" target="_blank" style="display:block"><img src="https://i.targito.com/im/6e14?options=60x0&amp;imageUrl=https%3A%2F%2Fcdn.targito.com%2F6e148a5a-958f-4f5c-932e-919d67878076%2Fmedia%2Fcar.png" width="26" alt="Doprava zdarma - sleva až 41% | Pilulka.cz" border="0" style="max-width:100%; width:26px; height:auto"> </a></td></tr></tbody></table></td><td width="auto" class="tc" align="center" valign="middle" style="vertical-align:middle; padding:0px 0px 0px 0px; max-width:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="left" style=""><tbody><tr><td width="100%" class="ff" align="left" style="font-family:'Bricolage Grotesque',Arial,sans-serif; font-size:16px; color:#064740; line-height:18px"><a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=asd_2&amp;u=https%3A%2F%2Fwww.pilulka.cz%2Fakce-a-slevy-doprava-zdarma%3Futm_source%3Dnewsletter%26utm_campaign%3Dcz_vesele_vanoce_24_12_2025%26utm_content%3Dasd-2%26utm_medium%3Demail%26utm_term%3D" target="_blank" style="font-size:16px; line-height:18px; color:#064740; font-weight:400; text-decoration:none">Doprava zdarma při nákupu nad <span style="font-weight:600">1499 Kč</span> </a></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" style="padding:30px 15px 10px 15px; line-height:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center" style=""><tbody><tr><td width="100%" class="ff" align="center" style="font-family:'Bricolage Grotesque',Arial,sans-serif; font-size:19px; color:#333333; line-height:22px"><div class="ff h2" style="text-align:center; font-family:'Bricolage Grotesque',Arial,sans-serif; color:#064740; font-size:38px; line-height:40px; margin:0px 0px 0px 0px; font-weight:500">Veselé Vánoce<br>přeje Pilulka 💚</div></td></tr></tbody></table></td></tr></tbody></table><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" style="padding:20px 15px 10px 15px; line-height:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="left" style=""><tbody><tr><td width="100%" class="ff" align="left" style="font-family:'Bricolage Grotesque',Arial,sans-serif; font-size:19px; color:#333333; line-height:22px"><div>Ivo, přejeme vám kouzelné Vánoce plné klidu, radosti a pohody v kruhu vašich blízkých. Ať vám sváteční dny přinesou dostatek odpočinku, úsměvů a hlavně pevné zdraví – to je ten nejcennější dárek.<br><br>Děkujeme vám za vaši důvěru a přízeň v uplynulém roce. I nadále tu pro vás budeme s péčí, na kterou se můžete spolehnout – každý den.<br><br>Do nového roku vám přejeme hodně zdraví, štěstí a splněných přání. ✨<br><br>Vaše Pilulka&nbsp;💚</div></td></tr></tbody></table></td></tr></tbody></table><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="center" style="padding:10px 0px 40px 0px"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="center" style="font-size:0px; line-height:0px"><a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=image_1&amp;u=https%3A%2F%2Fwww.pilulka.cz%2F%3Futm_source%3Dnewsletter%26utm_campaign%3Dcz_vesele_vanoce_24_12_2025%26utm_content%3Dimage-1%26utm_medium%3Demail" title="" target="_blank" style="display:block"><img src="https://i.targito.com/im/6e14?options=203x0&amp;imageUrl=https%3A%2F%2Fcdn.targito.com%2F6e148a5a-958f-4f5c-932e-919d67878076%2Fmedia%2F501803PIL_25_NovaPilulka_Vanoce_R1-ezgif.com-video-to-gif-converter.gif" width="203" alt="" border="0" style="max-width:100%; width:203px; height:auto"> </a></td></tr></tbody></table></td></tr></tbody></table><table cellpadding="0" cellspacing="0" border="0" bgcolor="#e9f8eb" width="100%" align="center" style="background-color:#e9f8eb; background-image:url('https://cdn.targito.com/%5Bcurrent-company%3Aaccount_id%5D/media/footer_bg.png'); background-repeat:no-repeat; background-position:center top"><tbody><tr><td align="center" width="100%" style="padding:20px 10px 20px 10px"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center"><tbody><tr><td width="100%" align="center"><table width="100%" align="center" cellpadding="0" cellspacing="0" border="0"><tbody><tr><td valign="top" width="auto"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center"><tbody><tr><td align="center" style="padding:0px 5px 0px 0px"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="right" style="padding:10px 0px 10px 0px; line-height:100%"><a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=asd_2&amp;u=https%3A%2F%2Fwww.pilulka.cz%2Fkontakt%3Futm_source%3Dnewsletter%26utm_campaign%3Dcz_vesele_vanoce_24_12_2025%26utm_content%3Dasd-2%26utm_medium%3Demail%26utm_term%3D" class="tbtn width100" target="_blank" style="background-color:#064740; border-radius:100px; color:#ffffff; display:inline-block; font-family:SegoeUI,sans-serif,UltimaProBold; font-size:16px; font-weight:500; line-height:38px; text-align:center; text-decoration:none; width:269px">Nejčastější dotazy</a> </td></tr></tbody></table></td></tr></tbody></table></td><td valign="top" width="auto"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center"><tbody><tr><td align="center" style="padding:0px 0px 0px 5px"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="left" style="padding:10px 0px 10px 0px; line-height:100%"><a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=asd_4&amp;u=https%3A%2F%2Fwww.pilulka.cz%2Fkontakt%3Futm_source%3Dnewsletter%26utm_campaign%3Dcz_vesele_vanoce_24_12_2025%26utm_content%3Dasd-4%26utm_medium%3Demail%26utm_term%3D" class="tbtn width100" target="_blank" style="background-color:#064740; border-radius:100px; color:#ffffff; display:inline-block; font-family:SegoeUI,sans-serif,UltimaProBold; font-size:16px; font-weight:500; line-height:38px; text-align:center; text-decoration:none; width:269px">Online chat</a> </td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center" bgcolor="#064740" style="background-color:#064740"><tbody><tr><td align="center" width="100%" style="padding:30px 0px 10px 0px"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center"><tbody><tr><td width="100%"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" style="padding:10px 0px 0px 0px; line-height:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center" style=""><tbody><tr><td width="100%" class="ff" align="center" style="font-family:SegoeUI,Arial,sans-serif; font-size:16px; color:#E9F8EB; line-height:24px; font-weight:400"><div style="font-size:16px; color:#E9F8EB; font-weight:400">Sledujte nás a nepropásněte žádnou novinku</div></td></tr></tbody></table></td></tr></tbody></table><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="center" style="padding:10px 20px 10px 20px; line-height:100%; font-size:0"><div class="responsive" style="width:100%; display:inline-block; vertical-align:top; max-width:100px"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center"><tbody><tr><td align="center" class="pv0-xs" style="padding:0px 0px 0px 0px"></td></tr></tbody></table></div><div class="responsive" style="width:100%; display:inline-block; vertical-align:top; max-width:320px"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center"><tbody><tr><td align="center" class="pv0-xs" style="padding:0px 0px 0px 0px"><table cellpadding="0" cellspacing="0" border="0" align="center" width="auto"><tbody><tr class="tr"><td class="tc" align="center" valign="middle" style="vertical-align:middle; padding:0px 0px 0px 0px; max-width:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="center" style="padding:5px 5px 5px 5px"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="center" style="font-size:0px; line-height:0px"><a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=FACEBOOK&amp;u=https%3A%2F%2Fwww.facebook.com%2FPilulka.cz%2F%3Futm_source%3Dnewsletter%26utm_campaign%3Dcz_vesele_vanoce_24_12_2025%26utm_content%3DFACEBOOK%26utm_medium%3Demail" target="_blank" style="display:block"><img src="https://i.targito.com/im/6e14?options=50x0&amp;imageUrl=https%3A%2F%2Fcdn.targito.com%2F6e148a5a-958f-4f5c-932e-919d67878076%2Fmedia%2Ffb_icon_0.png" height="25" width="auto" alt="" border="0" style="max-width:100%; max-height:25px; max-width:35px"> </a></td></tr></tbody></table></td></tr></tbody></table></td><td class="tc" align="center" valign="middle" style="vertical-align:middle; padding:0px 0px 0px 0px; max-width:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="center" style="padding:5px 5px 5px 5px"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="center" style="font-size:0px; line-height:0px"><a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=INSTAGRAM&amp;u=https%3A%2F%2Fwww.instagram.com%2Fpilulkacz%2F%3Futm_source%3Dnewsletter%26utm_campaign%3Dcz_vesele_vanoce_24_12_2025%26utm_content%3DINSTAGRAM%26utm_medium%3Demail" target="_blank" style="display:block"><img src="https://i.targito.com/im/6e14?options=50x0&amp;imageUrl=https%3A%2F%2Fcdn.targito.com%2F6e148a5a-958f-4f5c-932e-919d67878076%2Fmedia%2Fig_icon_0.png" height="25" width="auto" alt="Instagram" border="0" style="max-width:100%; max-height:25px; max-width:35px"> </a></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></div><div class="responsive" style="width:100%; display:inline-block; vertical-align:top; max-width:100px"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center"><tbody><tr><td align="center" class="pv0-xs" style="padding:0px 0px 0px 0px"></td></tr></tbody></table></div></td></tr></tbody></table><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="center" style="padding:0px 20px 0px 20px; line-height:100%; font-size:0"><table cellpadding="0" cellspacing="0" border="0" align="center" width="100%"><tbody><tr class="tr"><td width="auto" class="tc" align="center" valign="top" style="vertical-align:top; padding:20px 0px 20px 0px; max-width:100%"></td><td width="230" class="tc" align="center" valign="top" style="vertical-align:top; padding:20px 0px 20px 0px; max-width:100%"><table cellpadding="0" cellspacing="0" border="0" align="center" width="100%"><tbody><tr class="tr"><td width="auto" class="tc" align="center" valign="middle" style="vertical-align:middle; padding:0px 0px 0px 0px; max-width:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="center" style="font-size:0px; line-height:0px"><a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=unt_2&amp;u=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcz.pilulka.shop%26hl%3Dcs%26gl%3DUS" target="_blank" style="display:block"><img src="https://i.targito.com/im/6e14?options=228x0&amp;imageUrl=https%3A%2F%2Fcdn.targito.com%2F6e148a5a-958f-4f5c-932e-919d67878076%2Fmedia%2Fgoogle_play.png" width="114" alt="Pilulka - Apps on Google Play" border="0" style="max-width:100%; width:114px; height:auto"> </a></td></tr></tbody></table></td><td width="auto" class="tc" align="center" valign="middle" style="vertical-align:middle; padding:0px 0px 0px 0px; max-width:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="center" style="font-size:0px; line-height:0px"><a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=unt_3&amp;u=https%3A%2F%2Fapps.apple.com%2Fus%2Fapp%2Fpilulka-cz%2Fid1287999800%3Fl%3Dcs" target="_blank" style="display:block"><img src="https://i.targito.com/im/6e14?options=202x0&amp;imageUrl=https%3A%2F%2Fcdn.targito.com%2F6e148a5a-958f-4f5c-932e-919d67878076%2Fmedia%2Fapp_store.png" width="101" alt="‎Pilulka v&nbsp;App Storu" border="0" style="max-width:100%; width:101px; height:auto"> </a></td></tr></tbody></table></td></tr></tbody></table></td><td width="auto" class="tc" align="center" valign="top" style="vertical-align:top; padding:20px 0px 20px 0px; max-width:100%"></td></tr></tbody></table></td></tr></tbody></table><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center"><tbody><tr><td align="center" width="100%" style="padding:20px 20px 20px 20px"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center" bgcolor="#146154" style="background:#146154; border-radius:15px"><tbody><tr><td width="100%" align="center" style="padding:15px 10px 15px 10px"><table cellpadding="0" cellspacing="0" border="0" align="center" width="auto"><tbody><tr class="tr"><td width="auto" class="tc" align="center" valign="middle" style="vertical-align:middle; padding:0px 0px 0px 0px; max-width:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="left" style=""><tbody><tr><td width="100%" class="ff" align="left" style="padding:0px 10px 0px 0px; font-family:'Bricolage Grotesque',Arial,sans-serif; font-size:20px; color:#ffffff; line-height:26px"><div style="font-size:16px; line-height:18px; font-weight:600; color:#ffffff">Hodnocení: 4.8</div></td></tr></tbody></table></td><td width="auto" class="tc" align="center" valign="middle" style="vertical-align:middle; padding:0px 0px 0px 0px; max-width:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="center" style="font-size:0px; line-height:0px"><img src="https://i.targito.com/im/6e14?options=208x0&amp;imageUrl=https%3A%2F%2Fcdn.targito.com%2F6e148a5a-958f-4f5c-932e-919d67878076%2Fmedia%2Frating_0.png" width="104" alt="" border="0" style="max-width:100%; width:104px; height:auto"> </td></tr></tbody></table></td></tr></tbody></table><table cellpadding="0" cellspacing="0" border="0" width="auto" align="center"><tbody><tr><td align="center" width="100%" style="padding:5px 15px 0px 15px"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center"><tbody><tr><td width="100%" align="center"><table cellpadding="0" cellspacing="0" border="0" align="center" width="auto"><tbody><tr class="tr"><td width="27" class="tc" align="center" valign="middle" style="vertical-align:middle; padding:0px 0px 0px 0px; max-width:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" align="left" style="font-size:0px; line-height:0px"><img src="https://i.targito.com/im/6e14?options=40x0&amp;imageUrl=https%3A%2F%2Fcdn.targito.com%2F6e148a5a-958f-4f5c-932e-919d67878076%2Fmedia%2Fhand_up.png" width="20" alt="" border="0" style="max-width:100%; width:20px; height:auto"> </td></tr></tbody></table></td><td width="auto" class="tc" align="center" valign="middle" style="vertical-align:middle; padding:0px 0px 0px 0px; max-width:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="left" style=""><tbody><tr><td width="100%" class="ff" align="left" style="font-family:'Bricolage Grotesque',Arial,sans-serif; font-size:20px; color:#ffffff; line-height:26px"><a href="#" style="font-size:14px; line-height:16px; font-weight:700; color:#ffffff; text-decoration:none">96 % doporučuje nákup na Pilulka.cz</a> </td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table><table cellpadding="0" cellspacing="0" border="0" width="100%"><tbody><tr><td width="100%" style="padding:20px 10px 20px 10px; line-height:100%"><table cellpadding="0" cellspacing="0" border="0" width="100%" align="center" style=""><tbody><tr><td width="100%" class="ff" align="center" style="font-family:SegoeUI,Arial,sans-serif; font-size:14px; color:#ffffff; line-height:20px"><div style="font-size:14px; line-height:20px; color:#ffffff">© 2013 - 2025 <a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=unt_4&amp;u=https%3A%2F%2Fwww.pilulka.cz" style="color:#ffffff; text-decoration:none">Pilulka.cz</a>. Uvedené ceny jsou včetně DPH. Změna cen vyhrazena. Tento email jste obdrželi v souladu s ust. § 7 odst. 4 zákona č; 480/2004 Sb; o některých službách informační společnosti, nebo protože jste se přihlásili k odběru novinek na&nbsp;<a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=FOOTER_LINK&amp;u=https%3A%2F%2Fwww.pilulka.cz%3Futm_source%3Dnewsletter%26utm_campaign%3Dcz_vesele_vanoce_24_12_2025%26utm_content%3DFOOTER-LINK%26utm_medium%3Demail" style="color:#ffffff; text-decoration:underline">www.pilulka.cz</a>.<br>Tento e-mail je obchodním sdělením společnosti Pilulka Lékárny, a.s., se sídlem Českomoravská 2408/1a, Praha 9 - Libeň, 190 00, IČ: <a href="#" style="color:#ffffff; text-decoration:none">3615278</a>, zapsané v obchodním rejstříku vedeném u Městského soudu v Praze, oddílu B, vložce 20249.<br>Zasílání obchodních sdělení na e-mail můžete odmítnout&nbsp;<a href="https://t.targito.pilulka.cz/c?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411&amp;l=optout_1&amp;u=https%3A%2F%2Fwww.pilulka.cz%2Fmailing%2FeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJVc2VySWQiOm51bGwsImVtYWlsIjoiamVsaW5la0BwcG1hcy5jeiJ9.oYOU9vic1sBYvxXOcY8Onqw27fJV2mmoEqj_MKLphYM%3Futm_source%3Dnewsletter%26utm_campaign%3Dcz_vesele_vanoce_24_12_2025%26utm_content%3Doptout-1%26utm_medium%3Demail" style="color:#ffffff; text-decoration:underline">zde</a>. </div></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table><div style="font-size:0; line-height:0"><img src="https://t.targito.pilulka.cz/oe?a=6e148a5a-958f-4f5c-932e-919d67878076&amp;o=pilulka_cz&amp;m=c6bc2adc-0844-4a8f-b783-fce294205fc7&amp;c=d4c99a12-63e1-4e8f-9788-0b25204e91c8&amp;d=1766570411" width="1" height="1" alt=" "></div></body></html>

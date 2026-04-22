@@ -1,0 +1,235 @@
+2025-12-25 10:27:36	 Emails found: 50
+2025-12-25 10:27:36	 Processing email from: m.prikrylova@smtp.dashofer.cz
+2025-12-25 10:27:36	   Subject: Vánoční nadílka: 20 % sleva na všechny semináře
+2025-12-25 10:27:36	   Delivered: 2025-12-25 08:36:12
+2025-12-25 10:27:37	  SaveEmail Result: b:1;
+2025-12-25 10:27:39	 Processing email from: sovalubomir1970@gmail.com
+2025-12-25 10:27:39	   Subject: 
+2025-12-25 10:27:39	   Delivered: 2025-12-24 22:32:48
+2025-12-25 10:27:40	  SaveEmail Result: b:1;
+2025-12-25 10:27:41	 Processing email from: postmaster@seznam.cz
+2025-12-25 10:27:41	   Subject: Nedoručitelná: Vánoční přání PPM
+2025-12-25 10:27:41	   Delivered: 2025-12-24 16:51:49
+2025-12-25 10:27:42	  SaveEmail Result: b:1;
+2025-12-25 10:27:44	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-25 10:27:44	   Subject: Nedoručitelná: Vánoční přání PPM
+2025-12-25 10:27:44	   Delivered: 2025-12-24 16:39:15
+2025-12-25 10:27:45	   Number of Attachments: 1
+2025-12-25 10:27:45	  SaveEmail Result: b:1;
+2025-12-25 10:27:46	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - Vánoční přání PPM
+2025-12-25 10:27:46	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-25 10:27:46	   Subject: Nedoručitelná: Vánoční přání PPM
+2025-12-25 10:27:46	   Delivered: 2025-12-24 15:58:05
+2025-12-25 10:27:47	   Number of Attachments: 1
+2025-12-25 10:27:47	  SaveEmail Result: b:1;
+2025-12-25 10:27:48	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - Vánoční přání PPM
+2025-12-25 10:27:48	 Processing email from: robert_svatek@kb.cz
+2025-12-25 10:27:48	   Subject: Automatická odpověď: Hálův statek 1583 - oprava garážových vrat
+2025-12-25 10:27:48	   Delivered: 2025-12-24 14:58:16
+2025-12-25 10:27:49	  SaveEmail Result: b:1;
+2025-12-25 10:27:50	 Processing email from: ak.krejci@gmail.com
+2025-12-25 10:27:50	   Subject: Nepřítomen/Out of the office Re: Hálův statek 1583 - oprava garážových vrat
+2025-12-25 10:27:50	   Delivered: 2025-12-24 14:56:14
+2025-12-25 10:27:52	  SaveEmail Result: b:1;
+2025-12-25 10:27:53	 Processing email from: helpdesk@ppmas.cz
+2025-12-25 10:27:53	   Subject: Hálův statek 1583 - oprava garážových vrat
+2025-12-25 10:27:53	   Delivered: 2025-12-24 14:56:05
+2025-12-25 10:27:54	  SaveEmail Result: b:1;
+2025-12-25 10:27:55	 Processing email from: MAILER-DAEMON@zimbra.domsys.eu
+2025-12-25 10:27:55	   Subject: Nedoručitelná: evidenční list
+2025-12-25 10:27:55	   Delivered: 2025-12-24 13:32:29
+2025-12-25 10:27:56	  SaveEmail Result: b:1;
+2025-12-25 10:27:58	 Processing email from: MAILER-DAEMON@zimbra.domsys.eu
+2025-12-25 10:27:58	   Subject: Nedoručitelná: evidenční list
+2025-12-25 10:27:58	   Delivered: 2025-12-24 13:32:03
+2025-12-25 10:27:59	  SaveEmail Result: b:1;
+2025-12-25 10:28:00	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-25 10:28:00	   Subject: Nedoručitelná: V remízku 936,937 - Pozvánka na shromáždění dne 27.1.2026
+2025-12-25 10:28:00	   Delivered: 2025-12-24 12:41:01
+2025-12-25 10:28:01	   Number of Attachments: 1
+2025-12-25 10:28:01	  SaveEmail Result: b:1;
+2025-12-25 10:28:02	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - V remízku 936,937 - Pozvánka na shromáždění dne 27.1.2026
+2025-12-25 10:28:02	 Processing email from: jurin@infonia.cz
+2025-12-25 10:28:02	   Subject: Okna byt 3.13
+2025-12-25 10:28:02	   Delivered: 2025-12-24 12:37:27
+2025-12-25 10:28:03	  SaveEmail Result: b:1;
+2025-12-25 10:28:04	 Processing email from: danatison@gmail.com
+2025-12-25 10:28:04	   Subject: Nefunkčný výťah Na Maninách 1092/20
+2025-12-25 10:28:04	   Delivered: 2025-12-24 10:33:24
+2025-12-25 10:28:05	  SaveEmail Result: b:1;
+2025-12-25 10:28:06	 Processing email from: info@lusso.cz
+2025-12-25 10:28:06	   Subject: Kolečkářová, Kolečkář odečet vody
+2025-12-25 10:28:06	   Delivered: 2025-12-24 10:26:40
+2025-12-25 10:28:08	   Number of Attachments: 6
+2025-12-25 10:28:08	  SaveEmail Result: b:1;
+2025-12-25 10:28:09	 Processing email from: info@newsletter.pilulka.cz
+2025-12-25 10:28:09	   Subject: Krásné Vánoce plné pohody a zdraví přeje Pilulka 🎄
+2025-12-25 10:28:09	   Delivered: 2025-12-24 10:24:06
+2025-12-25 10:28:10	  SaveEmail Result: b:1;
+2025-12-25 10:28:12	 Processing email from: lubovasilisin@gmail.com
+2025-12-25 10:28:12	   Subject: Jankovcova 1632 - byt 412A1 - aktualizace najemce
+2025-12-25 10:28:12	   Delivered: 2025-12-24 09:26:05
+2025-12-25 10:28:13	  SaveEmail Result: b:1;
+2025-12-25 10:28:14	 Processing email from: prochazka@pasky.cz
+2025-12-25 10:28:14	   Subject: Re: Nad Okrouhlíkem 2365, Praha 8
+2025-12-25 10:28:14	   Delivered: 2025-12-24 09:00:49
+2025-12-25 10:28:15	  SaveEmail Result: b:1;
+2025-12-25 10:28:17	 Processing email from: matejkotrbaa@gmail.com
+2025-12-25 10:28:17	   Subject: Odložené věci Závišova 18
+2025-12-25 10:28:17	   Delivered: 2025-12-24 07:49:07
+2025-12-25 10:28:29	   Number of Attachments: 1
+2025-12-25 10:28:29	  SaveEmail Result: b:1;
+2025-12-25 10:28:30	 Processing email from: marketa.martin410@gmail.com
+2025-12-25 10:28:30	   Subject: Topení/teplá voda
+2025-12-25 10:28:30	   Delivered: 2025-12-24 07:41:54
+2025-12-25 10:28:31	  SaveEmail Result: b:1;
+2025-12-25 10:28:32	 Processing email from: IvanaKorolova@seznam.cz
+2025-12-25 10:28:32	   Subject: Re: K Branovu 1200/18 - porucha výtahu - informace k opravě
+2025-12-25 10:28:32	   Delivered: 2025-12-24 07:32:25
+2025-12-25 10:28:33	  SaveEmail Result: b:1;
+2025-12-25 10:28:35	 Processing email from: pbinder12@gmail.com
+2025-12-25 10:28:35	   Subject: Re: Kačírkova 1016 - hlasování per rollam 2 . kolo
+2025-12-25 10:28:35	   Delivered: 2025-12-24 07:17:41
+2025-12-25 10:28:36	  SaveEmail Result: b:1;
+2025-12-25 10:28:37	 Processing email from: helpdesk@ppmas.cz
+2025-12-25 10:28:37	   Subject: Seznam propadlých revizí a servisů. Více než 30 dnů
+2025-12-25 10:28:37	   Delivered: 2025-12-24 07:10:06
+2025-12-25 10:28:38	  SaveEmail Result: b:1;
+2025-12-25 10:28:40	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-25 10:28:40	   Subject: Nedoručitelná: Seznam aktuálních revizí a servisů
+2025-12-25 10:28:40	   Delivered: 2025-12-24 07:10:06
+2025-12-25 10:28:41	   Number of Attachments: 1
+2025-12-25 10:28:41	  SaveEmail Result: b:1;
+2025-12-25 10:28:42	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - Seznam aktuálních revizí a servisů
+2025-12-25 10:28:42	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-25 10:28:42	   Subject: Nedoručitelná: Seznam aktuálních revizí a servisů
+2025-12-25 10:28:42	   Delivered: 2025-12-24 07:06:07
+2025-12-25 10:28:43	   Number of Attachments: 1
+2025-12-25 10:28:43	  SaveEmail Result: b:1;
+2025-12-25 10:28:44	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - Seznam aktuálních revizí a servisů
+2025-12-25 10:28:44	 Processing email from: eda@ppmas.cz
+2025-12-25 10:28:44	   Subject: DOMSYS - Stažení transakcí z účtu opakovaně selhalo
+2025-12-25 10:28:44	   Delivered: 2025-12-24 05:06:18
+2025-12-25 10:28:45	   Number of Attachments: 1
+2025-12-25 10:28:45	  SaveEmail Result: b:1;
+2025-12-25 10:28:46	 Processing email from: vadim.sedlacek@gmail.com
+2025-12-25 10:28:46	   Subject: Vyúčtování za rok 2025
+2025-12-25 10:28:46	   Delivered: 2025-12-23 19:12:12
+2025-12-25 10:28:47	  SaveEmail Result: b:1;
+2025-12-25 10:28:48	 Processing email from: roman.pauler@seznam.cz
+2025-12-25 10:28:48	   Subject: Re: [#INC00112327] - Odpověd na požadavek - zvonek popis Pauler 
+2025-12-25 10:28:48	   Delivered: 2025-12-23 18:49:44
+2025-12-25 10:28:50	  SaveEmail Result: b:1;
+2025-12-25 10:28:53	 Processing email from: servis@garantovanynajem.cz
+2025-12-25 10:28:53	   Subject: Re: [#INC00113836] - Oznámení o vyřešení požadavku [garantovanynajem#84999]
+2025-12-25 10:28:53	   Delivered: 2025-12-23 17:40:51
+2025-12-25 10:28:56	   Number of Attachments: 1
+2025-12-25 10:28:56	  SaveEmail Result: b:1;
+2025-12-25 10:28:57	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-25 10:28:57	   Subject: Nedoručitelná: Nad Okrouhlíkem 2365, Praha 8, výzva k odstranění 
+2025-12-25 10:28:57	   Delivered: 2025-12-23 17:16:13
+2025-12-25 10:28:58	   Number of Attachments: 1
+2025-12-25 10:28:58	  SaveEmail Result: b:1;
+2025-12-25 10:29:00	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - Nad Okrouhlíkem 2365, Praha 8, výzva k odstranění 
+2025-12-25 10:29:00	 Processing email from: helpdesk@ppmas.cz
+2025-12-25 10:29:00	   Subject: Nad Okrouhlíkem 2365, Praha 8, výzva k odstranění 
+2025-12-25 10:29:00	   Delivered: 2025-12-23 16:40:07
+2025-12-25 10:29:18	   Number of Attachments: 1
+2025-12-25 10:29:18	  SaveEmail Result: b:1;
+2025-12-25 10:29:20	 Processing email from: pechman@gelar.cz
+2025-12-25 10:29:20	   Subject: Out of office Re: Vánoční přání PPM
+2025-12-25 10:29:20	   Delivered: 2025-12-23 16:36:11
+2025-12-25 10:29:21	  SaveEmail Result: b:1;
+2025-12-25 10:29:22	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-25 10:29:22	   Subject: Nedoručitelná: Vánoční přání PPM
+2025-12-25 10:29:22	   Delivered: 2025-12-23 16:32:09
+2025-12-25 10:29:23	   Number of Attachments: 1
+2025-12-25 10:29:23	  SaveEmail Result: b:1;
+2025-12-25 10:29:25	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - Vánoční přání PPM
+2025-12-25 10:29:25	 Processing email from: helpdesk@ppmas.cz
+2025-12-25 10:29:25	   Subject: Vánoční přání PPM
+2025-12-25 10:29:25	   Delivered: 2025-12-23 16:26:08
+2025-12-25 10:29:26	  SaveEmail Result: b:1;
+2025-12-25 10:29:27	 Processing email from: ivo.kravacek@intelek.eu
+2025-12-25 10:29:27	   Subject: AUTO: Ivo Kravacek is not available in the office 
+2025-12-25 10:29:27	   Delivered: 2025-12-23 16:21:21
+2025-12-25 10:29:30	  SaveEmail Result: b:1;
+2025-12-25 10:29:33	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-25 10:29:33	   Subject: Nedoručitelná: Vánoční přání PPM
+2025-12-25 10:29:33	   Delivered: 2025-12-23 16:14:07
+2025-12-25 10:29:35	   Number of Attachments: 1
+2025-12-25 10:29:35	  SaveEmail Result: b:1;
+2025-12-25 10:29:37	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - Vánoční přání PPM
+2025-12-25 10:29:37	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-25 10:29:37	   Subject: Nedoručitelná: Vánoční přání PPM
+2025-12-25 10:29:37	   Delivered: 2025-12-23 16:10:11
+2025-12-25 10:29:39	   Number of Attachments: 1
+2025-12-25 10:29:39	  SaveEmail Result: b:1;
+2025-12-25 10:29:41	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - Vánoční přání PPM
+2025-12-25 10:29:41	 Processing email from: muchina@seznam.cz
+2025-12-25 10:29:41	   Subject: RE: Vánoční přání
+2025-12-25 10:29:41	   Delivered: 2025-12-23 16:09:05
+2025-12-25 10:29:42	  SaveEmail Result: b:1;
+2025-12-25 10:29:43	 Processing email from: AHamacek@seznam.cz
+2025-12-25 10:29:43	   Subject: Re: Vánoční přání PPM
+2025-12-25 10:29:43	   Delivered: 2025-12-23 16:06:02
+2025-12-25 10:29:44	  SaveEmail Result: b:1;
+2025-12-25 10:29:45	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-25 10:29:45	   Subject: Nedoručitelná: Vánoční přání PPM
+2025-12-25 10:29:45	   Delivered: 2025-12-23 15:50:28
+2025-12-25 10:29:47	   Number of Attachments: 1
+2025-12-25 10:29:47	  SaveEmail Result: b:1;
+2025-12-25 10:29:48	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - Vánoční přání PPM
+2025-12-25 10:29:48	 Processing email from: svobodova@ppmas.cz
+2025-12-25 10:29:48	   Subject: SVJ Nad Bání 2496, Praha 8, přefakturace ROZA, byt č.103 
+2025-12-25 10:29:48	   Delivered: 2025-12-23 15:37:45
+2025-12-25 10:29:49	   Number of Attachments: 1
+2025-12-25 10:29:49	  SaveEmail Result: b:1;
+2025-12-25 10:29:50	 Processing email from: svobodova@ppmas.cz
+2025-12-25 10:29:50	   Subject: SVJ Nad Bání 2496, Praha 8, přefakturace ROZA, byt č.502
+2025-12-25 10:29:50	   Delivered: 2025-12-23 15:36:25
+2025-12-25 10:29:51	   Number of Attachments: 1
+2025-12-25 10:29:51	  SaveEmail Result: b:1;
+2025-12-25 10:29:52	 Processing email from: svobodova@ppmas.cz
+2025-12-25 10:29:52	   Subject: SVJ Nad Bání 2496, Praha 8, přefakturace ROZA, byt č.102
+2025-12-25 10:29:52	   Delivered: 2025-12-23 15:35:04
+2025-12-25 10:29:53	   Number of Attachments: 1
+2025-12-25 10:29:53	  SaveEmail Result: b:1;
+2025-12-25 10:29:55	 Processing email from: Michal.Vejvoda@burinka.cz
+2025-12-25 10:29:55	   Subject: Automatická odpověď: Vánoční přání PPM
+2025-12-25 10:29:55	   Delivered: 2025-12-23 15:34:18
+2025-12-25 10:29:56	  SaveEmail Result: b:1;
+2025-12-25 10:29:57	 Processing email from: svobodova@ppmas.cz
+2025-12-25 10:29:57	   Subject: SVJ Nad Bání 2496, Praha 8, přefakturace ROZA, byt č.203 
+2025-12-25 10:29:57	   Delivered: 2025-12-23 15:32:54
+2025-12-25 10:29:58	   Number of Attachments: 1
+2025-12-25 10:29:58	  SaveEmail Result: b:1;
+2025-12-25 10:29:59	 Processing email from: svobodova@ppmas.cz
+2025-12-25 10:29:59	   Subject: SVJ Nad Bání 2496, Praha 8, přefakturace ROZA, byt č.403
+2025-12-25 10:29:59	   Delivered: 2025-12-23 15:31:24
+2025-12-25 10:30:01	   Number of Attachments: 1
+2025-12-25 10:30:01	  SaveEmail Result: b:1;
+2025-12-25 10:30:02	 Processing email from: svobodova@ppmas.cz
+2025-12-25 10:30:02	   Subject: SVJ Nad Bání 2496, Praha 8, přefakturace ROZA, byt č.402 
+2025-12-25 10:30:02	   Delivered: 2025-12-23 15:30:03
+2025-12-25 10:30:03	   Number of Attachments: 1
+2025-12-25 10:30:03	  SaveEmail Result: b:1;
+2025-12-25 10:30:04	 Processing email from: MicrosoftExchange329e71ec88ae4615bbc36ab6ce41109e@ppmascz.onmicrosoft.com
+2025-12-25 10:30:04	   Subject: Nedoručitelná: Vánoční přání
+2025-12-25 10:30:04	   Delivered: 2025-12-23 15:22:10
+2025-12-25 10:30:05	   Number of Attachments: 1
+2025-12-25 10:30:05	  SaveEmail Result: b:1;
+2025-12-25 10:30:07	  ERROR: Unable to save Attachment to disk: Path: C:/web/www_Apache/ppmas2///files/helpdesk/att - Vánoční přání
+2025-12-25 10:30:07	 Processing email from: rudolf.gasparian@seznam.cz
+2025-12-25 10:30:07	   Subject: Re: Nekonečného 3184 – žádost o zpřístupnění bytových jednotek za účelem provedení fyzických odečtů vodoměrů
+2025-12-25 10:30:07	   Delivered: 2025-12-23 15:13:34
+2025-12-25 10:30:10	   Number of Attachments: 3
+2025-12-25 10:30:10	  SaveEmail Result: b:1;
+2025-12-25 10:30:12	 Processing email from: pskoda@kpmg.cz
+2025-12-25 10:30:12	   Subject: Automatic reply: Hlubočepská 1113_výmalba společných prostor
+2025-12-25 10:30:12	   Delivered: 2025-12-23 15:11:17
+2025-12-25 10:30:13	  SaveEmail Result: b:1;
+2025-12-25 10:30:14	 Processing email from: Milan.Moravec@heidelberg.com
+2025-12-25 10:30:14	   Subject: Automatická odpověď: Hlubočepská 1113_výmalba společných prostor
+2025-12-25 10:30:14	   Delivered: 2025-12-23 15:06:27
+2025-12-25 10:30:15	  SaveEmail Result: b:1;

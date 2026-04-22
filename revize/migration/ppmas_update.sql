@@ -1,0 +1,1 @@
+ALTER TABLE `revize` ADD `import_id` INT NULL AFTER `created_by`, ADD UNIQUE (`import_id`); 

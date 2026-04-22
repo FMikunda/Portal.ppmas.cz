@@ -1,0 +1,69 @@
+{
+    "type": "Foreach",
+    "foreach": "@outputs('Extract_information_from_forms')?['body/responsev2/predictionOutput/tables/Polozky/entries']",
+    "actions": {
+      "Compose_2": {
+        "type": "Compose",
+        "inputs": {
+          "description": "@items('Apply_to_each_2')?['description/value']",
+          "descriptionScore": "@items('Apply_to_each_2')?['description/confidence']",
+          "amount": "@items('Apply_to_each_2')?['amount/value']",
+          "amountScore": "@items('Apply_to_each_2')?['amount/confidence']"
+        },
+        "metadata": {
+          "operationMetadataId": "2cb0708b-fb8a-49e2-adad-2a68c5d4a30a"
+        }
+      },
+      "Append_to_array_variable": {
+        "type": "AppendToArrayVariable",
+        "inputs": {
+          "name": "invoiceItems",
+          "value": "@outputs('Compose_2')"
+        },
+        "runAfter": {
+          "Compose_2": [
+            "Succeeded"
+          ]
+        },
+        "metadata": {
+          "operationMetadataId": "3e291334-fe28-4b27-9ba3-20830f763d31"
+        }
+      }
+    },
+    "metadata": {
+      "operationMetadataId": "a6f340e9-cc6a-489a-8ea2-710bc6034dde"
+    }
+  }
+
+
+
+
+{
+  "type": "Compose",
+  "inputs": {
+    "description": "@items('Apply_to_each_2')?['description/value']",
+    "descriptionScore": "@items('Apply_to_each_2')?['description/confidence']",
+    "amount": "@items('Apply_to_each_2')?['amount/value']",
+    "amountScore": "@items('Apply_to_each_2')?['amount/confidence']"
+  },
+  "metadata": {
+    "operationMetadataId": "2cb0708b-fb8a-49e2-adad-2a68c5d4a30a"
+  }
+}
+
+
+{
+    "type": "AppendToArrayVariable",
+    "inputs": {
+      "name": "invoiceItems",
+      "value": "@outputs('Compose_2')"
+    },
+    "runAfter": {
+      "Compose_2": [
+        "Succeeded"
+      ]
+    },
+    "metadata": {
+      "operationMetadataId": "3e291334-fe28-4b27-9ba3-20830f763d31"
+    }
+  }

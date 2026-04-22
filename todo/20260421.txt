@@ -1,0 +1,3 @@
+- vybor
+ - upravit subject_id z domsys subject_id na ppmas2.subject_id
+ - pridat sloupec Active podle dateFrom / DateTo (dateto IS NULL OR dateto>NOW()) AND (datefrom IS NULL OR datefrom<NOW()) 
