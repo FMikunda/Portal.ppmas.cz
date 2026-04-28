@@ -43,6 +43,8 @@ $debug = 0;
 //$clientSecret = "Sqb8Q~EjFLftZ~Pp4RL4zzI76KsHpiavWkCFpdBy";
 //$urlSendRequest = "/users/fmikunda@pc365.cz/sendMail";
 
+$htmlHeader = file_get_contents($_SERVER["DOCUMENT_ROOT"]."/factory/sendmail_html_header.php");
+$htmlFooter = file_get_contents($_SERVER["DOCUMENT_ROOT"]."/factory/sendmail_html_footer.php");
 
 // 1 - Odesli emaily ve fronte
 $query = "SELECT s.*, 
@@ -118,7 +120,20 @@ if ($rows){
         // Pokud je debug, pripoj text, jinak vynuluj..
         $debugAppend = $debug ==1 ? $debugAppend : "";
         $mailBody["Message"]["subject"] = $v["subject"];
-        $mailBody["Message"]["body"]    = array("contentType"   => $v["contentType"],"content" => $v["messageBody"]);
+        if ($v["contentType"]=="html"){
+            if($v["module"]=="revize"){
+                if($v["action"]=="order" || $v["action"]=="docUrgency" || $v["action"]=="orderUrgency"){
+                    $messageBody = $htmlHeader."".$v["messageBody"]."".$htmlFooter;
+                }else{
+                    $messageBody =nl2br($v["messageBody"]);    
+                }
+            }else{
+                $messageBody =nl2br($v["messageBody"]);
+            }
+        }else{
+            $messageBody = $v["messageBody"];
+        }
+        $mailBody["Message"]["body"]    = array("contentType"   => $v["contentType"],"content" => $messageBody);
         
 
         // Attachments
@@ -214,11 +229,10 @@ if ($rows){
             break;
             case "revize":
                 switch ($v["action"]){
-                    // Email vyboru, schvaleni faktury
-                    case "orderEmail":
+                    case "order":
                         if ($result["status"]=="SENT"){
-                         //   SQL_Update("podatelna_svj_invoice_approval",$v["item_id"],Array(Array("s","sentEmail",date("Y-m-d H:i:s"))));
-                         //   SQL_UpdateByQuery("UPDATE podatelna_svj_invoice SET state=30 WHERE approve_id = (SELECT approve_id from podatelna_svj_invoice_approval WHERE id=".$v["item_id"].")");
+                            // Pokud je odeslana objednavka, aktualizuj child zaznamy
+                            SQL_UpdateByQuery("UPDATE factory_sendmail src, factory_sendmail dst SET dst.processed=src.processed, dst.status=src.status, dst.resultCode=src.resultCode WHERE src.item_id=dst.parent_id AND src.id=".$v["id"]);
                         }
                     break;
                 }

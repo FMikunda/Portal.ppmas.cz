@@ -63,6 +63,22 @@ switch (@$_GET["action"]){
         echo json_encode($out);
         die();
     break;
+    case "multipleOrderItems4Supplier":
+        $out["data"] = Array();
+        if (!empty($id)){
+            $rows = RevizeMultipleOrderList($id);
+            $columns = Array("id","subject_id","relationship_id","renewID","lastUpdate","spravceList","daysRemain","daysValid","validFrom","validTill","supplier_confirm_date","order_date","order_confirm_date","realize_date","realize_confirm_date","name","subjectName","subject_address_street","type","typeName","typeIcon","typeColor","supplier_id","supplierName","supplierIC","renew_alarm","repeat_interval","repeat_unit","renew_alarm","active");
+            foreach($rows as $row){
+                $r = Array();
+                foreach ($columns as $col){
+                $r[$col] = $row[$col];
+                }
+                array_push($out["data"],$r);
+            }
+        }
+        echo json_encode($out);
+        die();
+    break;
     case "get_used_suppliers":
         $out["data"] = Array();
         $rows    = RevizeGetUsedSuppliers();
@@ -89,8 +105,18 @@ switch (@$_GET["action"]){
     case "s2d_supplier_contacts":
         $data = Array();
         $rows = GetSupplierContacts($id);
+        $emailOnly = isSet($_GET["emailOnly"]) ? true : false;
         foreach($rows as $row){
-            $text = $row["name"]."|".$row["phone"]."|".$row["email"];
+            if ($emailOnly){
+                if ($row["email"]!="" ){
+                    $text = $row["name"]." (".$row["email"].")";
+                }else{
+                    continue;
+                }
+            }else{
+                $text = $row["name"]."|".$row["phone"]."|".$row["email"];
+            }
+            
             array_push($data,array("id"=>$row["supplier_contact_id"],"text"=>$text));
         }
         echo json_encode($data,JSON_UNESCAPED_UNICODE);

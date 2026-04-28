@@ -73,7 +73,7 @@ echo "<th>Doc</th>";
 
 
 
-$query = "SELECT sm.*, smc.id as 'smlouva_type_id',s.subject_id, u.id as 'newuserid',su.supplier_id,  u.displayName, dd.smlouva_id
+$query = "SELECT sm.*, smc.id as 'smlouva_type_id',s.subject_id, u.id as 'newuserid',su.supplier_id,  u.displayName, dd.smlouva_id, smc.nazev as 'smlouva_name'
             FROM ppmas.smlouva sm 
             JOIN ppmas2.subject s ON s.internal_id=sm.oid AND s.active=1 
             JOIN ppmas.smlouva_ciselnik smc ON smc.nazev=sm.nazev
@@ -95,6 +95,7 @@ foreach ($rows as $k=>$r){
                     Array("s","valid_from",       $r["validfrom"]),
                     Array("s","valid_till",       $r["validtill"]),
                     Array("s","notice_period",    $r["vypoved"]),
+                    Array("s","smlouva_name",     $r["smlouva_name"]),
                     Array("i","old_id",           $r["id"]),
                     Array("s","created",          $r["created"]),
                     Array("i","createdBy",        $r["newuserid"])

@@ -67,7 +67,9 @@ ob_clean();
         break;
         case "revize_process_email":
             require_once("form/revize_process_email.php");
-        die();
+        case "revize_multiple_order":
+            require_once("form/revize_multiple_order.php");
+        break;
     break;
 
     }

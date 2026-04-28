@@ -94,7 +94,8 @@ if (!securityCheckRoleAccess(Array("spravce"))){
         new DataTable('#datatable', {
              fixedHeader: true,
             ajax: 'json/json.php?action=get_zapisy&<?php echo $_SERVER["QUERY_STRING"]?>',
-            lengthMenu: [15,25,50,75,100,{ label: 'Všechno', value: -1 }],
+            pageLength: 50,
+            lengthMenu: [50,75,100,{ label: 'Všechno', value: -1 }],
             dom: 'B<"mt-1 place-left "l><"#filtertagsPlaceholder" " place-left"><"mt-1 place-right "f><"#filterselects">t<"mt-1 place-left "i><"mt-1 place-right"p>',
             buttons: [ { extend: 'excel', 'text':'<span class="fg-white"><span class="mif-file-excel fg-white"></span></span>',className: 'success button place-left mr-10 ',exportOptions: {columns: [1,2,3,4]}}],
         columns: [

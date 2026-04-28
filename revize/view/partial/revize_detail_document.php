@@ -49,6 +49,10 @@ if (@$documentSource == "revize"){
             <?php
                 }
             ?>
+            <?php 
+            if ($allowEdit && $renew["realize_date"]!=""){?>
+            <small class="mif-warning fg-yellow pl-2 m-1 fg-white place-right mr-5" title='Odeslat urgenci protokolu' style='cursor:pointer' onclick="Fancybox.show([{src: 'form.php?action=revize_form_order_email&type=P&isUrgency=1&id=<?php echo $renew['id'];?>&source=revizeDetail',type: 'iframe',width:'950', height:'100%'}]);"></small>
+            <?php } ?>
         </<?php echo $headerSize?>>
     </div>
     

@@ -1,7 +1,7 @@
 /* SYNC nastaveni objektu - ID spravce + 10.000 - zamezi konfliktu s ppmas2.users.id*/
 INSERT INTO ppmas2.subject (internal_id,external_id,name,invoice_approver) Select oid,domsys_subject_id,name,10000+spravce from ppmas.objekt WHERE oid NOT IN (Select internal_id from ppmas2.subject where internal_id IS NOT NULL) and active=1; 
 /* Update objektu  - prava */
-UPDATE ppmas2.subject s, ppmas.objekt o SET s.acldoc=o.acldoc,s.aclsml=o.aclsml,s.aclsmldoc=o.aclsmldoc,s.aclrev=o.aclrev,s.aclser=o.aclser,s.aclzapis=o.aclzapis, s.aclcfp=o.aclcfp,s.aclcfo=o.aclcfo,s.aclczal=o.aclczal,s.aclfpl=o.aclfpl,s.aclppl=o.aclppl,s.aclvyu=o.aclvyu,s.aclrpt_svj=o.aclrpt_svj,s.aclrpt_vyb=o.aclrpt_vyb,s.acleda=o.acleda,s.aclinv=o.faktura_allow,s.invoice_approve_limit=o.faktura_approve_fixlimit,s.dluznici=o.dluznici,s.dluzniciCastka=o.dluzniciCastka, s.newpodsvj=o.newpodsvj,o.custom_contact=s.custom_contact, s.external_id=o.domsys_subject_id, s.active=o.active, s.import_spravce=o.spravce, s.import_platby=o.platby, s.import_udrzba=o.udrzbar, s.import_ucetni=o.ucetni WHERE s.internal_id=o.oid; 
+UPDATE ppmas2.subject s, ppmas.objekt o SET s.acldoc=o.acldoc,s.aclsml=o.aclsml,s.aclsmldoc=o.aclsmldoc,s.aclrev=o.aclrev,s.aclser=o.aclser,s.aclzapis=o.aclzapis, s.aclcfp=o.aclcfp,s.aclcfo=o.aclcfo,s.aclczal=o.aclczal,s.aclfpl=o.aclfpl,s.aclppl=o.aclppl,s.aclvyu=o.aclvyu,s.aclrpt_svj=o.aclrpt_svj,s.aclrpt_vyb=o.aclrpt_vyb,s.acleda=o.acleda,s.aclinv=o.faktura_allow,s.invoice_approve_limit=o.faktura_approve_fixlimit,s.dluznici=o.dluznici,s.dluzniciCastka=o.dluzniciCastka, s.newpodsvj=o.newpodsvj,o.custom_contact=s.custom_contact, s.external_id=o.domsys_subject_id, s.active=o.active WHERE s.internal_id=o.oid; 
 /* Update objektu - jmeno */
 UPDATE ppmas2.subject s, ppmas.domsys_subject d SET s.name=d.name, s.id_num=d.id_num, s.web=d.web, s.address_street=d.address_street, s.address_city=d.address_city, s.address_zip=d.address_zip, s.bank_account=d.bank_account, s.bank_code=d.bank_code WHERE s.external_id=d.subject_id;
 
@@ -23,10 +23,10 @@ UPDATE ppmas2.subject s, ppmas.domsys_subject d SET s.name=d.name, s.id_num=d.id
 
 
 /* PERSONS */ 
-/*TRUNCATE ppmas2.persons;*/
-/*INSERT into ppmas2.persons Select `ownership_person_id`,`person_id`,`subject_id`,`ownership_id`,`type`,`description`,`ownership_group_id`,`ownership_group_name`,`mass_send`,`name`,`email`,`cell_phone`,`phone`,`address_street`,`address_city`,`address_zip`,`address_country`,`postal_address_street`,`postal_address_city`,`postal_address_zip`,`postal_address_country` from ppmas.domsys_persons;*/
-/*UPDATE ppmas2.persons p, ppmas2.subject s SET p.subject_id=s.subject_id WHERE p.subject_id=s.external_id;*/
-/*DELETE from ppmas2.persons WHERE subject_id NOT IN (Select subject_id from ppmas2.subject);*/
+TRUNCATE ppmas2.persons;
+INSERT into ppmas2.persons Select * from ppmas.domsys_persons;
+UPDATE ppmas2.persons p, ppmas2.subject s SET p.subject_id=s.subject_id WHERE p.subject_id=s.external_id;
+DELETE from ppmas2.persons WHERE subject_id NOT IN (Select subject_id from ppmas2.subject);
 
 /* OWNERS */ 
 TRUNCATE ppmas2.owners;

@@ -544,12 +544,19 @@ switch (@$_POST["action"]){
       $smlouva_type_id    = (int)@$_POST["smlouva_type_id"]   or die(json_encode(Array("result"=>false,"message"=>"Zvolte typ smlouvy")));
       $permanent_contract = (int)@$_POST["permanent_contract"];
       $valid_from         = (string)@$_POST["valid_from"]     or die(json_encode(Array("result"=>false,"message"=>"Zvolte Platnost Od")));
+      $smlouva_name       = (string)@$_POST["smlouva_name"];
       $valid_till         = (string)@$_POST["valid_till"];
       $notice_period      = (string)@$_POST["notice_period"]  or die(json_encode(Array("result"=>false,"message"=>"Zvolte výpovědní lhůtu")));
       if ($permanent_contract == 0 && $valid_till=="") {    die(json_encode(Array("result"=>false,"message"=>"Zvolte Platnost Do / Na dobu neurčitou"))); }
+
+      if (strlen($smlouva_name) < 5){
+          die(json_encode(Array("result"=>false,"message"=>"Nebyl zvolen název smlouvy")));
+      }
+
       $sqlData = Array(
           Array("i","subject_id",         $subject_id),
           Array("i","supplier_id",        $supplier_id),
+          Array("s","smlouva_name",       $smlouva_name),
           Array("i","smlouva_type_id",    $smlouva_type_id),
           Array("s","valid_from",        DateTime::createFromFormat("d.m.Y", $valid_from)->format("Y-m-d")),
           Array("s","valid_till",        $valid_till=="" ? null : DateTime::createFromFormat("d.m.Y", $valid_till)->format("Y-m-d")),

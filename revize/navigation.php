@@ -24,6 +24,13 @@ $itemsLeft = Array(
 			"link"			=>"javascript:Fancybox.show([{src: 'form.php?action=revize_new_entry',type: 'iframe',width:'800', height:'600'}])",
 			"bgColor"		=>""
 	),
+	"revizeMultiOrder"=>Array(
+			"name"          =>"Hromadná objednávka",
+			"icon"          =>"cart",
+			"perm"          => Array("spravce"),
+			"link"			=>"javascript:Fancybox.show([{src: 'form.php?action=revize_multiple_order',type: 'iframe',width:'1300', height:'700'}])",
+			"bgColor"		=>""
+	)
 );
 
 $itemsRight = Array(	

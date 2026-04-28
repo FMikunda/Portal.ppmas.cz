@@ -406,18 +406,33 @@ function GetSubjectCardRelationship($subject_id,$service_id){
 }
 
 
-  function GetSupplierContacts($id){
+function GetSupplierContacts($id){
     $query = "Select * from supplier_contact where supplier_id=?";
     $sql = DBConnection->prepare($query);
     $sql->bind_param("i",$id);
     return SQL_SelectRows($sql,MYSQLI_ASSOC);
+}
+function GetSupplierContact($id){
+    $query = "Select * from supplier_contact where supplier_contact_id=?";
+    $sql = DBConnection->prepare($query);
+    $sql->bind_param("i",$id);
+    return SQL_SelectRow($sql,MYSQLI_ASSOC);
 }
 
 
 
 
 
+Function CopyO365Mail($email_id,$item_id){
+  if ($item_id>0 && $email_id>0){
+    $query = "INSERT INTO `factory_sendmail` (`module`, `action`, `item_id`, `parent_id`, `sender`, `toRecipients`, `ccRecipients`, `bccRecipients`, `subject`, `contentType`,`messageBody`, `processed`, `status`, `resultCode`, `retry`, `resultPhrase`, `resultMessage`, `created`, `createdBy`)
+                SELECT `module`, `action`, '".$item_id."' as `item_id`, item_id as `parent_id`, `sender`, `toRecipients`, `ccRecipients`, `bccRecipients`, `subject`, `contentType`,`messageBody`, `processed`, 'COPY' as `status`, `resultCode`, `retry`, `resultPhrase`, `resultMessage`, `created`, `createdBy` FROM factory_sendmail WHERE id=".$email_id;
+    return SQL_UpdateByQuery($query);
+  }else{
+    return false;
+  }
 
+}
 
 
 Function SendO365Mail($module,$action,$item_id,$to,$cc,$bcc,$subject,$message,$atts,$contentType="html"){
@@ -481,9 +496,10 @@ Function SendO365Mail($module,$action,$item_id,$to,$cc,$bcc,$subject,$message,$a
       $result = $response->error;
     }
     return Array(
-      "result" => $result,
-      "To"     => $to,
-      "Cc"     => $cc
+      "result"  => $result,
+      "To"      => $to,
+      "Cc"      => $cc,
+      "email_id"=> $email_id
     );
 
   }

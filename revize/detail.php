@@ -26,6 +26,14 @@ if (!securityCheckRoleAccessForSubject(Array("spravce","helpdesk"),Array($revize
     die("access denied");
 }
 
+if($revize["renewID"]==""){
+    $blockRevize = 8;
+    $blockObnova = 4;
+}else{
+    $blockRevize = 6;
+    $blockObnova = 6;
+}
+
 // Zakazeme upravy pro ukoncenou revizi
 $allowEdit =false;
 ?>
@@ -54,7 +62,7 @@ $allowEdit =false;
     <!-- prvni radek -->
     <div class="row">
 
-        <div class="cell-7">
+        <div class="cell-<?php echo $blockRevize;?>">
         <!-- header -->
             <div class="row mr-2 bg-<?php echo $revize["typeColor"]?>  border-radius-10 bd-gray border">
                 <div class="cell-5 m-0">
@@ -118,7 +126,7 @@ $allowEdit =false;
         </div>
 
 
-        <div class="cell-5 border-left bd-orange border-size-2" id="revize_renew_box">
+        <div class="cell-<?php echo $blockObnova;?> border-left bd-orange border-size-2" id="revize_renew_box">
             <?php 
                 require_once("view/partial/revize_detail_renew.php");
             ?>

@@ -133,7 +133,7 @@ if (!securityCheckRoleAccess(Array("spravce"))){
         });
 
         $("#filterSmlouvaType").select2({
-            placeholder:"Zvolte Typ smlouvy",
+            placeholder:"Zvolte Kategorii",
             allowClear:1,
             dropdownCssClass: 'select2-result-300',
        });
@@ -147,7 +147,8 @@ if (!securityCheckRoleAccess(Array("spravce"))){
         new DataTable('#datatable', {
              fixedHeader: true,
             ajax: 'json/json.php?action=get_smlouvy&<?php echo $_SERVER["QUERY_STRING"]?>',
-            lengthMenu: [15,25,50,75,100,{ label: 'Všechno', value: -1 }],
+            pageLength: 50,
+            lengthMenu: [50,75,100,{ label: 'Všechno', value: -1 }],
             dom: 'B<"mt-1 place-left "l><"#filtertagsPlaceholder" " place-left"><"mt-1 place-right "f><"#filterselects">t<"mt-1 place-left "i><"mt-1 place-right"p>',
             buttons: [ { extend: 'excel', 'text':'<span class="fg-white"><span class="mif-file-excel fg-white"></span></span>',className: 'success button place-left mr-10 ',exportOptions: {columns: [1,2,3,4]}}],
         columns: [
@@ -169,7 +170,7 @@ if (!securityCheckRoleAccess(Array("spravce"))){
                     render:  function(data,type,row,meta){
                         //return `<a href="#" onclick=" Fancybox.show([{src: 'ajax.php?action=smlouva_doc&id=`+ row.smlouva_id +`',type: 'ajax', preloader: 'true',width: '800',height : '400',autoSize: 'false',cache: false}]);$('.action-button').each(function(){$(this).removeClass('active');});" title="Zobrazit Historii">`+ row.type_name + `</a>`;
                        // return `<a href="#" onclick=" Fancybox.show([{src: 'ajax.php?action=document_preview&type=S&id=`+ row.smlouva_id +`',type: 'ajax', preloader: 'true',autoSize: 'false',cache: false}]);$('.action-button').each(function(){$(this).removeClass('active');});" title="Zobrazit Historii">`+ row.type_name + `</a>`;
-                        return `<a href="#" onclick=" Fancybox.show([{src: 'ajax.php?action=document_preview&type=S&id=`+ row.smlouva_id +`',type: 'ajax',preloader: 'true',width: '100%',height : '400',autoSize: 'false',cache: false}]);$('.action-button').each(function(){$(this).removeClass('active');});" title="Zobrazit Historii">`+ row.type_name + `</a>`;
+                        return `<a href="#" onclick=" Fancybox.show([{src: 'ajax.php?action=document_preview&type=S&id=`+ row.smlouva_id +`',type: 'ajax',preloader: 'true',width: '100%',height : '400',autoSize: 'false',cache: false}]);$('.action-button').each(function(){$(this).removeClass('active');});" title="Zobrazit Historii">`+ row.smlouva_name + `</a>`;
                     } 
                 },{   
                     data: null,

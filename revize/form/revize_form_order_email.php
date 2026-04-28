@@ -23,7 +23,13 @@ if ($type=="O"){
         $subject = "Objednávka: ".$GLOBALS["config"]["sklonovani"][$revizeParent["type"]][0]." ".$revizeParent["template_name"]." na objektu ".$revizeParent["subject_address_street"];
         $buttonHeader = "Odeslat objednávku";
         $ordertext = "Dobrý den,\n\nobjednávám u Vás ".$GLOBALS["config"]["objednavka"][$revizeParent["type"]]["objednavam"]." &quot;".$revizeParent["template_name"]."&quot; na objektu ".$revizeParent["subjectName"]." (".$revizeParent["subject_address_street"].").\n\nPlatnost ".$GLOBALS["config"]["objednavka"][$revizeParent["type"]]["platnost"]." končí ".$dateTill.", prosím o ".$GLOBALS["config"]["objednavka"][$revizeParent["type"]]["provedeni"]." nejpozději do tohoto data.\n\nPro domluvu termínu a zpřístupnění objektu kontaktujte ...................... a následně mi prosím sdělte termín ".$GLOBALS["config"]["objednavka"][$revizeParent["type"]]["termin"].".";
+        
     }
+}else if ($type =="P"){
+    $subject = "Urgence protokolu: ".$GLOBALS["config"]["sklonovani"][$revizeParent["type"]][0]." ".$revizeParent["template_name"]." na objektu ".$revizeParent["subject_address_street"];
+    $buttonHeader = "Odeslat urgenci";
+    $orderDate = DateTime::createFromFormat("Y-m-d", $revize["order_date"])->format("d.m.Y");
+    $ordertext = "Dobrý den,\n\nurguji u Vás protokol k provedene revizi/servisu/kalibraci, dle objednavky ze dne ".$orderDate." na objektu ".$revizeParent["subjectName"]." (".$revizeParent["subject_address_street"].").\n\n";
 }
 
 ?>

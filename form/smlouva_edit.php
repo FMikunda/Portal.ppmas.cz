@@ -53,9 +53,17 @@ $permanent = $valid_till=="" ? 1 : 0;
             </select>
         </div>
     </div>
+         <div class="row">
+        <div class="cell-4 text-right mr-6">
+                <h6 class='mt-1 text-light fg-drakGrey'>Název smlouvy</h6>
+        </div>
+        <div class='cell-7 text-left'>
+            <input type="text" autocomplete='off'  class="metro-inputbd-red place-left" id="form_smlouva_name" name="smlouva_name" value="<?php echo $smlouva["smlouva_name"]?>"  style="width:100%" onKeyUp="ZapisCheckData()"/>
+        </div>
+    </div>
     <div class="row">
         <div class="cell-4 text-right mr-6">
-                <h6 class='mt-1 text-light fg-drakGrey'>Typ smlouvy</h6>
+                <h6 class='mt-1 text-light fg-drakGrey'>Kategorie smlouvy</h6>
         </div>
        <div class="cell-7 text-center">
             <select name='smlouva_type_id' id="form_smlouva_type_id" style="width:100%" onChange="ZapisCheckData()">

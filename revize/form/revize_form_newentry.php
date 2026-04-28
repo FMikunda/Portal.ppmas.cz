@@ -103,8 +103,8 @@ if (!IsSet($formError)) $formError=Array();
                 </div>
                <div class="cell-8 text-center">
 				    <select class='mb-1 pr-2' id='template_id' name="template_id"></select>
-                    <input type="hidden" autocomplete='off'  class="metro-input text-center" id="form_unit"     name="repeat_unit" value="" style="width:"/>
-                    <input type="hidden" autocomplete='off'  class="metro-input text-center" id="form_interval" name="repeat_interval" value="" style="width:"/>
+                    <input type="hidden" autocomplete='off'  class="metro-input text-center" id="form_unit"     name="repeat_unit" value="" />
+                    <input type="hidden" autocomplete='off'  class="metro-input text-center" id="form_interval" name="repeat_interval" value="" />
 			    </div>
             </div>
             <div class="row" style="width:600px !important">
@@ -112,7 +112,7 @@ if (!IsSet($formError)) $formError=Array();
                     <h4 class="">Platnost Od</h4>
                 </div>
                <div class="cell-8 text-center">
-				    <input type="text" autocomplete='off'  class="metro-input text-center" id="valid_from" name="valid_from" value="" style="width:"/>
+				    <input type="text" autocomplete='off'  class="metro-input text-center" id="valid_from" name="valid_from" value="" />
 
 			    </div>
             </div>
@@ -121,7 +121,7 @@ if (!IsSet($formError)) $formError=Array();
                     <h4 class="">Platnost Do</h4>
                 </div>
                <div class="cell-8 text-center">
-				    <input type="hidden" autocomplete='off'  class="metro-input text-center" id="valid_till" name="valid_till" value="" style="width:"/>
+				    <input type="hidden" autocomplete='off'  class="metro-input text-center" id="valid_till" name="valid_till" value="" />
                      <h5 class='text-center text-bold m-0 p-1' id='validTillText'></h5>
 			    </div>
             </div>

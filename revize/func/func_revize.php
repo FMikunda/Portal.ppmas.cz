@@ -88,9 +88,15 @@ function RevizeGetParentRevizeByRenewId($id){
 }
 
 function RevizeGetObnovaByParentId($id){
-    $query = "SELECT r1.*, (Select count(*) from revize_document rd where rd.revize_id=r1.id and document_type='P') as 'documentCount'
+    $query = "SELECT r1.*, (Select count(*) from revize_document rd where rd.revize_id=r1.id and document_type='P') as 'documentCount', IFNULL(s.address_street,s.name) as 'subjectName',
+                    rtt.name as 'typeName',rtt.icon as 'typeIcon', rtt.color as 'typeColor', rt.name as 'name'
                     FROM revize r 
                     JOIN revize r1 ON r1.subject_id=r.subject_id AND r1.relationship_id=r.relationship_id AND r1.isDraft=1 
+                    JOIN subject s ON r1.subject_id=s.subject_id AND s.active=1
+                    JOIN revize_template rt ON rt.revize_template_id=r1.template_id AND rt.active=1
+                    JOIN revize_template_type rtt ON rtt.revize_template_type_id=rt.type
+
+
                 WHERE r.id=?";
     $sql = DBConnection->prepare($query);
     $sql->bind_param("i",$id);
@@ -235,7 +241,8 @@ function RevizeList(){
                     LEFT JOIN supplier_contact suc ON suc.supplier_contact_id=r.supplier_contact_id
                     WHERE r.isDraft=0 AND r.replacedBy is null  ".$overdueCondition." ".$expire30dCondition." ".$expire90dCondition." " .$expire1yCondition." ".$stateCondition."
                 ) as a WHERE 1=1 ". $sqlCondition." ".$sqlConditionType." ".$failureCondition." 
-                ORDER BY FIELD (type, 'R','S','K')";
+                ORDER BY validTill";
+    //ORDER BY FIELD (type, 'R','S','K')
 
     $mergeArrays = Array($filter, $filterType);
     $finalArray = Array("valueTypes"=>Array(),"values"=>Array());
@@ -257,13 +264,33 @@ function RevizeList(){
         $sql->bind_param(join("",$finalArray["valueTypes"]), ...$finalArray["values"]);
     }
     return  SQL_SelectRows($sql);
-
-    if (!$rows){
-        return var_dump($query);
-    }else{
-        return $sql;
-    }
 }
+
+
+// Zobraz dostupne revize pro odeslani pomoci hromadne objednavky
+function RevizeMultipleOrderList($supplier_id){
+    $spravceFilter      = limitSubjectView(Array("spravce")); // spravce uvidi jenom sve revize
+    $query = "Select * from(
+                SELECT  r.*,s.name as 'subjectName', s.address_street as 'subject_address_street', rt.name as 'name', rt.repeat_interval,rt.repeat_unit,rt.renew_alarm, rt.type, rtt.name as 'typeName',rtt.icon as 'typeIcon', rtt.color as 'typeColor', su.name as 'supplierName', su.ic as 'supplierIC', suc.name as 'contactName',
+                    (Select r1.id from revize r1 WHERE r1.subject_id=r.subject_id AND r1.relationship_id=r.relationship_id AND r1.isDraft=1) as 'renewID',
+                    (Select GROUP_CONCAT(u.displayName) from user_role_relationship urr, users u WHERE urr.subject_id=r.subject_id AND urr.role_id='spravce' AND urr.user_id=u.id) as 'spravceList',
+                    datediff(validTill,now()) as 'daysRemain', datediff(validTill,validFrom) as 'daysValid'
+                    FROM revize r
+                    JOIN subject s ON r.subject_id=s.subject_id  AND s.active=1 ".$spravceFilter."
+                    JOIN revize_relationship rr ON rr.relationship_id=r.relationship_id
+                    JOIN revize_template rt ON rt.revize_template_id=rr.template_id AND rt.active=1
+                    JOIN revize_template_type rtt ON rtt.revize_template_type_id=rt.type
+                    JOIN supplier su ON su.supplier_id=r.supplier_id
+                    LEFT JOIN supplier_contact suc ON suc.supplier_contact_id=r.supplier_contact_id
+                    WHERE r.isDraft=0 AND r.active=1 AND r.replacedBy is null  AND r.supplier_id=?
+                ) as a WHERE 1=1 AND renewID IS NULL";
+
+    $sql = DBConnection->prepare($query);
+    $sql->bind_param("i",$supplier_id);
+    return  SQL_SelectRows($sql);
+}
+
+
 
 function RevizeGetHistoryList($relationship_id){
     // Select na draft revizie 
@@ -515,10 +542,6 @@ function RevizeGetSupplierContact($id){
     $sql->bind_param("i",$id);
     return SQL_SelectRow($sql,MYSQLI_ASSOC);
 }
-
-
-
-
 
 
 function revizeAddNote($id,$text,$color,$isSystem = 0){

@@ -16,6 +16,7 @@
         },
         "gh": true,
         "winget": true,
-        "git init": true
+        "git init": true,
+        "git remote": true
     }
 }

@@ -158,6 +158,19 @@ function revizeSubmitOrder(formId){
     return false;
 }
 
+function revizeSubmitMultipleOrder(formId){
+    if ($('input[name="multipleOrder[]"]:checked').length === 0){
+        Metro.dialog.create({clsTitle: "bg-red fg-white", width: '400px', title: 'Chyba', content: '<h6>Vyberte alespoň jeden záznam</h6>'});
+        return false;
+    }
+    if (!$("#supplier_contact_id").val()){
+        Metro.dialog.create({clsTitle: "bg-red fg-white", width: '400px', title: 'Chyba', content: '<h6>Zvolte kontaktní osobu</h6>'});
+        return false;
+    }
+    revizeRenewFormSubmit(formId);
+    return false;
+}
+
 function revizeUpdateRenewRealize(formId){
     if ($("#form_realize_date").val()==""){
         Metro.dialog.create({clsTitle: "bg-red fg-white",width: '400px',title: 'Chyba ',content: '<h6>Zvolte termín realizace</h6>'});
@@ -476,9 +489,8 @@ function revizeRenewFormSubmit(formId){
                     } 
                 }else if ($("#form_action").val()=="revize_renew_start"){
                     if ($("#form_source").val()=="revizeDetail"){
-                        parent.AjaxReloadContent("ajax.php?action=reload_revize_renew&id="+id,"revize_renew_box");  
-                        parent.AjaxReloadContent("ajax.php?action=reload_revize_detail_note&source=revize&id="+id,"revize_content_note");     
-                        parent.Fancybox.close(false);
+                        parent.Fancybox.close(true);
+                        parent.revizePreview(id);
                     } 
                     return false;
                 }else if ($("#form_action").val()=="revize_new_entry"){

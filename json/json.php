@@ -183,7 +183,7 @@ switch (@$_GET["action"]){
         require_once ($portal["basePath"]."/func/func_doc.php");
         $out["data"] = Array();
         $rows = getSmlouvy();
-        $columns = Array("subject_id","subject_name","smlouva_id","type_name","supplier_ic","supplier_name","valid_from","valid_till","notice_period","displayName","created");
+        $columns = Array("subject_id","smlouva_name","subject_name","smlouva_id","type_name","supplier_ic","supplier_name","valid_from","valid_till","notice_period","displayName","created");
         if($rows){
             foreach($rows as $row){
             $r = Array();

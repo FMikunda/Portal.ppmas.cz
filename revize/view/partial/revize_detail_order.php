@@ -10,7 +10,6 @@ $emails     = RevizeGetOrderEmails($renew["id"]);
     <div class="bg-<?php echo $color;?> pt-1 pb-1 border-radius-10">
         <h6 class="text-light m-1 fg-white">Objednávka
             <?php 
-            echo $renew["id"];
             if ($allowEdit && $renew["order_date"]!=""){?>
             <small class="mif-warning fg-yellow pl-2 m-1 fg-white place-right" title='Odeslat urgenci' style='cursor:pointer' onclick="Fancybox.show([{src: 'form.php?action=revize_form_order_email&type=O&isUrgency=1&id=<?php echo $renew['id'];?>&source=revizeDetail',type: 'iframe',width:'950', height:'100%'}]);"></small>
             <?php } ?>
@@ -36,8 +35,8 @@ $emails     = RevizeGetOrderEmails($renew["id"]);
                             $status = $email["status"] == "Assigned" ? "<span class='mif-mail-read fg-cyan' title='Doručeno'></span>" : $status;
                             $type = $email["type"]=="received" ? "Doručena" : "Odeslaná";
                             echo "<tr>";
-                            echo "<td width='80px'>".DateTime::createFromFormat("Y-m-d H:i:s", $email["created"])->format("d.m.Y")."</td>";
-                            echo "<td align='left'><a href='#' onclick=\"Fancybox.show([{src: 'ajax.php?action=revize_order_email_preview&type=".$email["type"]."&id=".$email["id"]."',type: 'ajax',width:'950', height:'100%'}]);\">".$type ." ".($email["action"]=="order" ? "Objednávka" : "Urgence Objednávky")."</a></td>";
+                            echo "<td width='30px'>".DateTime::createFromFormat("Y-m-d H:i:s", $email["created"])->format("d.m.Y")."</td>";
+                            echo "<td align='left' style=' max-width: 200px;overflow: hidden;text-overflow: ellipsis;white-space: nowrap;'><a href='#' onclick=\"Fancybox.show([{src: 'ajax.php?action=revize_order_email_preview&type=".$email["type"]."&id=".$email["id"]."',type: 'ajax',width:'950', height:'100%'}]);\"  style='display: inline-block;  max-width: 100%; overflow: hidden;white-space: nowrap;text-overflow: ellipsis;vertical-align: bottom;'>".$email["subject"]."</a></td>";
                             echo "<td width='30px'>".$status."</td>";
                             echo "</tr>";
                         }
