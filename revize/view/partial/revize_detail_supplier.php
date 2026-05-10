@@ -1,7 +1,7 @@
 <?php
     $headerSize = "h2";
     $supplierSize = "h2";
-    $contactSize = "h5";
+    $contactSize = "h6";
     $margin = 3;
 ?>
 
@@ -20,16 +20,9 @@
         <div class="row mr-3 ml-3 ">
             <div class="cell-12 m-0 p-0">
                 <small class="fg-darkGray">Kontaktní osoba</small>
-                <<?php echo $contactSize?> class="text-light m-0 p-0"><strong><?php echo $revize["contactName"]?></strong></<?php echo $contactSize?>>
-            </div>
-        </div>
-        <div class="row ml-3">
-            <div class="cell-lg-4 cell-md-12">
-                <small class="fg-darkGray">Telefon</small>
+                <<?php echo $contactSize?> class="text-light m-0 p-0 pb-2"><strong><?php echo $revize["contactName"]?></strong></<?php echo $contactSize?>>
+            
                 <<?php echo $contactSize?> class="text-light m-0 p-0"><strong><?php echo $revize["contactPhone"]?></strong></<?php echo $contactSize?>>
-            </div>
-            <div class="cell-lg-8 cell-md-12">
-                <small class="fg-darkGray">Email</small>
                 <<?php echo $contactSize?> class="text-light m-0 p-0"><strong><?php echo $revize["contactEmail"]?></strong></<?php echo $contactSize?>>
             </div>
         </div>

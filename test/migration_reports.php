@@ -68,7 +68,12 @@ echo "<th>Vlozil</th>";
 echo "<th>Doc</th>";
 
 // Reporty PPM nemigrujeme
-$query = "SELECT r.*, rc.nazev ,s.subject_id, u.id as 'newuserid', u.displayName  , dd.report_id, CEIL(MONTH(r.datum)/3) as 'q', YEAR(r.datum) as 'y'
+//yfix, qfix - posun o minus 1 kvartal
+$query = "SELECT r.*, rc.nazev ,s.subject_id, u.id as 'newuserid', u.displayName  , dd.report_id, 
+                CEIL(MONTH(r.datum)/3) as 'q', 
+                YEAR(r.datum) as 'y',
+                IF(CEIL(MONTH(r.datum)/3)=1,4,CEIL(MONTH(r.datum)/3)-1) as 'qfix', 
+                IF(CEIL(MONTH(r.datum)/3)=1,YEAR(r.datum)-1,YEAR(r.datum)) as 'yfix'
             FROM ppmas.reporty r 
             JOIN ppmas2.subject s ON s.internal_id=r.oid AND s.active=1 
             JOIN ppmas.reporty_ciselnik rc ON rc.id=r.rid
@@ -93,8 +98,8 @@ foreach ($rows as $k=>$r){
                     Array("i","old_id",           $r["id"])
                 );
                 if ($r["nazev"]=="Report Výbor"){
-                      array_push($insertData,Array("i","report_y",$r["y"]));
-                      array_push($insertData,Array("i","report_q",$r["q"]));
+                      array_push($insertData,Array("i","report_y",$r["yfix"]));
+                      array_push($insertData,Array("i","report_q",$r["qfix"]));
                 }
 
                 $sqlResult = SQL_Insert("doc_report",$insertData,$insertData);

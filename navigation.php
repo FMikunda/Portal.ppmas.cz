@@ -148,7 +148,7 @@ $itemsRight = Array(
                                 }
                                 echo "</ul></div>";
                             }else if (array_key_exists("link",$data)){
-                                  echo "<a href='revize/list.php' class='app-bar-item active-toggle'><span class='ml-2 app-bar-name'>".$data["name"]."</span></a>";
+                                  echo "<a href='".$data["link"]."' class='app-bar-item active-toggle'><span class='ml-2 app-bar-name'>".$data["name"]."</span></a>";
                             }
                         }
                     ?>

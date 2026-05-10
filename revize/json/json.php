@@ -79,6 +79,37 @@ switch (@$_GET["action"]){
         echo json_encode($out);
         die();
     break;
+    case "multipleOrderUrgencyItems":
+        $out["data"] = Array();
+        $rows = RevizeMultipleOrderUrgencyList();
+        $columns = Array("id","subject_id","relationship_id","parent_validTill","parent_daysRemain","lastUpdate","order_date","supplier_confirm_date","order_date","order_confirm_date","name","subjectName","subject_address_street","type","typeName","typeIcon","typeColor","supplier_id","supplierName","supplierIC","renew_alarm","repeat_interval","repeat_unit","renew_alarm","contactName","contactEmail");
+        foreach($rows as $row){
+            $r = Array();
+            foreach ($columns as $col){
+            $r[$col] = $row[$col];
+            }
+            array_push($out["data"],$r);
+        }
+        
+        echo json_encode($out);
+        die();
+    break;
+    case "multipleDocUrgencyItems":
+        $out["data"] = Array();
+        $rows = RevizeMultipleDocUrgencyList();
+        $columns = Array("id","subject_id","relationship_id","parent_validTill","parent_daysRemain","lastUpdate","order_date","supplier_confirm_date","order_date","order_confirm_date","name","subjectName","subject_address_street","type","typeName","typeIcon","typeColor","supplier_id","supplierName","supplierIC","renew_alarm","repeat_interval","repeat_unit","renew_alarm","contactName","contactEmail","realize_date");
+        foreach($rows as $row){
+            $r = Array();
+            foreach ($columns as $col){
+            $r[$col] = $row[$col];
+            }
+            array_push($out["data"],$r);
+        }
+        
+        echo json_encode($out);
+        die();
+    break;
+
     case "get_used_suppliers":
         $out["data"] = Array();
         $rows    = RevizeGetUsedSuppliers();

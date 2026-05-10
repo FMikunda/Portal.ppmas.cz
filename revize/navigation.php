@@ -25,11 +25,29 @@ $itemsLeft = Array(
 			"bgColor"		=>""
 	),
 	"revizeMultiOrder"=>Array(
-			"name"          =>"Hromadná objednávka",
-			"icon"          =>"cart",
-			"perm"          => Array("spravce"),
-			"link"			=>"javascript:Fancybox.show([{src: 'form.php?action=revize_multiple_order',type: 'iframe',width:'1300', height:'700'}])",
-			"bgColor"		=>""
+			"name"          =>"Korespondence",
+			"icon"          =>"",
+			"perm"          => Array(),
+			"items"         => Array(
+									0=>Array( 
+										"name"  =>"Objednávka",
+										"icon"  =>"cart",
+										"perm"  =>Array("spravce"),
+										"link"			=>"javascript:Fancybox.show([{src: 'form.php?action=revize_email_mass&type=O',type: 'iframe',width:'1400', height:'700'}])",
+									),
+									1=>Array( 
+										"name"  =>"Urgence objednávky",
+										"icon"  =>"warning",
+										"perm"  =>Array("spravce"),
+										"link"			=>"javascript:Fancybox.show([{src: 'form.php?action=revize_email_mass&type=U',type: 'iframe',width:'1400', height:'700'}])",
+									),
+									2=>Array( 
+										"name"  =>"Urgence Protokolu",
+										"icon"  =>"book-reference",
+										"perm"  =>Array("spravce"),
+										"link"			=>"javascript:Fancybox.show([{src: 'form.php?action=revize_email_mass&type=P',type: 'iframe',width:'1400', height:'700'}])",
+									)
+ 							)
 	)
 );
 
@@ -56,30 +74,30 @@ $itemsRight = Array(
 
 <div data-role="appbar" class="pos-absolute bg-<?php echo $config["color"]?> fg-white app-bar" data-role-appbar="true">
 	<a href="#" class="app-bar-item d-block d-none-lg" id="paneToggle"><span class="mif-menu"></span></a>
-	<a href="<?php echo $config["urlRootPath"]."/index.php"; ?>" class="brand bg-crimson text-bold pl-5 pr-5 pt-4"><h5>Portál PPM</h5></a>
-	<a href="list.php" class="brand bg-<?php echo $config["darkColor"]?> text-bold pl-10 pr-10 pt-4"><h5>Revize, Servis a Kalibrace</h5></a>
+		<a href="<?php echo $config["urlRootPath"]."/index.php"; ?>" class="brand bg-crimson text-bold pl-5 pr-5 pt-4"><h5>Portál PPM</h5></a>
+		<a href="list.php" class="brand bg-<?php echo $config["darkColor"]?> text-bold pl-10 pr-10 pt-4"><h5>Revize, Servis a Kalibrace</h5></a>
 	<div class="app-bar-container ">
 			
 
 	<?php 
 		foreach($itemsLeft as $module=>$data){
 			if (array_key_exists("items",$data)){
-				if (!securityCheckRoleAccess($data["perm"])) continue;
-				$icon = (array_key_exists("icon",$data) && $data["icon"]!="") ? "<span class=\"mif-".$data["icon"]."\"></span>" : "";
-				echo " <div class='app-bar-container'>";
-				echo " <a href=\"#\" class=\"app-bar-item dropdown-toggle ml-10 text-bold\">".$icon." <strong>".$data["name"]."</strong></a>";
-				echo "  <ul class=\"d-menu\" data-role=\"dropdown\">";
-				foreach ($data["items"] as $k =>$item){
-					$icon = (array_key_exists("icon",$item) && $item["icon"]!="") ? "<span class=\"mif-".$item["icon"]."\"></span>" : "";
-					if($item["name"]==""){
-						echo "<li class=\"divider\"></li>";
-						continue;
-					}
-					//Permissions check
-					if (!securityCheckRoleAccess($item["perm"])) continue;
-					echo "<li><a href=\"".$item["link"]."\" class=\"text-bold\">".$icon." <Strong>".$item["name"]."</strong></a></li>";
-				}
-				echo "</ul></div>";
+                                if (!securityCheckRoleAccess($data["perm"])) continue;
+                                $icon = (array_key_exists("icon",$data) && $data["icon"]!="") ? "<span class=\"mif-".$data["icon"]."\"></span>" : "";
+                                echo " <div class='app-bar-container'>";
+                                echo " <a href=\"#\" class=\"app-bar-item dropdown-toggle ml-10\">".$icon." ".$data["name"]."</a>";
+                                echo " <ul class=\"d-menu\" data-role=\"dropdown\">";
+                                foreach ($data["items"] as $k =>$item){
+                                    $icon = (array_key_exists("icon",$item) && $item["icon"]!="") ? "<span class=\"mif-".$item["icon"]."\"></span>" : "";
+                                    if($item["name"]==""){
+                                        echo "<li class=\"divider\"></li>";
+                                        continue;
+                                    }
+                                    //Permissions check
+                                    if (!securityCheckRoleAccess($item["perm"])) continue;
+                                    echo "<li><a href=\"".$item["link"]."\">".$icon." ".$item["name"]."</a></li>";
+                                }
+                                echo "</ul></div>";
 			}else{
 				if (!securityCheckRoleAccess($data["perm"])) continue;
 				$icon = (array_key_exists("icon",$data) && $data["icon"]!="") ? "<span class=\"mif-".$data["icon"]."\"></span>" : "";

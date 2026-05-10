@@ -65,7 +65,6 @@ if ($rows){
         $placeholders = Array('{{rows}}'=>$data,'{{displayName}}'=>$spravce["name"],"{{email}}"=>$spravce["email"]);
         $email =  str_replace(array_keys($placeholders),array_values($placeholders),$template);
         SendO365Mail("revize",'report',null,$spravce["email"],null,null,$subject,$email,null,"html");
-        //SendO365Mail("revize",'report',null,'fmikunda@pc365.cz',null,null,$subject.' | '.$spravce["email"],$email,null,"html");
     }
     
     

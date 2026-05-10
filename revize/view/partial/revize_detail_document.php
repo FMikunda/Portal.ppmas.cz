@@ -51,7 +51,7 @@ if (@$documentSource == "revize"){
             ?>
             <?php 
             if ($allowEdit && $renew["realize_date"]!=""){?>
-            <small class="mif-warning fg-yellow pl-2 m-1 fg-white place-right mr-5" title='Odeslat urgenci protokolu' style='cursor:pointer' onclick="Fancybox.show([{src: 'form.php?action=revize_form_order_email&type=P&isUrgency=1&id=<?php echo $renew['id'];?>&source=revizeDetail',type: 'iframe',width:'950', height:'100%'}]);"></small>
+                <?php if (securityCheckRoleAccess(Array())){ ?><small class="mif-warning fg-crimson bg-orange m-1 mr-4 fg-white place-right" title='Odeslat urgenci' style='cursor:pointer' onclick="Fancybox.show([{src: 'form.php?action=revize_email_single&type=P&id=<?php echo $renew['id'];?>&source=revizeDetail',type: 'iframe',width:'1300', height:'100%'}]);"></small><?php } ?>
             <?php } ?>
         </<?php echo $headerSize?>>
     </div>

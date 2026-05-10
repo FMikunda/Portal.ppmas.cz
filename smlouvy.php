@@ -48,7 +48,7 @@ if (!securityCheckRoleAccess(Array("spravce"))){
         <form id="filtr_smlouva" method="GET" action="smlouvy.php">
             <div class='container-fluid'>
                 <div class="row">
-                    <div class="cell-4">
+                    <div class="cell-3">
                         <?php
                             echo "<SELECT class=\"\" autocomplete='off' data-type=\"select2\" name=\"subject_id\" id=\"filterSubject\" style='width:98%' onChange=\"this.form.submit()\">";
                             echo "<OPTION value=\"\"></OPTION>";
@@ -56,7 +56,7 @@ if (!securityCheckRoleAccess(Array("spravce"))){
                             echo "</SELECT>";
                         ?>
                     </div>
-                    <div class="cell-4">
+                    <div class="cell-3">
                         <?php
                             echo "<SELECT class=\"\" autocomplete='off' data-type=\"select2\" name=\"supplier_id\" id=\"filterSupplier\" style='width:98%' onChange=\"this.form.submit()\">";
                             echo "<OPTION value=\"\"></OPTION>";
@@ -64,13 +64,21 @@ if (!securityCheckRoleAccess(Array("spravce"))){
                             echo "</SELECT>";
                         ?>
                     </div>
-                    <div class="cell-4">
+                    <div class="cell-3">
                         <?php
                             echo "<SELECT class=\"\" autocomplete='off' data-type=\"select2\" name=\"type_id\" id=\"filterSmlouvaType\" style='width:98%' onChange=\"this.form.submit()\">";
                             echo "<OPTION value=\"\"></OPTION>";
                             echo listSmouvaType(@$_GET["type_id"],1);                           
                             echo "</SELECT>";
                         ?>
+                    </div>
+                    <div class="cell-3">
+                       <?php
+                            echo "<SELECT class=\"\" autocomplete='off' data-type=\"select2\" name=\"state\" id=\"filterSmlouvaState\" style='width:98%' onChange=\"this.form.submit()\">";
+                            echo listSmlouvaState(@$_GET["state"],1);                           
+                            echo "</SELECT>";
+                        ?>
+                        
                     </div>
                 </div> 
             </div>
@@ -136,6 +144,12 @@ if (!securityCheckRoleAccess(Array("spravce"))){
             placeholder:"Zvolte Kategorii",
             allowClear:1,
             dropdownCssClass: 'select2-result-300',
+       });
+        $("#filterSmlouvaState").select2({
+            placeholder:"Zvolte Stav",
+            allowClear:1,
+            dropdownCssClass: 'select2-result-300',
+             minimumResultsForSearch: Infinity
        });
 
 
@@ -277,7 +291,7 @@ if (!securityCheckRoleAccess(Array("spravce"))){
                                                 <span class="icon m-0 p-0" style="margin-top:-10px"><span class="mif-flash-on text"></span></span>
                                             </button>
                                             <ul class="actions drop-left">
-                                                <li class="bg-darkCyan"><a href="#" onclick="Fancybox.show([{src: 'form.php?action=smlouva_edit&source=smlouva&id=`+row.smlouva_id+`',type: 'iframe',width:'750',height:'570',preloader: 'true',cache: false,}]); return false;" title="Upravit smlouvu"><span class="mif-pencil"></span></a></li>
+                                                <li class="bg-darkCyan"><a href="#" onclick="Fancybox.show([{src: 'form.php?action=smlouva_edit&source=smlouva&id=`+row.smlouva_id+`',type: 'iframe',width:'750',height:'590',preloader: 'true',cache: false,}]); return false;" title="Upravit smlouvu"><span class="mif-pencil"></span></a></li>
                                                 <li class="bg-crimson"><a href="#" onclick=" $('#form_remove_id').val('`+ row.smlouva_id +`');  $('#form_remove_name').val('`+ row.type_name +`');  documentRemove('formDocumentRemove');  ;$('.action-button').each(function(){$(this).removeClass('active');});" title="Odstranit záznam"><span class="mif-bin"></span></a></li>
                                             </ul>
                                         </div>

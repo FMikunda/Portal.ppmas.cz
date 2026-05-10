@@ -1,6 +1,6 @@
 <?php
 $appFolder = "";
-$_SERVER["DOCUMENT_ROOT"] = $_SERVER["DOCUMENT_ROOT"] = "/var/www2/portal/";
+$_SERVER["DOCUMENT_ROOT"] = $_SERVER["DOCUMENT_ROOT"] = isset($_SERVER) && array_key_exists("DOCUMENT_ROOT",$_SERVER) ? $_SERVER["DOCUMENT_ROOT"] : "/var/www2/portal/";
 $_SERVER["SERVER_NAME"]   = "portal.localhost";
 
 $protocol = $_SERVER["SERVER_NAME"] == "portal.localhost" ? "http://" :"https://";

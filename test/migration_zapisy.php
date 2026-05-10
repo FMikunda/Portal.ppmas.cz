@@ -82,7 +82,7 @@ $rows = SQL_SelectRows($sql);
 foreach ($rows as $k=>$r){
     $docs = "";
     if ($r["subject_id"]>0){
-           if ($r["zapis_id"]==""){
+        if ($r["zapis_id"]==""){
                 $insertData = Array(
                     Array("i","subject_id",       $r["subject_id"]),
                     Array("s","zapis_type",       $r["nazev"]),

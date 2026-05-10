@@ -86,6 +86,7 @@ function getSmlouvy(){
     $spravceFilter      = limitSubjectView(Array("spravce")); // spravce uvidi jenom sve revize
     $filter             = SmlouvaFilterGetQuery("sm");
     $sqlCondition       = count($filter["condition"])>0 ? " AND ".join(" AND ",$filter["condition"]) : "";
+    $sqlStateCondition  = empty(@$_GET["state"]) ? "" : " AND ". SmlouvaFilterState(@$_GET["state"],"sm");
     
 
     $query = "SELECT sm.*, st.type_name, su.ic as 'supplier_ic', su.name as 'supplier_name', IFNULL(s.address_street, s.name) as 'subject_name', u.displayName 
@@ -94,7 +95,7 @@ function getSmlouvy(){
                 LEFT JOIN supplier su ON sm.supplier_id=su.supplier_id
                 LEFT JOIN doc_smlouva_type st ON st.smlouva_type_id=sm.smlouva_type_id
                 LEFT JOIN users u ON u.id=sm.createdby
-                WHERE 1=1 ".$sqlCondition;
+                WHERE 1=1 ".$sqlCondition." ".$sqlStateCondition;
     $sql = DBConnection->prepare($query);
     if (count($filter["values"])>0){
         $sql->bind_param(join("",$filter["valueTypes"]), ...$filter["values"]);
@@ -102,11 +103,24 @@ function getSmlouvy(){
     return   SQL_SelectRows($sql,MYSQLI_ASSOC);
 }
 
+function SmlouvaFilterState($state, $prefix=""){
+    $prefix = $prefix=="" ? "" : $prefix.".";
+    if(is_null($state)){
+        return "";
+    }
+    If ($state=="valid"){
+        return $prefix."state=1";
+    }else if($state =="invalid"){
+        return $prefix."state=0";
+    }else{
+        return "";
+    }
+}
 
-function SmlouvaFilterGetQuery($prefix=""){
+function SmlouvaFilterGetQuery(string $prefix=""){
     $filter = Array(        "type_id"              =>Array("field"=>"smlouva_type_id",     "type"=>"i","operand"=>"="),
                             "subject_id"        =>Array("field"=>"subject_id",              "type"=>"i","operand"=>"="),
-                            "supplier_id"       =>Array("field"=>"supplier_id",             "type"=>"i","operand"=>"=")
+                            "supplier_id"       =>Array("field"=>"supplier_id",             "type"=>"i","operand"=>"="),
                     );
     $values = $valueTypes = $condition = Array();
     parse_str($_SERVER["QUERY_STRING"], $arguments);

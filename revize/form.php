@@ -67,8 +67,32 @@ ob_clean();
         break;
         case "revize_process_email":
             require_once("form/revize_process_email.php");
+        break;
+
         case "revize_multiple_order":
             require_once("form/revize_multiple_order.php");
+        break;
+
+        case "revize_email_single":
+            require_once("form/revize_form_email_single.php");
+        break;
+        case "revize_email_mass":
+            switch($type){
+                case "O":
+                    require_once("form/revize_form_email_mass_order.php");
+                break;
+                case "U":
+                    require_once("form/revize_form_email_mass_orderurgency.php");
+                break;
+                case "P":
+                    require_once("form/revize_form_email_mass_docurgency.php");
+                break;
+            }
+            
+        break;
+
+        case "revize_multiple_order_urgency":
+            require_once("form/revize_multiple_order_urgency.php");
         break;
     break;
 

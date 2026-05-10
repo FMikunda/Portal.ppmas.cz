@@ -18,7 +18,7 @@ if ($_SERVER["SERVER_NAME"]=="portal.localhost"){
     $_SESSION["displayName"] = "Helpdesk User";
     $_SESSION["access_token"] = "dasdasdasd";
     $_SESSION["upn"] = "fmikunda@pc365.cz";
-    $_SESSION["user_id"] = 11;
+    $_SESSION["user_id"] = 10;
     $_SESSION["role"] = "admin";
 }
 

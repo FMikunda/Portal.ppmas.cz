@@ -61,7 +61,8 @@ function RevizeGetRecord($id){
                 (Select JSON_ARRAYAGG(JSON_OBJECT('type',failure_type,'resolved',resolved,'unresolved',unresolved)) FROM (Select rz.failure_type, SUM(IF(resolved=0,1,0)) as 'unresolved', SUM(IF(resolved=1,1,0)) as 'resolved' FROM revize_zavada rz WHERE rz.revize_id=r.id group by rz.failure_type) as a) as 'zavadaArray',
                 datediff(validTill,now()) as 'daysRemain', datediff(validTill,validFrom) as 'daysValid',
                  (Select r1.id from revize r1 WHERE r1.subject_id=r.subject_id AND r1.relationship_id=r.relationship_id AND r1.isDraft=1) as 'renewID',
-                 (Select count(*) from revize_document rd where rd.revize_id=r.id and document_type='P') as 'protocolCount'
+                 (Select count(*) from revize_document rd where rd.revize_id=r.id and document_type='P') as 'protocolCount',
+                 DATE_FORMAT(r.validTill,'%d.%m.%Y') as 'fvalidTill',                 DATE_FORMAT(r.order_date,'%d.%m.%Y') as 'forderDate',                DATE_FORMAT(r.realize_date,'%d.%m.%Y') as 'frealizeDate'
                 FROM revize r
                 JOIN subject s ON r.subject_id=s.subject_id AND s.active=1
                 JOIN revize_relationship rr ON rr.relationship_id=r.relationship_id
@@ -89,7 +90,7 @@ function RevizeGetParentRevizeByRenewId($id){
 
 function RevizeGetObnovaByParentId($id){
     $query = "SELECT r1.*, (Select count(*) from revize_document rd where rd.revize_id=r1.id and document_type='P') as 'documentCount', IFNULL(s.address_street,s.name) as 'subjectName',
-                    rtt.name as 'typeName',rtt.icon as 'typeIcon', rtt.color as 'typeColor', rt.name as 'name'
+                    rtt.name as 'typeName',rtt.icon as 'typeIcon', rtt.color as 'typeColor', rt.name as 'name', rt.repeat_interval,rt.repeat_unit,rt.renew_alarm
                     FROM revize r 
                     JOIN revize r1 ON r1.subject_id=r.subject_id AND r1.relationship_id=r.relationship_id AND r1.isDraft=1 
                     JOIN subject s ON r1.subject_id=s.subject_id AND s.active=1
@@ -102,6 +103,7 @@ function RevizeGetObnovaByParentId($id){
     $sql->bind_param("i",$id);
     return SQL_SelectRow($sql,MYSQLI_ASSOC);
 }
+
 
 function RevizeCancelRenewProcess($id,$parent_id){
     GLOBAL $config;
@@ -290,6 +292,65 @@ function RevizeMultipleOrderList($supplier_id){
     return  SQL_SelectRows($sql);
 }
 
+function RevizeMultipleOrderUrgencyList(){
+    $spravceFilter      = limitSubjectView(Array("spravce")); // spravce uvidi jenom sve revize
+    $query = "SELECT * from(
+                SELECT  r.*,s.name as 'subjectName', s.address_street as 'subject_address_street', rt.name as 'name', rt.repeat_interval,rt.repeat_unit,rt.renew_alarm, rt.type, rtt.name as 'typeName',rtt.icon as 'typeIcon', rtt.color as 'typeColor', su.name as 'supplierName', su.ic as 'supplierIC', suc.name as 'contactName', suc.email as 'contactEmail',
+                    (Select r1.validTill from revize r1 WHERE r.relationship_id=r1.relationship_id and r1.isDraft=0 AND r1.replacedBy IS NULL) as 'parent_validTill',
+                    (Select datediff(r1.validTill,now()) from revize r1 WHERE r.relationship_id=r1.relationship_id and r1.isDraft=0 AND r1.replacedBy IS NULL) as 'parent_daysRemain'
+                    FROM revize r
+                    JOIN subject s ON r.subject_id=s.subject_id  AND s.active=1 ".$spravceFilter."
+                    JOIN revize_relationship rr ON rr.relationship_id=r.relationship_id
+                    JOIN revize_template rt ON rt.revize_template_id=rr.template_id AND rt.active=1
+                    JOIN revize_template_type rtt ON rtt.revize_template_type_id=rt.type
+                    JOIN supplier su ON su.supplier_id=r.supplier_id
+                    LEFT JOIN supplier_contact suc ON suc.supplier_contact_id=r.supplier_contact_id
+                    WHERE r.isDraft=1 AND r.active=1 AND r.replacedBy is null  AND r.order_confirm_date IS NOT NULL AND r.realize_confirm_date IS NULL
+                ) as a WHERE 1=1 ";
+    $sql = DBConnection->prepare($query);
+    return  SQL_SelectRows($sql);
+}
+
+function RevizeMultipleDocUrgencyList(){
+    $spravceFilter      = limitSubjectView(Array("spravce")); // spravce uvidi jenom sve revize
+    $query = "SELECT * from(
+                SELECT  r.*,s.name as 'subjectName', s.address_street as 'subject_address_street', rt.name as 'name', rt.repeat_interval,rt.repeat_unit,rt.renew_alarm, rt.type, rtt.name as 'typeName',rtt.icon as 'typeIcon', rtt.color as 'typeColor', su.name as 'supplierName', su.ic as 'supplierIC', suc.name as 'contactName', suc.email as 'contactEmail',
+                    (Select r1.validTill from revize r1 WHERE r.relationship_id=r1.relationship_id and r1.isDraft=0 AND r1.replacedBy IS NULL) as 'parent_validTill',
+                    (Select datediff(r1.validTill,now()) from revize r1 WHERE r.relationship_id=r1.relationship_id and r1.isDraft=0 AND r1.replacedBy IS NULL) as 'parent_daysRemain',
+                    (Select count(*) from revize_document rd where rd.revize_id=r.id AND rd.document_type='P') as 'documentCount'
+                    FROM revize r
+                    JOIN subject s ON r.subject_id=s.subject_id  AND s.active=1 ".$spravceFilter."
+                    JOIN revize_relationship rr ON rr.relationship_id=r.relationship_id
+                    JOIN revize_template rt ON rt.revize_template_id=rr.template_id AND rt.active=1
+                    JOIN revize_template_type rtt ON rtt.revize_template_type_id=rt.type
+                    JOIN supplier su ON su.supplier_id=r.supplier_id
+                    LEFT JOIN supplier_contact suc ON suc.supplier_contact_id=r.supplier_contact_id
+                    WHERE r.isDraft=1 AND r.active=1 AND r.replacedBy is null  AND r.order_confirm_date IS NOT NULL AND r.realize_confirm_date IS NOT NULL
+                    HAVING documentCount =0
+                ) as a WHERE 1=1 ";
+    $sql = DBConnection->prepare($query);
+    return  SQL_SelectRows($sql);
+}
+
+function GetObnovaRecordById($id){
+    $spravceFilter      = limitSubjectView(Array("spravce")); // spravce uvidi jenom sve revize
+    $query = " SELECT  r.*,s.name as 'subjectName', s.address_street as 'subject_address_street', rt.name as 'name', rt.repeat_interval,rt.repeat_unit,rt.renew_alarm, rt.type, rtt.name as 'typeName',rtt.icon as 'typeIcon', rtt.color as 'typeColor', su.name as 'supplierName', su.ic as 'supplierIC', suc.name as 'contactName', suc.email as 'contactEmail',
+                    (Select r1.validTill from revize r1 WHERE r.relationship_id=r1.relationship_id and r1.isDraft=0 AND r1.replacedBy IS NULL) as 'parent_validTill',
+                    (Select DATE_FORMAT(r1.validTill,'%d.%m.%Y') from revize r1 WHERE r.relationship_id=r1.relationship_id and r1.isDraft=0 AND r1.replacedBy IS NULL) as 'parent_fvalidTill',
+                    (Select datediff(r1.validTill,now()) from revize r1 WHERE r.relationship_id=r1.relationship_id and r1.isDraft=0 AND r1.replacedBy IS NULL) as 'parent_daysRemain',
+                    DATE_FORMAT(r.validTill,'%d.%m.%Y') as 'fvalidTill',                 DATE_FORMAT(r.order_date,'%d.%m.%Y') as 'forderDate',                DATE_FORMAT(r.realize_date,'%d.%m.%Y') as 'frealizeDate'
+                    FROM revize r
+                    JOIN subject s ON r.subject_id=s.subject_id  AND s.active=1 ".$spravceFilter."
+                    JOIN revize_relationship rr ON rr.relationship_id=r.relationship_id
+                    JOIN revize_template rt ON rt.revize_template_id=rr.template_id AND rt.active=1
+                    JOIN revize_template_type rtt ON rtt.revize_template_type_id=rt.type
+                    JOIN supplier su ON su.supplier_id=r.supplier_id
+                    LEFT JOIN supplier_contact suc ON suc.supplier_contact_id=r.supplier_contact_id
+                    WHERE r.isDraft=1 AND r.active=1 AND r.replacedBy is null AND r.id=?";
+    $sql = DBConnection->prepare($query);
+    $sql->bind_param("i",$id);
+    return  SQL_SelectRow($sql);
+}
 
 
 function RevizeGetHistoryList($relationship_id){

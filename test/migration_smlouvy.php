@@ -73,7 +73,7 @@ echo "<th>Doc</th>";
 
 
 
-$query = "SELECT sm.*, smc.id as 'smlouva_type_id',s.subject_id, u.id as 'newuserid',su.supplier_id,  u.displayName, dd.smlouva_id, smc.nazev as 'smlouva_name'
+$query = "SELECT sm.*, smc.new_id as 'smlouva_type_id',s.subject_id, u.id as 'newuserid',su.supplier_id,  u.displayName, dd.smlouva_id, smc.nazev as 'smlouva_name'
             FROM ppmas.smlouva sm 
             JOIN ppmas2.subject s ON s.internal_id=sm.oid AND s.active=1 
             JOIN ppmas.smlouva_ciselnik smc ON smc.nazev=sm.nazev
@@ -88,6 +88,10 @@ foreach ($rows as $k=>$r){
     $docs = "";
     if ($r["subject_id"]>0){
          if ($r["smlouva_id"]==""){
+
+
+                $state = ($r["validtill"]!="" && $r["validtill"]<Date("Y-m-d")) ? 0 : 1;
+
                 $insertData = Array(
                     Array("i","subject_id",       $r["subject_id"]),
                     Array("i","smlouva_type_id",  $r["smlouva_type_id"]),
@@ -97,6 +101,7 @@ foreach ($rows as $k=>$r){
                     Array("s","notice_period",    $r["vypoved"]),
                     Array("s","smlouva_name",     $r["smlouva_name"]),
                     Array("i","old_id",           $r["id"]),
+                    Array("i","state",            $state),
                     Array("s","created",          $r["created"]),
                     Array("i","createdBy",        $r["newuserid"])
                 );

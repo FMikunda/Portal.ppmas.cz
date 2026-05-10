@@ -11,7 +11,8 @@ $emails     = RevizeGetOrderEmails($renew["id"]);
         <h6 class="text-light m-1 fg-white">Objednávka
             <?php 
             if ($allowEdit && $renew["order_date"]!=""){?>
-            <small class="mif-warning fg-yellow pl-2 m-1 fg-white place-right" title='Odeslat urgenci' style='cursor:pointer' onclick="Fancybox.show([{src: 'form.php?action=revize_form_order_email&type=O&isUrgency=1&id=<?php echo $renew['id'];?>&source=revizeDetail',type: 'iframe',width:'950', height:'100%'}]);"></small>
+                <small class="mif-warning fg-yellow pl-4 m-1 fg-white place-right" title='Odeslat urgenci' style='cursor:pointer' onclick="Fancybox.show([{src: 'form.php?action=revize_form_order_email&type=O&isUrgency=1&id=<?php echo $renew['id'];?>&source=revizeDetail',type: 'iframe',width:'950', height:'100%'}]);"></small>
+                <?php if (securityCheckRoleAccess(Array())){ ?><small class="mif-warning fg-crimson bg-orange m-1 fg-white place-right" title='Odeslat urgenci' style='cursor:pointer' onclick="Fancybox.show([{src: 'form.php?action=revize_email_single&type=U&id=<?php echo $renew['id'];?>&source=revizeDetail',type: 'iframe',width:'1300', height:'100%'}]);"></small><?php } ?>
             <?php } ?>
         </h6>
     </div>
@@ -26,6 +27,7 @@ $emails     = RevizeGetOrderEmails($renew["id"]);
             <div class="cell text-center">
                 <?php 
                     if ($renew["order_date"]==""){
+                        echo securityCheckRoleAccess(Array()) ? "<button class=' mt-5 button alert mr-2' onclick=\"Fancybox.show([{src: 'form.php?action=revize_email_single&type=O&source=revizeDetail&id=".$renew["id"]."',type: 'iframe',width:'1300', height:'100%'}]);\">Odeslat Novou objednávku</button>" : "";
                         echo "<button class=' mt-5 button primary ' onclick=\"Fancybox.show([{src: 'form.php?action=revize_form_order_email&type=O&isUrgency=0&source=revizeDetail&id=".$renew["id"]."',type: 'iframe',width:'950', height:'100%'}]);\">Odeslat objednávku</button>";
                     }else{
                         //echo "<h3 class='text-light'><span class='mif-checkmark fg-lime'></span>".DateTime::createFromFormat("Y-m-d", $renew["order_date"])->format("d.m.Y")."</h3>";

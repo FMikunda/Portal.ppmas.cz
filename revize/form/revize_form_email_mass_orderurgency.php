@@ -1,13 +1,15 @@
 <?php
 
 $user = user_getUserById($_SESSION["user_id"]);
+$emailHeader    = "urguji u Vás následující objednávku:";
+$emailFooter    = "Pro domluvu termínu a zpřístupnění objektu kontaktujte ________., následně mi prosím sdělte termín realizace a zašlete protokol.";
 
 ?>
 
 <div class="grid" id="">
     <div class="row">
         <div class="cell-10">
-            <h2 class='fg-<?php echo $config["darkColor"]?> mb-0 pt-0'> <span class='mif-cart'></span> Hromadná objednávka</h2>
+            <h2 class='fg-<?php echo $config["darkColor"]?> mb-0 pt-0'> <span class='fg-red mif-cart'></span> Urgence objednávky</h2>
         </div>
         <div class="cell-2">    
             <button id='buttonShowEmailPreview' style='display:none' class='button  success mr-3' onclick='showEmailForm()'>Zobrazit náhled emailu</button>
@@ -15,21 +17,14 @@ $user = user_getUserById($_SESSION["user_id"]);
         </div>
     </div>
 </div>
- <form name="invoiceHeader" action="savedata.php" id="revize_mass_order_selection" method="POST">
-    <input type="hidden" autocomplete='off' name="action" id="form_action" value="revize_mass_order_selection"/>
+ <form name="invoiceHeader" action="savedata.php" id="revize_email_mass_orderurgency" method="POST">
+    <input type="hidden" autocomplete='off' name="action" id="form_action" value="revize_email_mass_orderurgency"/>
 
     
 
 <div class="grid" id="itemSelector" >
     <div class="row m-0 p-1 bg-grayWhite">
         <div class="cell-6 p-4 m-0 ">
-            <?php
-                    echo "<h5 class=\"m-0 mt-1\">Zvolte Dodavatele</h5>";        
-                    echo "<SELECT class=\"\" autocomplete='off' data-type=\"select2\" name=\"supplier_id\" id=\"supplier_id\" style='width:98%' onChange=\" reloadSearchTable($(this).val()); \" >";
-                    echo "<OPTION value=\"\"></OPTION>";
-                    echo listVendors(null,0);                           
-                    echo "</SELECT>";
-                ?>
         </div>
         <div class="cell-6 pt-8 m-0 text-right">
                
@@ -44,8 +39,9 @@ $user = user_getUserById($_SESSION["user_id"]);
                         <th width="30">Typ</th>    
                         <th width="350">Objekt</th>    
                         <th width="">Název</th>    
-                        <th width="100">Platnost Od</th>    
-                        <th width="100">Platnost Do</th>    
+                        <th width="100">Platnost do</th>    
+                        <th width="100">Objednáno dne</th>    
+                        <th>PlatnostDoSort</th>  
                         <th width="30">Akce</th>    
                     </tr>
                 </thead>
@@ -61,23 +57,23 @@ $user = user_getUserById($_SESSION["user_id"]);
                 <div class="row">
                     
                     <div class="cell-1 text-right mt-1">Komu : </div>
-                    <div class="cell-5">
-                        <SELECT class="" autocomplete='off' data-type="select2" name="supplier_contact_id" id="supplier_contact_id" style='width:98%' onChange="">
-                        </SELECT>
+                    <div class="cell-5 mt-1">
+                       <small>Email bude seskupen podle Dodavatele / Kontaktu</small>
                     </div>
                     <div class="cell-1 text-right mt-2">Kopie:</div>
                     <div class="cell-5"><input type="text" autocomplete='off' class="metro-input" style="width:99%" name="cc"  value="<?php echo $user["email"];?>" id="form_cc"/></div>
                 </div>
                 <div class="row" style="border-bottom:1px #808080 solid;">
                     <div class="cell-1 text-right mt-2">Předmět:</div>
-                    <div class="cell-11"><input type="text" autocomplete='off' class="metro-input" style="width:99%" name="subject"  value="Objednávka" id="form_subject"/></div>
+                    <div class="cell-11"><input type="text" autocomplete='off' class="metro-input" style="width:99%" name="subject"  value="Urgence objednávky revize/servisu/kalibrace pro objekt ve správě PPM a.s." id="form_subject"/></div>
                 </div>
                 <div class="row" style="border-bottom:1px #808080 solid;" id="emailReplyFormRow">
-                        <textarea class="m-5" rows="3" name="emailHeader" style="width:100%;box-sizing:border-box;">
+<textarea class="m-5" rows="3" name="emailHeader" style="width:100%;box-sizing:border-box;">
 Dobrý den,
- objednavame u vas vykonani revize/servisu/kalibrace na zakladne nize uvedene tabulky:
-                        </textarea>
-                    
+          
+<?php echo $emailHeader ?>
+
+</textarea>
                 </div>
                 <div class="row" style="border-bottom:1px #808080 solid;" id="emailReplyFormRow">
                        <div class="cell">
@@ -88,6 +84,7 @@ Dobrý den,
                                     <th>Typ</th>
                                     <th>Název</th>
                                     <th>Platnost Do</th>
+                                    <th>Objednáno</th>
                                 </tr>
                             </thead>
                             <tbody></tbody>
@@ -96,23 +93,21 @@ Dobrý den,
                     
                 </div>
                 <div class="row" style="border-bottom:1px #808080 solid;" id="emailReplyFormRow">
-                        <textarea class="m-5" rows="5" name="emailFooter" style="width:100%;box-sizing:border-box;">
+<textarea class="m-5" rows="5" name="emailFooter" style="width:100%;box-sizing:border-box;">
+<?php echo $emailFooter; ?>
+
+
 Děkuji za spolupráci, s pozdravem
 
 <?php echo $_SESSION["displayName"]?>
 
 správa objektu
 
-Prague Property Management, a. s.
-Československého exilu 2288/38, 143 00 Praha 4
-
-
-                        </textarea>
-                    
+</textarea>
                 </div>
                 <div class="row" style="border-bottom:1px #808080 solid;" id="emailReplyButtonRow">
                         <div class="cell text-center align-center">
-                            <button class="command-button success  rounded m-1" onclick="return revizeSubmitMultipleOrder('revize_mass_order_selection');">
+                            <button class="command-button success  rounded m-1" onclick="return revizeSubmitMultipleOrderUrgency('revize_email_mass_orderurgency');">
                                 <span class="mif-mail icon"></span>
                                 <span class="caption">Odeslat Email</span>
                             </button>
@@ -128,13 +123,6 @@ Prague Property Management, a. s.
 <script>
 var datatable = null;
 
-function reloadSearchTable(id){
-    if (id>0){
-        datatable.ajax.url('json/json.php?action=multipleOrderItems4Supplier&id='+id);
-        datatable.ajax.reload();
-        $("#buttonSavePerson").hide();
-    }
-}
 
 function showEmailForm(){
     $("#buttonShowEmailPreview").hide();    
@@ -152,14 +140,22 @@ function showItemForm(){
 }
 
 
-function updateMultipleOrder(cb){
+function updateMultipleOrder (cb){
     const id = cb.value;
+
+
     if (cb.checked){
+        if (!/\S+@\S+\.\S+/.test($(cb).data('name'))) {
+            parent.Metro.notify.create("U Kontaktu chybí email, nelze odeslat urgenci", "Chyba ", {cls:'alert'});
+            cb.checked = false;
+            return false;
+        }
         const row = '<tr id="result_' + id + '">'
             + '<td>' + $(cb).data('subject') + '</td>'
             + '<td>' + $(cb).data('type')    + '</td>'
             + '<td>' + $(cb).data('name')    + '</td>'
             + '<td>' + $(cb).data('validtill') + '</td>'
+            + '<td>' + $(cb).data('orderdate') + '</td>'
             + '</tr>';
         $('#resultTable tbody').append(row);
     } else {
@@ -208,21 +204,21 @@ $(document).ready(function(){
         });
 
         datatable =  $("#datatable").DataTable({
-            ajax: 'json/json.php?action=multipleOrderItems4Supplier',
+            ajax: 'json/json.php?action=multipleOrderUrgencyItems',
             lengthMenu: [10],
             pageLength:10,
             createdRow: function (row, data, dataIndex) {
                 $(row.cells[0]).addClass("fg-white").addClass("bg-" + data.typeColor);
                 
-                if (data.daysRemain < 0){
-                    d = new Date(data.validTill);
+                if (data.parent_daysRemain < 0){
+                    d = new Date(data.parent_validTill);
                     if (d.getMonth() == currentDate.getMonth() && d.getYear()==currentDate.getYear()){
-                        $(row.cells[4]).addClass('warning');
+                        $(row.cells[3]).addClass('warning');
                     }else{
-                        $(row.cells[4]).addClass('alert');
+                        $(row.cells[3]).addClass('alert');
                     }
                 }else{
-                    $(row.cells[4]).addClass('success');
+                    $(row.cells[3]).addClass('success');
                 }
                 
             },
@@ -249,9 +245,18 @@ $(document).ready(function(){
                     data:null,
                     name: 'email',
                     sortable:true,
+                    className: 'text-left',
+                    render:  function(data,type,row,meta){
+                        return `<strong class=' pace-right fg-darkGrayBlue'>`+ row.name + ` (`+ row.repeat_interval +` `+ revizeGetUserFriendlyInterval(row.repeat_interval, row.repeat_unit)+`) </strong><br/><small>`+ row.supplierName +` | `+ row.contactName +` | `+ row.contactEmail+`</small>`;
+                    } 
+                },{//3
+                    data:null,
+                    name: 'validTill',
+                    orderData: [5],
+                    sortable:true,
                     className: 'text-center',
                     render:  function(data,type,row,meta){
-                        return row.name;
+                         return  moment(row.parent_validTill).format('DD.MM.YYYY');
                     } 
                 },{
                     data:null,
@@ -259,15 +264,16 @@ $(document).ready(function(){
                     sortable:true,
                     className: 'text-center',
                     render:  function(data,type,row,meta){
-                        return row.validFrom;
+                        return  moment(row.order_date).format('DD.MM.YYYY'); 
                     } 
-                },{
+                },{//5
                     data:null,
-                    name: 'email',
+                    name: 'validTillSort',
                     sortable:true,
+                    visible:false,
                     className: 'text-center',
                     render:  function(data,type,row,meta){
-                        return row.validTill;
+                        return row.parent_validTill;
                     } 
                 },{
                     data:null,
@@ -276,13 +282,14 @@ $(document).ready(function(){
                     className: 'text-center',
                     render:  function(data,type,row,meta){
                         return '<input type="checkbox" data-role="checkbox" data-style="2"'
-                            + ' onclick="updateMultipleOrder(this)"'
+                            + ' onclick="updateMultipleOrder (this)"'
                             + ' name="multipleOrder[]"'
                             + ' value="'        + row.id          + '"'
                             + ' data-subject="' + row.subjectName + '"'
                             + ' data-type="'    + row.typeName        + '"'
-                            + ' data-name="'    + row.name +' ('+  row.id     + ')"'
-                            + ' data-validtill="' + row.validTill + '"/>';
+                            + ' data-name="'    + row.name +' ('+  row.repeat_interval + ' '+ revizeGetUserFriendlyInterval(row.repeat_interval, row.repeat_unit) +')<br/><small>'+ row.supplierName +' | '+ row.contactName +' | '+ row.contactEmail+'</small>"'
+                            + ' data-validtill="' + moment(row.parent_validTill).format('DD.MM.YYYY') + '"'
+                            + ' data-orderdate="' + moment(row.order_date).format('DD.MM.YYYY') + '"/>'
                     }
                 }
             ]

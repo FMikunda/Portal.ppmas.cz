@@ -107,6 +107,7 @@ $(document).ready(function(){
             [10, 25, 50, -1],
             [10, 25, 50, 'Všechno']
         ],
+        order:[[11,'desc']],
         dom: 'B<"mt-1 place-left"l>f<"filteroptions">t<"mt-1 place-left"i><"mt-1 place-right"p>',
         buttons: [ 
             { extend: 'excel', 'text':'<span class="fg-white"><span class="mif-file-excel fg-white"></span></span>',className: 'info button place-left mr-10',

@@ -94,16 +94,20 @@ ob_clean();
                     if ($att["document_type"]=="S"){
                         if ($att["document_category"]=="S"){
                             $color = "red";
+                            $textCls = "fg-red text-bold";
                             $title = "Smlouva";
                         }else{
                             if ($att["document_category"]=="D"){
                                 $color = "cyan";
+                                $textCls = "fg-dark";
                                 $title = "Dodatek ke smlouvě";
                             }else if ($att["document_category"]=="P"){
                                 $color = "orange";
+                                $textCls = "fg-dark";
                                 $title = "Příloha";
                             }else{
                                 $color = "orange";
+                                $textCls = "fg-dark";
                                 $title = "Ostatní";
                             }
                         }
@@ -112,7 +116,7 @@ ob_clean();
                         $title = "Hlavní dokument";
                     }
                     echo "  <li class=\"".$node."\" data-icon=\"<span class='mif-file-pdf fg-".$color."'>\" onclick='console.log($(this).data()); documentLoadPreview($(this)); return false'  id='attachment_item_".$att["attachment_id"]."' data-attachmentid=\"".$att["attachment_id"]."\" data-isremoved='0' data-type=\"".$type."\" data-parentid=\"".$id."\" data-name=\"".$att["displayName"]."\"
-                                data-caption=\"<div style='white-space: nowrap; overflow: hidden; text-overflow:ellipsis; width:280px; !important' class=''>".$att["displayName"]."</div>\"
+                                data-caption=\"<div style='white-space: nowrap; overflow: hidden; text-overflow:ellipsis; width:280px; !important' class='".$textCls."'>".$att["displayName"]."</div>\"
                                 data-content='<div class=\"darkGrey\">".$title." | ". DateTime::createFromFormat("Y-m-d H:i:s", $att["created"])->format("d.m.Y")."</div>'>";
                     echo (securityCheckRoleAccess(Array()) && $att["document_type"]=="S" &&  $att["document_category"]!="S" )? "<a href='#' onclick=\"Fancybox.show([{src: 'form.php?action=smlouva_att_edit&id=".$att["attachment_id"]."',type: 'iframe',width:'800',height:'500', preloader: 'true',autoSize: 'true',cache: false}]);\" class='place-right fg-orange'><span class='mif-pencil mif-2x mt-1 mr-2'></span></a>" : "";
                     echo securityCheckRoleAccess(Array()) && $node=="" ? "<a href='#' onclick=\"$(this).parent().data('isremoved',1); documentRemoveAttachment(".$att["attachment_id"].");  return false;\" class='place-right fg-red'><span class='mif-cancel mif-2x mt-1'></span></a>" : "";

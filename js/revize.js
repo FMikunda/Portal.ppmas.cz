@@ -171,6 +171,46 @@ function revizeSubmitMultipleOrder(formId){
     return false;
 }
 
+function revizeSubmitMultipleOrderUrgency(formId){
+    if ($('input[name="multipleOrder[]"]:checked').length === 0){
+        Metro.dialog.create({clsTitle: "bg-red fg-white", width: '400px', title: 'Chyba', content: '<h6>Vyberte alespoň jeden záznam</h6>'});
+        return false;
+    }
+    revizeRenewFormSubmit(formId);
+    return false;
+}
+
+function revizeSubmitSingleEmail(formId){
+    var recipients  = $("#form_recipients").val().replace(/\s/g, '').split(",");
+    var toCcs       = $("#form_cc").val().replace(/\s/g, '').split(",");
+    var error = "";
+    var regex = /^([a-zA-Z0-9_.+-])+\@(([a-zA-Z0-9-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+    if(recipients.length > 0 && $("#form_recipients").val()!=""){
+        $.each(recipients, function(key,value) {
+            if (regex.test(value) == false){
+                error = value +" Není platná emailová adresa";
+            }
+        }); 
+    }else{
+       error = "Chybí příjemce";
+    }
+     if(toCcs.length > 0 && $("#form_cc").val()!=""){
+        $.each(toCcs, function(key,value) {
+            if (regex.test(value) == false){
+                error = value +" Není platná emailová adresa";
+            }
+        }); 
+    }
+
+    if (error !=""){
+        var infobox = Metro.infobox.create("<h3><span class='mif-error'></span>"+ error +"</h3><div class='text-center'><button class='button  light large' onclick='Metro.infobox.close($(\".info-box\"))'>Zavřít</button></div>", "alert",{closeButton:true});
+    }else{
+        revizeRenewFormSubmit(formId);
+    }
+    return false;
+}
+
+
 function revizeUpdateRenewRealize(formId){
     if ($("#form_realize_date").val()==""){
         Metro.dialog.create({clsTitle: "bg-red fg-white",width: '400px',title: 'Chyba ',content: '<h6>Zvolte termín realizace</h6>'});
@@ -467,6 +507,13 @@ function revizeRenewFormSubmit(formId){
                         parent.Fancybox.close(false);
                         return false;
                     }
+                }else if ($("#form_action").val()=="revize_email_single"){
+                    if ($("#form_source").val()=="revizeDetail"){
+                        parent.AjaxReloadContent("ajax.php?action=reload_revize_renew&id="+id,"revize_renew_box");  
+                        parent.Fancybox.close(false);
+                        return false;
+                    }
+                    
                 }else if ($("#form_action").val()=="revize_note"){
                     console.log($("#form_source").val());
                     if ($("#form_source").val()=="revize"){

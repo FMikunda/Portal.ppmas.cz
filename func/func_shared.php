@@ -276,6 +276,15 @@ function listSmouvaType($id,$showAll=1){
     };
 }
 
+function listSmlouvaState($id, $showAll=1){
+  $states = Array("valid"=>"Jenom platné","invalid"=>"Jenom neplatné");
+  echo  $showAll == 0 ? "" : "<OPTION value=\"\"> -- všechno --</OPTION>";
+  foreach($states as $k=>$v){
+    $selected = $id == $k ? "SELECTED" : "";
+    echo "<OPTION value=\"".$k."\" ".$selected.">".$v."</OPTION>\n";
+  }
+}
+
 
 function listRole($role,$id,$showAll = 0){
   $query = "SELECT DISTINCT(u.id), u.displayName FROM user_role_relationship urr JOIN users u ON u.id=urr.user_id AND u.active=1 WHERE urr.role_id='".$role."' ORDER by u.displayName";

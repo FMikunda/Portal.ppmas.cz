@@ -12,7 +12,7 @@
     table { border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; }
     img { -ms-interpolation-mode:bicubic; border:0; outline:none; display:block; }
     a { text-decoration:none; }
-    @media only screen and (max-width:620px) {
+    @media only screen and (max-width:720px) {
       .mob-block { display:block !important; width:100% !important; text-align:center !important; }
       .mob-pad { padding:10px 16px !important; }
       .mob-center { text-align:center !important; }
@@ -34,8 +34,8 @@
   <tr>
     <td align="center" style="padding:32px 16px;">
 
-      <!-- Email container 620px -->
-      <table width="620" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFFFF;max-width:620px;">
+      <!-- Email container 720px -->
+      <table width="720" cellpadding="0" cellspacing="0" border="0" style="background-color:#FFFFFF;max-width:720px;">
 
         <!-- ===== HLAVICKA ===== -->
         <tr>
@@ -52,7 +52,7 @@
 
                 <!-- Havarijni linka uprostred -->
                 <td class="mob-block mob-pad" valign="middle" align="center" style="padding:14px 8px;">
-                  <table cellpadding="0" cellspacing="0" border="0" align="center">
+                  <!--<table cellpadding="0" cellspacing="0" border="0" align="center">
                     <tr>
                       <td style="font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#1B2A4A;white-space:nowrap;text-align:center;">
                         HAVARIJN&#xCD; SLU&#x17D;BA EDA
@@ -60,7 +60,7 @@
                         <strong style="font-size:15px;color:#1B2A4A;">775&nbsp;885&nbsp;885</strong>
                       </td>
                     </tr>
-                  </table>
+                  </table>-->
                 </td>
 
                 <!-- Sprava objektu vpravo -->

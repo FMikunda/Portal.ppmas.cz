@@ -13,9 +13,13 @@ include ($config["basePath"]."func/func_revize.php");
 
 
 
-$action     = IsSet($_POST["action"])    ? intval($_POST["action"]) : "";
-$do         = IsSet($_POST["do"])        ? intval($_POST["do"]) : "";
-$id         = IsSet($_POST["id"])        ? intval($_POST["id"]) : 0;
+$action     = IsSet($_POST["action"])   ? intval($_POST["action"]) : "";
+$do         = IsSet($_POST["do"])       ? intval($_POST["do"]) : "";
+$id         = IsSet($_POST["id"])       ? intval($_POST["id"]) : 0;
+$source     = IsSet($_POST["source"])    ? $_POST["source"] : "";
+$type       = IsSet($_POST["type"])      ? $_POST["type"] : "";
+
+
 
 switch (@$_POST["action"]){
     case "user_settings_toggleGlobal":
@@ -59,7 +63,6 @@ switch (@$_POST["action"]){
         }
 
     break;
-
     case "revize_renew_start":
         $supplier_id            = @(int)$_POST["supplier_id"];
         $supplier_contact_id    = @(int)$_POST["supplier_contact_id"];
@@ -113,7 +116,6 @@ switch (@$_POST["action"]){
 
 
     break;
-
     case "revize_renew_supplier":
         $revize        = RevizeGetRecord($id);
         
@@ -182,7 +184,6 @@ switch (@$_POST["action"]){
 
 
     break;
-
     case "revize_renew_order":
         $revize        = RevizeGetRecord($id);
 
@@ -204,111 +205,7 @@ switch (@$_POST["action"]){
             }
         }
     break;
-    case "revize_mass_order_selection":
-        
-        $cc          = isset($_POST["cc"])          ? filter_var(trim($_POST["cc"]), FILTER_SANITIZE_EMAIL) : "";
-        $subject     = isset($_POST["subject"])     ? htmlspecialchars(trim($_POST["subject"]),     ENT_QUOTES, "UTF-8") : "";
-        $emailHeader = isset($_POST["emailHeader"]) ? htmlspecialchars(trim($_POST["emailHeader"]), ENT_QUOTES, "UTF-8") : "";
-        $emailFooter = isset($_POST["emailFooter"]) ? htmlspecialchars(trim($_POST["emailFooter"]), ENT_QUOTES, "UTF-8") : "";
-        $supplier_id = isset($_POST["supplier_id"]) ? intval($_POST["supplier_id"]) : 0;
-        $supplier_contact_id = isset($_POST["supplier_contact_id"]) ? intval($_POST["supplier_contact_id"]) : 0;
-        $selectedIds = Array();
-        $obnovaIds = Array();
-        
-        $template = file_get_contents($config["rootPath"]."revize/view/email_tpl_revize_multiorder_table.php");
-        
-        if (isset($_POST["multipleOrder"]) && is_array($_POST["multipleOrder"])){
-            foreach ($_POST["multipleOrder"] as $rawId){
-                $intId = intval($rawId);
-                if ($intId > 0) $selectedIds[] = $intId;
-            }
-        }
-        if (empty($selectedIds)){
-            die(json_encode(Array("result"=>false,"message"=>"Nebyly vybrány žádné záznamy")));
-        }
-        if ($supplier_contact_id <= 0){
-            die(json_encode(Array("result"=>false,"message"=>"Nebyla zvolena kontaktní osoba")));
-        }
-        if ($supplier_id <= 0){
-            die(json_encode(Array("result"=>false,"message"=>"Nebyl zvolen dodavatel")));
-        }
-
-        //start procesu
-        SQL_Transaction_Start();
-        $supplier_contact = GetSupplierContact($supplier_contact_id);
-
-        // Aktualizuj kazdou revizi
-        $first = true;
-        $data = "";
-        
-        foreach ($selectedIds as $selectedId){
-            $obnova = RevizeGetObnovaByParentId($selectedId);
-            if (!$obnova){
-                // Spusti proces obnovy, stejny dodavatel, ale aktualizuj kontakt pokud nesedi..
-                $revize = RevizeGetRecord($selectedId);
-                 // Vytvorime novy zaznam /draft/
-                $insertData = Array(
-                    Array("i","subject_id",     $revize["subject_id"]),
-                    Array("i","relationship_id",$revize["relationship_id"]),
-                    Array("i","template_id",    $revize["template_id"]),
-                    Array("i","isDraft",   1),
-                    Array("s","lastUpdate",  date("Y-m-d H:i:s") ),
-                    Array("i","supplier_contact_id",$supplier_contact_id),
-                    Array("i","supplier_id",$supplier_id),
-                    Array("s","supplier_confirm_date",date("Y-m-d H:i:s"))
-                );
-                $sqlResult = SQL_Insert("revize",$insertData); 
-                 if ($sqlResult->error==""){
-                    revizeAddNote($revize["id"],"Byl spuštěn proces obnovy  (ID: ".$sqlResult->insert_id.")","green");
-                    revizeAddNote($sqlResult->insert_id,"Zahájení procesu obnovy |Automaticky| (Původní ID: ".$revize["id"].")","green");
-                }else{
-                    SQL_Transaction_Rollback();
-                    die(json_encode(Array("result"=>false,"message"=>"Chyba SQL:". $sqlResult->error))); 
-                }
-                // Ted jiz mame obnovu
-                $obnova = RevizeGetObnovaByParentId($selectedId);
-                if(!$obnova){
-                    SQL_Transaction_Rollback();    
-                    die(json_encode(Array("result"=>false,"message"=>"Nepodařilo se vytvořit proces Obnnovy (".$selectedId.")"))); 
-                }else{
-                    $obnovaIds[] = $obnova["id"];
-                    //Pridej data do tabulky
-                    $data .="<tr><td>".$obnova["typeName"]."</td><td>".$obnova["subjectName"]."</td><td>".$obnova["name"]."</td><td>".DateTime::createFromFormat("Y-m-d", $revize["validTill"])->format("d.m.Y")."</td></tr>";
-                    }
-                
-            }
-        }
-        if($data!=""){
-            // Slozime telo emailu
-            $placeholders = Array('{{rows}}'=>$data);
-            $emailTabble =  str_replace(array_keys($placeholders),array_values($placeholders),$template);
-            $emailBody = nl2br($emailHeader)."".$emailTabble."".nl2br($emailFooter);
-
-            $email = SendO365Mail("revize","order",$obnovaIds[0],$supplier_contact["email"],$cc,null,$subject,$emailBody,null,"html");
-
-            If ($email["result"]==""){
-                $updateData = Array(  Array("s","order_date",date("Y-m-d")), Array("s","order_confirm_date",date("Y-m-d")),  Array("s","lastUpdate",date("Y-m-d H:i:s")) );
-                // Email odeslan, pro kazdou polozku aktualizujeme stav
-                foreach($obnovaIds as $obnovaId){
-                    SQL_Update("revize",$obnovaId,$updateData);
-                    revizeAddNote($obnovaId,"Hromadná objednávka byla odeslána","dark");
-                    // Preskoc pro prvni hodnotu - jiz vytvoreno jako hlavni zaznam)
-                    if ($obnovaId != $obnovaIds[0]){
-                        CopyO365Mail($email["email_id"],$obnovaId);
-                    }
-                }
-                  SQL_Transaction_Commit();
-                die(json_encode(Array("result"=>true,"message"=>"Hromadná objednávka byla přidána do fronty k odeslání")));
-            }else{
-                SQL_Transaction_Rollback();
-                die(json_encode(Array("result"=>false,"message"=>"Objednávku se nepodařilo odeslat (".$email["result"].")")));
-            }
-    
-            SQL_Transaction_Rollback();
-
-        }
-    break;
-
+  
     case "revize_renew_realize":
         $revize        = RevizeGetRecord($id);
 
@@ -337,9 +234,6 @@ switch (@$_POST["action"]){
             }
         }
     break;
-
-
-
     case "revize_zavada_add":
         $revize        = RevizeGetRecord($id);
         $failure_text      = (string)$_POST["failure_text"];
@@ -359,7 +253,6 @@ switch (@$_POST["action"]){
             die(json_encode(Array("result"=>false,"message"=>"Chyba SQL:". $sqlResult->error))); 
         }
     break;
-
     case "revize_note":
         $revize        = RevizeGetRecord($id);
         $note_text      = (string)$_POST["note_text"];
@@ -372,7 +265,6 @@ switch (@$_POST["action"]){
             die(json_encode(Array("result"=>false,"message"=>"Chyba SQL:". $sqlResult->error))); 
         }
     break;
-
     case "revize_failure_edit":
         $failure                = RevizeGetFailure($id);
         $resolution_text        = (string)$_POST["resolution_text"];
@@ -418,7 +310,6 @@ switch (@$_POST["action"]){
         }
         
     break;
-    
     case "revize_zavada_remove":
         $zavada = RevizeGetFailure($id);
         if ($zavada){
@@ -476,7 +367,6 @@ switch (@$_POST["action"]){
             die(json_encode(Array("result"=>false,"message"=>"Chyba vstupu")));  
         }
     break;
-
     case "revize_renew_confirm":
         $validFrom      = (string)$_POST["validFrom"];
         $validTill      = (string)$_POST["validTill"];
@@ -523,6 +413,325 @@ switch (@$_POST["action"]){
 
     break;
 
+    case "revize_email_single":
+        $emailHeader = isset($_POST["emailHeader"]) ? htmlspecialchars(trim($_POST["emailHeader"]), ENT_QUOTES, "UTF-8") : "";
+        $emailFooter = isset($_POST["emailFooter"]) ? htmlspecialchars(trim($_POST["emailFooter"]), ENT_QUOTES, "UTF-8") : "";
+        $ccRecipients = isset($_POST["cc"])          ? filter_var(trim($_POST["cc"]), FILTER_SANITIZE_EMAIL) : "";
+        $subject     = isset($_POST["subject"])     ? htmlspecialchars(trim($_POST["subject"]),     ENT_QUOTES, "UTF-8") : "";
+        $ccRecipients = isset($_POST["cc"])          ? filter_var(trim($_POST["cc"]), FILTER_SANITIZE_EMAIL) : "";
+        $toRecipients= isset($_POST["recipients"])          ? filter_var(trim($_POST["recipients"]), FILTER_SANITIZE_EMAIL) : "";
+
+          switch ($type){
+            case "O":
+                $note           = "Objednávka byla odeslána";
+                $revize         = RevizeGetParentRevizeByRenewId($id);
+                $data           = RevizeGetRecord($revize["id"]);
+                $template       = file_get_contents($config["rootPath"]."revize/view/email_tpl_revize_order_table.php");
+                $tableRows      = "<tr><td>".$data["subjectName"]."</td><td>".$data["typeName"]."</td><td>".revizeGetRevizeFullName($data)."</td><td>".$data["fvalidTill"]."</td></tr>";
+                $updateData     = Array(  Array("s","order_date",date("Y-m-d")), Array("s","order_confirm_date",date("Y-m-d")),  Array("s","lastUpdate",date("Y-m-d H:i:s")) );
+                $resultMessage  = Array("success"=>"Objednávka byla přidána do fronty k odeslání","fail"=>"Objednávku se nepodařilo odeslat");
+                $emailType      = "order";
+            break;
+            case "U":
+                $note           = "Urgence objednávky byla odeslána";
+                $data           = GetObnovaRecordById($id);
+                $template       = file_get_contents($config["rootPath"]."revize/view/email_tpl_revize_orderurgency_table.php");
+                $tableRows      = "<tr><td>".$data["subjectName"]."</td><td>".$data["typeName"]."</td><td>".revizeGetRevizeFullName($data)."</td><td>".$data["parent_fvalidTill"]."</td><td>".$data["forderDate"]."</td></tr>";
+                $updateData     = Array(  Array("s","order_urgency_date",date("Y-m-d")),  Array("s","lastUpdate",date("Y-m-d H:i:s")) );
+                $resultMessage  = Array("success"=>"Urgence objednávky byla přidána do fronty k odeslání","fail"=>"Urgenci objednávky se nepodařilo odeslat");
+                $emailType      = "orderUrgency";
+            break;
+            case "P":
+                $note           = "Urgence protokolu byla odeslána";
+                $data           = GetObnovaRecordById($id);
+                $template       = file_get_contents($config["rootPath"]."revize/view/email_tpl_revize_protocolurgency_table.php");
+                $tableRows      = "<tr><td>".$data["subjectName"]."</td><td>".$data["typeName"]."</td><td>".revizeGetRevizeFullName($data)."</td><td>".$data["parent_fvalidTill"]."</td><td>".$data["forderDate"]."</td><td>".$data["frealizeDate"]."</td></tr>";
+                $updateData     = Array(  Array("s","lastUpdate",date("Y-m-d H:i:s")) );
+                $resultMessage  = Array("success"=>"Urgence protokolu byla přidána do fronty k odeslání","fail"=>"Urgenci protokolu se nepodařilo odeslat");
+                $emailType      = "docUrgency";
+            break;
+            default:
+                die(json_encode(Array("result"=>false,"message"=>"Chyba vstupu")));  
+        }
+
+        $ref = RevizeGenerateOrderReference($id);
+        $placeholders = Array('{{rows}}'=>$tableRows);
+        $emailTabble =  str_replace(array_keys($placeholders),array_values($placeholders),$template);
+
+        $subject .=" [Ref:".$ref."]";
+        $emailBody = nl2br($emailHeader)."".$emailTabble."".nl2br($emailFooter)."".nl2br("\n\n[Ref:".$ref."]");
+
+        $email = SendO365Mail("revize",$emailType,$id,$toRecipients,$ccRecipients,null,$subject,$emailBody,null,"html");
+        If ($email["result"]==""){
+            SQL_Update("revize",$id,$updateData);
+            revizeAddNote($id,$note,"dark");
+            die(json_encode(Array("result"=>true,"message"=>$resultMessage["success"])));
+        }else{
+            die(json_encode(Array("result"=>false,"message"=>$resultMessage["fail"]." (".$email["result"].")")));
+        }
+    break;
+    
+
+    case "revize_email_mass_orderurgency":
+        $cc          = isset($_POST["cc"])          ? filter_var(trim($_POST["cc"]), FILTER_SANITIZE_EMAIL) : "";
+        $subject     = isset($_POST["subject"])     ? htmlspecialchars(trim($_POST["subject"]),     ENT_QUOTES, "UTF-8") : "";
+        $emailHeader = isset($_POST["emailHeader"]) ? htmlspecialchars(trim($_POST["emailHeader"]), ENT_QUOTES, "UTF-8") : "";
+        $emailFooter = isset($_POST["emailFooter"]) ? htmlspecialchars(trim($_POST["emailFooter"]), ENT_QUOTES, "UTF-8") : "";
+        $selectedIds = Array();
+        $revizeArray = Array();
+        $template = file_get_contents($config["rootPath"]."revize/view/email_tpl_revize_orderurgency_table.php");
+        $updateData     = Array(  Array("s","order_urgency_date",date("Y-m-d")),  Array("s","lastUpdate",date("Y-m-d H:i:s")) );
+        $error = "";
+        $emailCount = 0;
+
+        if (isset($_POST["multipleOrder"]) && is_array($_POST["multipleOrder"])){
+            foreach ($_POST["multipleOrder"] as $rawId){
+                $intId = intval($rawId);
+                if ($intId > 0) $selectedIds[] = $intId;
+            }
+        }
+        if (empty($selectedIds)){
+            die(json_encode(Array("result"=>false,"message"=>"Nebyly vybrány žádné záznamy")));
+        }
+
+        foreach ($selectedIds as $selectedId){
+            $record = GetObnovaRecordById($selectedId);
+            $contactEmail = strtolower($record["contactEmail"]);
+            
+            $revizeArray[$contactEmail][] = $record;
+        }
+
+        SQL_Transaction_Start();
+        foreach($revizeArray as $k=>$v){
+            // Generujeme tabulku pro kontakt
+            $tableRows = "";
+            foreach ($v as $item){
+                $tableRows .="<tr><td>".$item["subjectName"]."</td><td>".$item["typeName"]."</td><td>".revizeGetRevizeFullName($item)."</td><td>".DateTime::createFromFormat("Y-m-d", $item["parent_validTill"])->format("d.m.Y")."</td><td>".DateTime::createFromFormat("Y-m-d", $item["order_date"])->format("d.m.Y")."</td></tr>";
+            }
+
+            // Vygenerujeme email
+            
+            $placeholders   = Array('{{rows}}'=>$tableRows);
+            $emailTabble    =  str_replace(array_keys($placeholders),array_values($placeholders),$template);
+            $emailBody      = nl2br($emailHeader)."".$emailTabble."".nl2br($emailFooter);
+            $email          = SendO365Mail("revize","orderUrgency",$v[0]["id"],$k,$cc,null,$subject,$emailBody,null,"html");             
+            
+            If ($email["result"]==""){
+                $emailCount++;
+                // Email odeslan, pro kazdou polozku aktualizujeme stav
+                foreach ($v as $key=>$item){
+                    SQL_Update("revize",$item["id"],$updateData);
+                    revizeAddNote($item["id"],"Urgence objednávky byla odeslána (Multi)","dark");
+                    // Preskoc pro prvni hodnotu - jiz vytvoreno jako hlavni zaznam)
+                    
+                    if ($key != 0){
+                        CopyO365Mail($email["email_id"],$item["id"]);
+                    }
+                }
+            }else{
+                $error .= "Email se nepodarilo odeslat pro kontakt ".$k;
+            }
+        }
+
+        if ($error ==""){
+            SQL_Transaction_Commit();
+            die(json_encode(Array("result"=>true,"message"=>"Urgence objednávky (".$emailCount."ks) byly přidány do fronty k odeslání")));
+        }else{
+            if ($emailCount == 0){
+                SQL_Transaction_Commit();
+                die(json_encode(Array("result"=>true,"message"=>"Urgence objednávky (".$emailCount."ks) byly přidány do fronty k odeslání. POZOR: ".$error)));
+            }else{
+                SQL_Transaction_Rollback();    
+                die(json_encode(Array("result"=>true,"message"=>$error)));
+            }
+        }
+        
+
+    break;
+
+    case "revize_email_mass_docurgency":
+        $cc          = isset($_POST["cc"])          ? filter_var(trim($_POST["cc"]), FILTER_SANITIZE_EMAIL) : "";
+        $subject     = isset($_POST["subject"])     ? htmlspecialchars(trim($_POST["subject"]),     ENT_QUOTES, "UTF-8") : "";
+        $emailHeader = isset($_POST["emailHeader"]) ? htmlspecialchars(trim($_POST["emailHeader"]), ENT_QUOTES, "UTF-8") : "";
+        $emailFooter = isset($_POST["emailFooter"]) ? htmlspecialchars(trim($_POST["emailFooter"]), ENT_QUOTES, "UTF-8") : "";
+        $selectedIds = Array();
+        $revizeArray = Array();
+        $template = file_get_contents($config["rootPath"]."revize/view/email_tpl_revize_orderurgency_table.php");
+        $updateData     = Array( Array("s","lastUpdate",date("Y-m-d H:i:s")) );
+        $error = "";
+        $emailCount = 0;
+
+        if (isset($_POST["multipleOrder"]) && is_array($_POST["multipleOrder"])){
+            foreach ($_POST["multipleOrder"] as $rawId){
+                $intId = intval($rawId);
+                if ($intId > 0) $selectedIds[] = $intId;
+            }
+        }
+        if (empty($selectedIds)){
+            die(json_encode(Array("result"=>false,"message"=>"Nebyly vybrány žádné záznamy")));
+        }
+
+        foreach ($selectedIds as $selectedId){
+            $record = GetObnovaRecordById($selectedId);
+            $contactEmail = strtolower($record["contactEmail"]);
+            
+            $revizeArray[$contactEmail][] = $record;
+        }
+
+        SQL_Transaction_Start();
+        foreach($revizeArray as $k=>$v){
+            // Generujeme tabulku pro kontakt
+            $tableRows = "";
+            foreach ($v as $item){
+                $tableRows .="<tr><td>".$item["subjectName"]."</td><td>".$item["typeName"]."</td><td>".revizeGetRevizeFullName($item)."</td><td>".DateTime::createFromFormat("Y-m-d", $item["parent_validTill"])->format("d.m.Y")."</td><td>".DateTime::createFromFormat("Y-m-d", $item["order_date"])->format("d.m.Y")."</td><td>".DateTime::createFromFormat("Y-m-d", $item["realize_date"])->format("d.m.Y")."</td></tr>";
+            }
+
+            // Vygenerujeme email
+            
+            $placeholders   = Array('{{rows}}'=>$tableRows);
+            $emailTabble    =  str_replace(array_keys($placeholders),array_values($placeholders),$template);
+            $emailBody      = nl2br($emailHeader)."".$emailTabble."".nl2br($emailFooter);
+            $email          = SendO365Mail("revize","docUrgency",$v[0]["id"],$k,$cc,null,$subject,$emailBody,null,"html");             
+            
+            If ($email["result"]==""){
+                $emailCount++;
+                // Email odeslan, pro kazdou polozku aktualizujeme stav
+                foreach ($v as $key=>$item){
+                    SQL_Update("revize",$item["id"],$updateData);
+                    revizeAddNote($item["id"],"Urgence Protokolu byla odeslána (Multi)","dark");
+                    // Preskoc pro prvni hodnotu - jiz vytvoreno jako hlavni zaznam)
+                    
+                    if ($key != 0){
+                        CopyO365Mail($email["email_id"],$item["id"]);
+                    }
+                }
+            }else{
+                $error .= "Email se nepodarilo odeslat pro kontakt ".$k;
+            }
+        }
+
+        if ($error ==""){
+            SQL_Transaction_Commit();
+            die(json_encode(Array("result"=>true,"message"=>"Urgence protokolu (".$emailCount."ks) byly přidány do fronty k odeslání")));
+        }else{
+            if ($emailCount == 0){
+                SQL_Transaction_Commit();
+                die(json_encode(Array("result"=>true,"message"=>"Urgence protokolu (".$emailCount."ks) byly přidány do fronty k odeslání. POZOR: ".$error)));
+            }else{
+                SQL_Transaction_Rollback();    
+                die(json_encode(Array("result"=>true,"message"=>$error)));
+            }
+        }
+        
+
+    break;
+    case "revize_email_mass_order":
+   
+        $cc          = isset($_POST["cc"])          ? filter_var(trim($_POST["cc"]), FILTER_SANITIZE_EMAIL) : "";
+        $subject     = isset($_POST["subject"])     ? htmlspecialchars(trim($_POST["subject"]),     ENT_QUOTES, "UTF-8") : "";
+        $emailHeader = isset($_POST["emailHeader"]) ? htmlspecialchars(trim($_POST["emailHeader"]), ENT_QUOTES, "UTF-8") : "";
+        $emailFooter = isset($_POST["emailFooter"]) ? htmlspecialchars(trim($_POST["emailFooter"]), ENT_QUOTES, "UTF-8") : "";
+        $supplier_id = isset($_POST["supplier_id"]) ? intval($_POST["supplier_id"]) : 0;
+        $supplier_contact_id = isset($_POST["supplier_contact_id"]) ? intval($_POST["supplier_contact_id"]) : 0;
+        $selectedIds = Array();
+        $obnovaIds = Array();
+        
+        $template = file_get_contents($config["rootPath"]."revize/view/email_tpl_revize_order_table.php");
+        
+        if (isset($_POST["multipleOrder"]) && is_array($_POST["multipleOrder"])){
+            foreach ($_POST["multipleOrder"] as $rawId){
+                $intId = intval($rawId);
+                if ($intId > 0) $selectedIds[] = $intId;
+            }
+        }
+        if (empty($selectedIds)){
+            die(json_encode(Array("result"=>false,"message"=>"Nebyly vybrány žádné záznamy")));
+        }
+        if ($supplier_contact_id <= 0){
+            die(json_encode(Array("result"=>false,"message"=>"Nebyla zvolena kontaktní osoba")));
+        }
+        if ($supplier_id <= 0){
+            die(json_encode(Array("result"=>false,"message"=>"Nebyl zvolen dodavatel")));
+        }
+
+        //start procesu
+        SQL_Transaction_Start();
+        $supplier_contact = GetSupplierContact($supplier_contact_id);
+
+        // Aktualizuj kazdou revizi
+        $first = true;
+        $data = "";
+        
+        foreach ($selectedIds as $selectedId){
+            $obnova = RevizeGetObnovaByParentId($selectedId);
+            if (!$obnova){
+                // Spusti proces obnovy, stejny dodavatel, ale aktualizuj kontakt pokud nesedi..
+                $revize = RevizeGetRecord($selectedId);
+                 // Vytvorime novy zaznam /draft/
+                $insertData = Array(
+                    Array("i","subject_id",     $revize["subject_id"]),
+                    Array("i","relationship_id",$revize["relationship_id"]),
+                    Array("i","template_id",    $revize["template_id"]),
+                    Array("i","isDraft",   1),
+                    Array("s","lastUpdate",  date("Y-m-d H:i:s") ),
+                    Array("i","supplier_contact_id",$supplier_contact_id),
+                    Array("i","supplier_id",$supplier_id),
+                    Array("s","supplier_confirm_date",date("Y-m-d H:i:s"))
+                );
+                $sqlResult = SQL_Insert("revize",$insertData); 
+                 if ($sqlResult->error==""){
+                    revizeAddNote($revize["id"],"Byl spuštěn proces obnovy  (ID: ".$sqlResult->insert_id.")","green");
+                    revizeAddNote($sqlResult->insert_id,"Zahájení procesu obnovy |Automaticky| (Původní ID: ".$revize["id"].")","green");
+                }else{
+                    SQL_Transaction_Rollback();
+                    die(json_encode(Array("result"=>false,"message"=>"Chyba SQL:". $sqlResult->error))); 
+                }
+                // Ted jiz mame obnovu
+                $obnova = RevizeGetObnovaByParentId($selectedId);
+                if(!$obnova){
+                    SQL_Transaction_Rollback();    
+                    die(json_encode(Array("result"=>false,"message"=>"Nepodařilo se vytvořit proces Obnnovy (".$selectedId.")"))); 
+                }else{
+                    $obnovaIds[] = $obnova["id"];
+                    //Pridej data do tabulky
+                    $data .="<tr><td>".$obnova["subjectName"]."</td><td>".$obnova["typeName"]."</td><td>".revizeGetRevizeFullName($obnova)."</td><td>".DateTime::createFromFormat("Y-m-d", $revize["validTill"])->format("d.m.Y")."</td></tr>";
+                    }
+                
+            }
+        }
+        if($data!=""){
+            // Slozime telo emailu
+            $placeholders = Array('{{rows}}'=>$data);
+            $emailTabble =  str_replace(array_keys($placeholders),array_values($placeholders),$template);
+            $emailBody = nl2br($emailHeader)."".$emailTabble."".nl2br($emailFooter);
+
+            $email = SendO365Mail("revize","order",$obnovaIds[0],$supplier_contact["email"],$cc,null,$subject,$emailBody,null,"html");
+
+            If ($email["result"]==""){
+                $updateData = Array(  Array("s","order_date",date("Y-m-d")), Array("s","order_confirm_date",date("Y-m-d")),  Array("s","lastUpdate",date("Y-m-d H:i:s")) );
+                // Email odeslan, pro kazdou polozku aktualizujeme stav
+                foreach($obnovaIds as $obnovaId){
+                    SQL_Update("revize",$obnovaId,$updateData);
+                    revizeAddNote($obnovaId,"Hromadná objednávka byla odeslána","dark");
+                    // Preskoc pro prvni hodnotu - jiz vytvoreno jako hlavni zaznam)
+                    if ($obnovaId != $obnovaIds[0]){
+                        CopyO365Mail($email["email_id"],$obnovaId);
+                    }
+                }
+                  SQL_Transaction_Commit();
+                die(json_encode(Array("result"=>true,"message"=>"Hromadná objednávka byla přidána do fronty k odeslání")));
+            }else{
+                SQL_Transaction_Rollback();
+                die(json_encode(Array("result"=>false,"message"=>"Objednávku se nepodařilo odeslat (".$email["result"].")")));
+            }
+    
+            SQL_Transaction_Rollback();
+
+        }
+    break;
+
+
+
     case "revize_order_email":
         $revize = RevizeGetRecord($id);
         $responseText = @$_POST["responseText"];
@@ -535,7 +744,7 @@ switch (@$_POST["action"]){
         // Akce - Order
         if ($type == "O"){
             $action     = $_POST["isUrgency"]==1 ? "orderUrgency" : "order";
-            $note       = $_POST["isUrgency"]==1 ? "Urgence byla odeslána" : "Objednávka byla odeslána";
+            $note       = $_POST["isUrgency"]==1 ? "Urgence byla odeslána" : "";
         }else if ($type == "P"){
             $action = "docUrgency";
             $note       = "Urgence protokolu byla odeslána";
@@ -555,7 +764,7 @@ switch (@$_POST["action"]){
         $subject .=" [Ref:".$ref."]";
         $body    .="\r\r[Ref:".$ref."]";
 
-        $email      = SendO365Mail("revize",$action,$_POST["id"],$to,$_POST["cc"],null,$subject,nl2br($body),$atts,"html");
+        $email      = SendO365Mail("revize",$action,$_POST["id"],$to,$_POST["cc"],null,$subject,$body,$atts,"text");
 
         If ($email["result"]==""){
             if ($action=="orderUrgency"){

@@ -125,10 +125,10 @@ if ($rows){
                 if($v["action"]=="order" || $v["action"]=="docUrgency" || $v["action"]=="orderUrgency"){
                     $messageBody = $htmlHeader."".$v["messageBody"]."".$htmlFooter;
                 }else{
-                    $messageBody =nl2br($v["messageBody"]);    
+                    $messageBody =$v["messageBody"];    
                 }
             }else{
-                $messageBody =nl2br($v["messageBody"]);
+                $messageBody =$v["messageBody"];
             }
         }else{
             $messageBody = $v["messageBody"];
@@ -230,6 +230,18 @@ if ($rows){
             case "revize":
                 switch ($v["action"]){
                     case "order":
+                        if ($result["status"]=="SENT"){
+                            // Pokud je odeslana objednavka, aktualizuj child zaznamy
+                            SQL_UpdateByQuery("UPDATE factory_sendmail src, factory_sendmail dst SET dst.processed=src.processed, dst.status=src.status, dst.resultCode=src.resultCode WHERE src.item_id=dst.parent_id AND src.id=".$v["id"]);
+                        }
+                    break;
+                    case "orderUrgency":
+                        if ($result["status"]=="SENT"){
+                            // Pokud je odeslana objednavka, aktualizuj child zaznamy
+                            SQL_UpdateByQuery("UPDATE factory_sendmail src, factory_sendmail dst SET dst.processed=src.processed, dst.status=src.status, dst.resultCode=src.resultCode WHERE src.item_id=dst.parent_id AND src.id=".$v["id"]);
+                        }
+                    break;
+                     case "docUrgency":
                         if ($result["status"]=="SENT"){
                             // Pokud je odeslana objednavka, aktualizuj child zaznamy
                             SQL_UpdateByQuery("UPDATE factory_sendmail src, factory_sendmail dst SET dst.processed=src.processed, dst.status=src.status, dst.resultCode=src.resultCode WHERE src.item_id=dst.parent_id AND src.id=".$v["id"]);
